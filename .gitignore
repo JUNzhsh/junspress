@@ -4,3 +4,4 @@ _lb_preview.html
 *.log
 
 ._*
+*.bak-*

@@ -40,6 +40,7 @@ SOURCES = [
     {"key": "boom", "name": "Creative Boom", "kind": "json", "feed": "data/creativeboom_feed.json", "max": 5},
     {"key": "fashion", "name": "FashionSnap", "feed": "https://www.fashionsnap.com/rss.xml", "max": 5},
     {"key": "dezeen", "name": "Dezeen", "feed": "https://www.dezeen.com/feed/", "max": 5},
+    {"key": "glow", "name": "Glow Up Magazine", "feed": "https://glowupmag.com/feed/", "max": 5},
 ]
 
 UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
@@ -59,6 +60,7 @@ ALLOWED_HOSTS = (
     "img.businessoffashion.com",
     "fashionsnap-assets.com",
     "media.wired.com",
+    "glowupmag.com",
 )
 # Creative Boom 的图片直链被 Cloudflare 拦截，走公共图片代理取回
 PROXY_HOSTS = ("media.creativeboom.com",)
