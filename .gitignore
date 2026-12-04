@@ -1,0 +1,4 @@
+.playwright-cli/
+_lb_preview.html
+.DS_Store
+*.log
