@@ -508,24 +508,39 @@ def make_item(src: dict, link: str, title: str, d: dt.datetime, text: str, image
 
 
 def scrape_nice(src: dict, homepage: str) -> list[dict]:
+    # 首页只展示精选子集，且 /features/ 栏目此前被路径正则漏掉。
+    # 合并首页 + /articles 列表页，路径放宽到 articles|features，按 slug 去重。
+    pages = [homepage]
+    try:
+        pages.append(fetch("https://www.itsnicethat.com/articles", timeout=40))
+    except Exception as e:
+        print(f"[warn] {src['name']}: /articles fetch failed: {e}")
     out: list[dict] = []
-    for chunk in homepage.split('<div class="listing-item">')[1:]:
-        ml = re.search(r'href="(/articles/[^"]+)"', chunk)
-        mi = re.search(r'<img[^>]+src="([^"]+)"', chunk)
-        mt = re.search(r'listing-item-title">(.*?)</span>', chunk, re.S)
-        if not (ml and mt):
-            continue
-        slug = ml.group(1).lstrip("/")
-        md = re.search(r"(\d{6})$", slug)
-        if not md:
-            continue
-        s = md.group(1)
-        try:
-            d = dt.datetime(int(s[4:]) + 2000, int(s[2:4]), int(s[:2]), tzinfo=dt.timezone.utc)
-        except ValueError:
-            continue
-        img = norm_url(mi.group(1), "https://www.itsnicethat.com/") if mi else ""
-        out.append(make_item(src, "https://www.itsnicethat.com/" + slug, strip_tags(mt.group(1)), d, "", [img]))
+    seen: set[str] = set()
+    for page in pages:
+        # class 可能是 "listing-item mineshaft" 等带附加类的形式，用正则按 class 列表切分
+        for chunk in re.split(r'<div[^>]+class="[^"]*\blisting-item\b[^"]*"[^>]*>', page)[1:]:
+            ml = re.search(r'href="/(articles|features)/([^"]+)"', chunk)
+            mi = re.search(r'<img[^>]+src="([^"]+)"', chunk)
+            mt = re.search(r'listing-item-title">(.*?)</span>', chunk, re.S)
+            if not (ml and mt):
+                continue
+            category, rest = ml.group(1), ml.group(2)
+            slug = f"{category}/{rest}"
+            if slug in seen:
+                continue
+            md = re.search(r"(\d{6})(?:/|$)", rest.rstrip("/"))
+            if not md:
+                continue
+            s = md.group(1)
+            try:
+                d = dt.datetime(int(s[4:]) + 2000, int(s[2:4]), int(s[:2]), tzinfo=dt.timezone.utc)
+            except ValueError:
+                continue
+            seen.add(slug)
+            img = norm_url(mi.group(1), "https://www.itsnicethat.com/") if mi else ""
+            out.append(make_item(src, "https://www.itsnicethat.com/" + slug, strip_tags(mt.group(1)), d, "", [img]))
+    out.sort(key=lambda i: i["date"], reverse=True)
     return out
 
 
