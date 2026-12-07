@@ -75,14 +75,16 @@ SKIP_PATTERN = re.compile(
 )
 
 
-# 礼物推荐、送礼清单、折扣码一类软文不收
+# 礼物推荐、送礼清单、折扣码，以及占卜/塔罗/运势等栏目不收
 SOFT_PROMO = re.compile(
     r"礼物|送礼|礼单|礼品清单|好物|种草|买什么|"
+    r"占卜|塔罗|占い|运势|星座运|开运|"
     r"\bgift(?:s|\s+guide|\s+ideas|\s+picks)?\b|\bpresents?\b|"
     r"\bstocking\s+stuffers?\b|\bwishlist\b|"
     r"\b(?:promo\s+)?coupons?\b|\bpromo\s+codes?\b|\bdiscount\s+codes?\b|"
     r"\b\d{1,2}\s*%\s*off\b|\bdeals?\s+(?:this|for)\b|"
-    r"\bbest\s+\w+\s+(?:for|to)\s+(?:him|her|them|gift)\b",
+    r"\bbest\s+\w+\s+(?:for|to)\s+(?:him|her|them|gift)\b|"
+    r"\b(?:tarot|fortune[- ]?telling|horoscope|astrology)\b",
     re.I,
 )
 
