@@ -41,6 +41,14 @@ SOURCES = [
     {"key": "fashion", "name": "FashionSnap", "feed": "https://www.fashionsnap.com/rss.xml", "max": 5},
     {"key": "dezeen", "name": "Dezeen", "feed": "https://www.dezeen.com/feed/", "max": 5},
     {"key": "glow", "name": "Glow Up Magazine", "feed": "https://glowupmag.com/feed/", "max": 5},
+    {"key": "pitch", "name": "Pitchfork", "feed": "https://pitchfork.com/rss/news/", "max": 5},
+    {"key": "fader", "name": "The FADER", "feed": "https://www.thefader.com/feed", "max": 5},
+    {"key": "bill", "name": "Billboard", "feed": "https://www.billboard.com/feed/", "max": 5},
+    {"key": "cons", "name": "Consequence", "feed": "https://consequence.net/feed/", "max": 5},
+    {"key": "weiv", "name": "weiv", "feed": "https://weiv.co.kr/feed", "max": 5},
+    {"key": "izm", "name": "IZM", "kind": "izm", "feed": "https://www.izm.co.kr/", "max": 5},
+    {"key": "kindie", "name": "Korean Indie", "kind": "json", "feed": "data/koreanindie_feed.json", "max": 5},
+    {"key": "idol", "name": "Idolology", "feed": "https://idology.kr/feed", "max": 5},
 ]
 
 UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
@@ -61,9 +69,21 @@ ALLOWED_HOSTS = (
     "fashionsnap-assets.com",
     "media.wired.com",
     "glowupmag.com",
+    "media.pitchfork.com",
+    "thefader-res.cloudinary.com",
+    "billboard.com",
+    "www.billboard.com",
+    "consequence.net",
+    "weiv.co.kr",
+    "www.weiv.co.kr",
+    "izm-media.s3.amazonaws.com",
+    "koreanindie.com",
+    "www.koreanindie.com",
+    "idology.kr",
+    "www.idology.kr",
 )
 # Creative Boom 的图片直链被 Cloudflare 拦截，走公共图片代理取回
-PROXY_HOSTS = ("media.creativeboom.com",)
+PROXY_HOSTS = ("media.creativeboom.com", "www.koreanindie.com", "koreanindie.com", "www.weiv.co.kr", "weiv.co.kr")
 SKIP_PATTERN = re.compile(
     r"(logo|icon|avatar|qrcode|qr-code|app-store|play-store|galaxy-store|"
     r"placeholder|sponsor|advert|newsletter|badge|sprite|emoji|twitter|facebook|"
@@ -83,6 +103,8 @@ SOFT_PROMO = re.compile(
     r"\bstocking\s+stuffers?\b|\bwishlist\b|"
     r"\b(?:promo\s+)?coupons?\b|\bpromo\s+codes?\b|\bdiscount\s+codes?\b|"
     r"\b\d{1,2}\s*%\s*off\b|\bdeals?\s+(?:this|for)\b|"
+    r"\b(?:airpods|amazon)\b.{0,50}\b(?:deal|discount|save)\b|"
+    r"\b(?:deal|discount|save)\b.{0,50}\b(?:airpods|amazon)\b|"
     r"\bbest\s+\w+\s+(?:for|to)\s+(?:him|her|them|gift)\b|"
     r"\b(?:tarot|fortune[- ]?telling|horoscope|astrology)\b|"
     # 街拍栏目、犒劳自己/清单式导购（用户 12-07 要求不再收录）
@@ -161,6 +183,9 @@ def norm_url(u: str, from_url: str) -> str:
         inner = urllib.parse.parse_qs(p.query).get("url", [None])[0]
         if inner:
             return norm_url(inner, from_url)
+    if re.fullmatch(r"/_ipx/[^/]+/(https?://.+)", p.path):
+        inner = re.sub(r"^/_ipx/[^/]+/", "", p.path)
+        return norm_url(inner, from_url)
     if host not in ALLOWED_HOSTS and not host.endswith(".dezeen.com"):
         return ""
     # WWD 的 uploads 原图即最高分辨率，查询参数只是缩略图变体（?w=240 / ?resize=...）
@@ -200,6 +225,10 @@ def image_key(u: str) -> str:
         m = re.search(r"/photos/([0-9a-f]{16,})/", p.path, re.I)
         if m:
             return "media.wired.com/photos/" + m.group(1)
+    if p.hostname == "media.pitchfork.com":
+        m = re.search(r"/photos/([0-9a-f]{16,})/", p.path, re.I)
+        if m:
+            return "media.pitchfork.com/photos/" + m.group(1)
     # WordPress/Dezeen 的 -300x169、-scaled 等只是同一张图的不同尺寸
     path = re.sub(r"-\d{2,4}x\d{2,4}(?=\.(?:jpe?g|png|webp|avif)$)", "", p.path, flags=re.I)
     path = re.sub(r"-scaled(?=\.)", "", path, flags=re.I)
@@ -629,6 +658,50 @@ def scrape_vogue(src: dict, homepage: str) -> list[dict]:
     return out
 
 
+def scrape_izm(src: dict, homepage: str) -> list[dict]:
+    """IZM 无 RSS：从首页卡片与 Nuxt 载荷提取标题、日期、正文和封面。"""
+    out: list[dict] = []
+    seen: set[str] = set()
+    # 载荷里同一条记录包含 publish_date / 栏目 / 标题 / 封面 / 正文
+    payload = re.findall(
+        r'"(20\d\d-\d\d-\d\dT[^"]+)","([^"]*)","([^"]*)","(https://izm-media\.s3\.amazonaws\.com/[^"]+)","((?:[^"\\]|\\.)*)"',
+        homepage,
+    )
+    by_title: dict[str, tuple] = {}
+    for date_s, _cat, title, image, content in payload:
+        by_title.setdefault(html.unescape(title), (date_s, image, content))
+    for block in re.split(r'<li[^>]+class="card-grid-item\b', homepage)[1:]:
+        ml = re.search(r'href="(/posts\?id=\d+)"', block)
+        mt = re.search(r'class="[^"]*\bcard-title\b[^"]*"[^>]*>(.*?)</p>', block, re.S | re.I)
+        mi = re.search(r'<img[^>]+srcset="([^"]+)"', block, re.S | re.I)
+        if not (ml and mt):
+            continue
+        link = urllib.parse.urljoin("https://www.izm.co.kr/", ml.group(1))
+        if link in seen:
+            continue
+        title = strip_tags(mt.group(1)).strip()
+        row = by_title.get(title)
+        if not row:
+            continue
+        date_s, image, content = row
+        d = parse_date(date_s)
+        if not d:
+            continue
+        seen.add(link)
+        imgs = []
+        if mi:
+            srcset = html.unescape(mi.group(1))
+            parts = [p.strip().split(" ")[0] for p in srcset.split(",")]
+            big = next((p for p in reversed(parts) if "w_1200" in p), parts[-1] if parts else "")
+            if big:
+                imgs = [norm_url(big, "https://www.izm.co.kr/")]
+        if not imgs:
+            imgs = [norm_url(image, "https://www.izm.co.kr/")]
+        text = html.unescape(content.replace('\\u003C', '<').replace('\\u003E', '>'))
+        out.append(make_item(src, link, title, d, text, imgs))
+    return out
+
+
 def load_json_source(src: dict) -> list[dict]:
     path = os.path.join(DATA, os.path.basename(src["feed"]))
     if not os.path.exists(path):
@@ -638,7 +711,7 @@ def load_json_source(src: dict) -> list[dict]:
         rows = json.load(f)
     out = []
     for r in rows:
-        d = parse_date(r.get("pubDate", ""))
+        d = parse_date(r.get("pubDate") or r.get("date", ""))
         if not d:
             continue
         out.append(make_item(src, r["link"], r["title"], d, r.get("description", ""), r.get("images", [])))
@@ -737,7 +810,8 @@ def enrich(item: dict) -> dict:
     except Exception:
         page = ""
     if page:
-        item["images"] = extract_images(page, url) or item.get("images", [])
+        if item["source"] != "izm":
+            item["images"] = extract_images(page, url) or item.get("images", [])
         item["text"] = extract_text(page, item.get("text", ""))
     return item
 
@@ -747,7 +821,9 @@ def main() -> None:
     ap.add_argument("--days", type=int, default=5)
     ap.add_argument("--per-site", type=int, default=12, help="每个站点最多保留多少篇")
     ap.add_argument("--no-images", action="store_true")
+    ap.add_argument("--only", default="", help="comma-separated source keys")
     args = ap.parse_args()
+    only = {x.strip() for x in args.only.split(",") if x.strip()}
 
     os.makedirs(DATA, exist_ok=True)
     os.makedirs(ASSETS, exist_ok=True)
@@ -755,6 +831,8 @@ def main() -> None:
 
     items: list[dict] = []
     for src in SOURCES:
+        if only and src["key"] not in only:
+            continue
         kind = src.get("kind", "rss")
         try:
             if kind == "json":
@@ -767,6 +845,8 @@ def main() -> None:
                     doc = fetch(src["feed"], timeout=40, encoding=enc)  # 偶发代理 502，重试一次
                 if kind == "nice":
                     site_items = scrape_nice(src, doc)
+                elif kind == "izm":
+                    site_items = scrape_izm(src, doc)
                 elif kind == "lady":
                     site_items = scrape_ladymax(src, doc)
                 elif kind == "vogue":
@@ -789,13 +869,26 @@ def main() -> None:
                         feed_imgs = [
                             norm_url(m.attrib.get("url", ""), link)
                             for m in node.iter()
-                            if localname(m.tag) == "content" and m.attrib.get("medium") == "image"
+                            if localname(m.tag) in ("content", "thumbnail", "image")
+                            and m.attrib.get("url", "").startswith("http")
                         ]
                         feed_imgs += [norm_url(u, link) for u in re.findall(r'<img[^>]+src=["\']([^"\']+)', desc + encoded, re.I)]
-                        site_items.append(make_item(src, link, get_text(child(node, "title")), d, encoded or desc, feed_imgs))
+                        title = get_text(child(node, "title"))
+                        text = encoded or desc
+                        if src["key"] == "cons" and re.search(
+                            r"\b(?:actor|actress|movie|film|tv|television|episode|airpods|amazon|celebrity)\b",
+                            title + " " + desc,
+                            re.I,
+                        ):
+                            continue
+                        site_items.append(make_item(src, link, title, d, text, feed_imgs))
         except Exception as e:
             print(f"[warn] {src['name']} failed: {e}")
-            continue
+            if src["key"] == "weiv":
+                # weiv 对脚本请求偶发 TLS/连接重置，使用浏览器通道预先缓存的 feed 兜底
+                site_items = load_json_source({"key": "weiv", "name": src["name"], "feed": "data/weiv_feed.json"})
+            else:
+                continue
 
         before = len(site_items)
         site_items = [i for i in site_items if not SOFT_PROMO.search(i.get("title", ""))]

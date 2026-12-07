@@ -7,3 +7,6 @@ _lb_preview.html
 *.bak-*
 
 .workbuddy/
+.backups/
+__pycache__/
+*.pyc

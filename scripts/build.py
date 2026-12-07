@@ -62,7 +62,7 @@ h1{margin:22px 0 12px;font-size:clamp(44px,6.2vw,88px);line-height:.98;letter-sp
 .count{position:absolute;right:10px;top:9px;z-index:2;font-size:10px;letter-spacing:.1em;
   color:var(--ink);background:rgba(250,249,246,.86);padding:3px 7px}
 .summary{margin:0 0 18px;font-size:13px;line-height:1.85;color:#5C5852;letter-spacing:.01em;
-  display:-webkit-box;-webkit-line-clamp:8;-webkit-box-orient:vertical;overflow:hidden}
+  display:-webkit-box;-webkit-line-clamp:6;-webkit-box-orient:vertical;overflow:hidden}
 .more{margin-top:auto;display:inline-flex;align-items:center;gap:8px;align-self:flex-start;
   font-size:11px;letter-spacing:.1em;text-decoration:none;color:var(--ink);border-bottom:1px solid var(--pink);padding-bottom:4px}
 .more:hover{color:var(--pink)}
