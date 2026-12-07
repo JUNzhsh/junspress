@@ -84,7 +84,12 @@ SOFT_PROMO = re.compile(
     r"\b(?:promo\s+)?coupons?\b|\bpromo\s+codes?\b|\bdiscount\s+codes?\b|"
     r"\b\d{1,2}\s*%\s*off\b|\bdeals?\s+(?:this|for)\b|"
     r"\bbest\s+\w+\s+(?:for|to)\s+(?:him|her|them|gift)\b|"
-    r"\b(?:tarot|fortune[- ]?telling|horoscope|astrology)\b",
+    r"\b(?:tarot|fortune[- ]?telling|horoscope|astrology)\b|"
+    # 街拍栏目、犒劳自己/清单式导购（用户 12-07 要求不再收录）
+    r"街拍|street\s*style|streetstyle|ストリートスナップ|"
+    r"犒劳|犒賞|人生(?:戒指|腕表|包|首饰)|"
+    r"\d+\s*款.{0,12}(?:戒指|腕表|首饰|珠宝|包)|"
+    r"百万日元内|百万円以内",
     re.I,
 )
 
