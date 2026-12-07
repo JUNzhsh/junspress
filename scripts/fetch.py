@@ -407,11 +407,31 @@ def gallery_link(article: Node, base: str) -> str:
     return ""
 
 
-def collect_imgs(node: Node, base: str, add, tokens: set[str] | None = None) -> None:
+def is_related_thumb(img: Node, article_url: str) -> bool:
+    """图片被指向『另一篇文章』的 <a> 包裹时视为相关推荐缩略图。
+    FashionSnap 等站点把 relatedArticle 混进正文区、class 是混淆串无法识别，
+    但其缩略图外层的 <a href="/article/..."> 指向另一篇文章，可据此排除。
+    只匹配 /article/ 或 /articles/ 路径且不等于当前文章，避免误伤灯箱/大图链接。"""
+    if not article_url:
+        return False
+    cur_path = urllib.parse.urlparse(article_url).path.rstrip("/")
+    cur, depth = img.parent, 0
+    while cur is not None and cur.tag != "document" and depth < 4:
+        if cur.tag == "a":
+            href = urllib.parse.urlparse(cur.attrs.get("href", "")).path.rstrip("/")
+            return bool(href and href != cur_path and re.match(r"^/articles?/", href, re.I))
+        cur, depth = cur.parent, depth + 1
+    return False
+
+
+def collect_imgs(node: Node, base: str, add, tokens: set[str] | None = None,
+                 article_url: str = "") -> None:
     for img in walk(node):
         if img.tag != "img" or is_noisy(img):
             continue
         if tokens and is_avatar_tag(img, tokens):
+            continue
+        if is_related_thumb(img, article_url):
             continue
         for u in img_candidates(img.attrs, base):
             add(u)
@@ -435,7 +455,7 @@ def extract_images(page: str, url: str, allow_gallery: bool = True) -> list[str]
 
     # 1) 正文区图片（含懒加载属性与 srcset），按页面出现顺序
     article = select_article_node(root)
-    collect_imgs(article, url, add, tokens)
+    collect_imgs(article, url, add, tokens, article_url=url)
 
     # 2) 秀场评测常把整套图放在图库页，跟随正文里的「View Gallery / N Photos」链接
     if allow_gallery and len(found) < MAX_IMAGES:
@@ -451,9 +471,9 @@ def extract_images(page: str, url: str, allow_gallery: bool = True) -> list[str]
                     r"pmc-fallback-list-item|gallery-item", class_of(n), re.I)]
                 if items:
                     for n in items:
-                        collect_imgs(n, link, add, tokens)
+                        collect_imgs(n, link, add, tokens, article_url=url)
                 else:
-                    collect_imgs(select_article_node(groot), link, add, tokens)
+                    collect_imgs(select_article_node(groot), link, add, tokens, article_url=url)
 
     # 3) 结构化数据与 og:image 作为补充（封面通常在前面已被抓到）
     for block in re.findall(r'<script[^>]+type=["\']application/ld\+json["\'][^>]*>(.*?)</script>', page, re.S | re.I):
