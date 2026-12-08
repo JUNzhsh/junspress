@@ -760,7 +760,10 @@ def load_json_source(src: dict) -> list[dict]:
         d = parse_date(r.get("pubDate") or r.get("date", ""))
         if not d:
             continue
-        out.append(make_item(src, r["link"], r["title"], d, r.get("description", ""), r.get("images", [])))
+        # 正文全文优先：Creative Boom 等站缓存若含 text 字段（正文全文），
+        # 用它而不是 description（meta 短描述仅约 200 字，会让译写误判「信息有限」）。
+        text = r.get("text") or r.get("fullText") or r.get("description", "")
+        out.append(make_item(src, r["link"], r["title"], d, text, r.get("images", [])))
     return out
 
 

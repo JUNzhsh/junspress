@@ -1,7 +1,30 @@
 {
   "generatedAt": "2026-12-08T04:24:16.323164+00:00",
   "windowDays": 5,
-  "sources": ["Hypebeast", "Jing Daily", "Field Mag", "Highsnobiety", "WWD", "Vogue Business", "Ladymax", "BoF", "Wired", "It's Nice That", "Creative Boom", "FashionSnap", "Dezeen", "Glow Up Magazine", "Pitchfork", "The FADER", "Billboard", "Consequence", "weiv", "IZM", "Korean Indie", "Idolology"],
+  "sources": [
+    "Hypebeast",
+    "Jing Daily",
+    "Field Mag",
+    "Highsnobiety",
+    "WWD",
+    "Vogue Business",
+    "Ladymax",
+    "BoF",
+    "Wired",
+    "It's Nice That",
+    "Creative Boom",
+    "FashionSnap",
+    "Dezeen",
+    "Glow Up Magazine",
+    "Pitchfork",
+    "The FADER",
+    "Billboard",
+    "Consequence",
+    "weiv",
+    "IZM",
+    "Korean Indie",
+    "Idolology"
+  ],
   "articles": [
     {
       "id": "5eb2f3daf330",
@@ -855,7 +878,7 @@
       "link": "https://www.creativeboom.com/inspiration/top-50-fonts-in-2027/",
       "date": "2026-12-07T11:00:00+00:00",
       "title": "影响 2027 年设计的 50 款字体",
-      "summary": "Creative Boom 延续年终传统，由设计师投票选出 2027 年最值得关注的 50 款字体。趋势包括手工感字体、经典重制与有故事的字体设计，首次出现明显的反 AI 情绪，以及无障碍可读性成为选字理由。原文主要为图集与字体展示，文字为简短导言。",
+      "summary": "Creative Boom 综合社交平台与年度调查，由设计师投票选出 2027 年最值得关注的 50 款字体，归纳七大趋势：手工感字形、经典重制、有故事来历的字体、可变通用体、无障碍设计、个性衬线与走出代码的等宽体，并首次出现明显反 AI 情绪。Söhne 连续三年攀升登顶，Helvetica 以约四分之一票数获评史上最佳；119 位受访者中 Adobe Fonts 与 Google Fonts 最常用，仅 13 人用定制字体。",
       "images": [
         "assets/e044586ff3a664df.webp",
         "assets/38796a8d0d9c159b.webp",
@@ -1085,7 +1108,7 @@
       "link": "https://www.creativeboom.com/insight/when-we-asked-creative-leaders-for-their-2027-predictions-they-all-came-up-with-the-same-answer/",
       "date": "2026-12-07T07:15:00+00:00",
       "title": "创意领袖对 2027 年的预测，答案出奇一致",
-      "summary": "随着 AI 嵌入创作流程，Creative Boom 请资深从业者与创始人预判行业下一个重要转向。原文为简短导言配图集，文字信息有限，仅点明 AI 与创作的关系是讨论核心，未提供可编译的具体观点。",
+      "summary": "Creative Boom 请创意领袖预测新年，答案几乎一致：AI 与「人」的角力。共识是工艺将成竞争优势——Lippincott 的 Brendán Murphy 预言手绘、可触与不完美的诗意现实主义回归；BUCK 的 Derek Lau 称「工艺是人性的证明」，却警告只有富裕品牌负担得起。Wild 的 Thomas Lichtblau 认为工作室将转型为工具制造者，Span 的 Bud Rodecker 指 AI 把瓶颈从执行转向创意本身。",
       "images": [
         "assets/69b42c71c790854c.webp",
         "assets/5153412007f9be29.webp"
@@ -1110,7 +1133,7 @@
       "link": "https://www.creativeboom.com/inspiration/meet-benjamin-phillips-the-illustrator-behind-a-carnegie-shortlisted-graphic-novel-and-a-man-with-very-long-legs/",
       "date": "2026-12-07T07:00:00+00:00",
       "title": "插画家 Benjamin Phillips 用跨页寻找自己的声音",
-      "summary": "从 Michael Rosen、Bloomsbury 的合作，到在法国与荷兰出版的自主创作，插画家 Benjamin Phillips 在一页页跨页中确立风格。原文为简短导言配其黑斯廷斯工作室图集，文字信息有限，未提供更多可译正文。",
+      "summary": "英国插画家 Benjamin Phillips 在黑斯廷斯与身为标本师的妻子共享工作室。封城期间为两岁儿子作画，使他转向连续叙事，首作《Alte Zachen》入围卡内基插画奖并获 V&A 儿童插画奖，此后为 Michael Rosen 绘制《One Day》、接下 Bloomsbury 欧洲史项目。自写自画的《The Man with Very Long Legs》讲述一个因身形特异遭排斥、最终成为不情愿英雄的角色，已在法荷出版。",
       "images": [
         "assets/186da2319a5a7183.webp",
         "assets/00ce00a3599e2dc6.webp",
@@ -1126,7 +1149,7 @@
       "link": "https://www.creativeboom.com/news/aardmans-christmas-idents-are-the-highlight-of-the-bbcs-festive-schedule/",
       "date": "2026-12-07T06:45:00+00:00",
       "title": "Aardman 圣诞台标成为 BBC 节日档亮点",
-      "summary": "为纪念 Aardman 成立 50 周年，工作室受委托制作圣诞台标，致敬 BBC 最受欢迎的节目。原文为简短导言配图集，文字信息有限，未展开更多细节。",
+      "summary": "为纪念 Aardman 登上荧幕 50 周年，BBC 与其合作推出三支 BBC One 圣诞台标及一小时节日氛围合集，11 月 28 日起播出。华莱士与格洛米挑大梁，致敬《Gladiators》《Strictly Come Dancing》《The Traitors》等热门节目，并埋入彩蛋——格洛米翻看《Strictly Come Barking》，小羊肖恩顶着刘海坐在圆桌旁。BBC 首席内容官称台标捕捉了节日团聚精神。",
       "images": [
         "assets/c8ac4f53a1acaa52.webp",
         "assets/42d40ad903b61282.webp"
@@ -1139,7 +1162,7 @@
       "link": "https://www.creativeboom.com/news/how-saint-urbain-made-a-logo-by-pouring-chilli-oil-onto-a-desk/",
       "date": "2026-12-07T06:45:00+00:00",
       "title": "Saint-Urbain 用辣椒油在桌上「画」出标志",
-      "summary": "设计工作室 Saint-Urbain 为新莎莎辣酱品牌 Casa Macha 打造视觉识别，将滴落的字体与手持勺子的卓柏卡布拉结合。原文为简短导言配图集，文字信息有限，仅说明标志以辣椒油为灵感创作。",
+      "summary": "洛杉矶与纽约双城工作室 Saint-Urbain 为厨师 Alejandro Silva 与 Melissa Cohn 的辣酱品牌 Casa Macha 打造视觉识别。品牌源于主厨快闪店的味噌花生莎莎，因需求持续独立成牌。创始人 Alex Ostroff 说客户要大胆有趣、货架表现力不输大牌。团队真把辣椒油倒在桌上写下歪斜字标，产品信息用 Perfektta 与 ABC Stefan 收敛；明黄配深色字提升辨识度，吉祥物卓柏卡布拉源自工作室玩笑。",
       "images": [
         "assets/26acf533e695682f.webp",
         "assets/32034cd37ff3883e.webp",
