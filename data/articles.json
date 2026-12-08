@@ -1,23 +1,868 @@
 {
-  "generatedAt": "2026-12-07T10:08:41.339915+00:00",
+  "generatedAt": "2026-12-08T04:24:16.323164+00:00",
   "windowDays": 5,
-  "sources": [
-    "Hypebeast",
-    "Jing Daily",
-    "Field Mag",
-    "Highsnobiety",
-    "WWD",
-    "Vogue Business",
-    "Ladymax",
-    "BoF",
-    "Wired",
-    "It's Nice That",
-    "Creative Boom",
-    "FashionSnap",
-    "Dezeen",
-    "Glow Up Magazine"
-  ],
+  "sources": ["Hypebeast", "Jing Daily", "Field Mag", "Highsnobiety", "WWD", "Vogue Business", "Ladymax", "BoF", "Wired", "It's Nice That", "Creative Boom", "FashionSnap", "Dezeen", "Glow Up Magazine", "Pitchfork", "The FADER", "Billboard", "Consequence", "weiv", "IZM", "Korean Indie", "Idolology"],
   "articles": [
+    {
+      "id": "5eb2f3daf330",
+      "source": "bill",
+      "sourceName": "Billboard",
+      "link": "https://www.billboard.com/music/music-news/mariah-carey-super-bowl-2027-national-anthem-lainey-wilson-john-legend-1236398467/",
+      "date": "2026-12-08T04:02:19+00:00",
+      "title": "Mariah Carey 将为 2027 超级碗献唱国歌",
+      "summary": "NFL 宣布 Mariah Carey 将在 2027 年 2 月 14 日于 SoFi 体育场举行的第 61 届超级碗开场前演唱美国国歌，Lainey Wilson 与 John Legend 分别献唱《America the Beautiful》和《Lift Every Voice and Sing》。这是 Carey 时隔 25 年再度登上超级碗国歌舞台。本届中场秀由 Jay-Z 领衔。她持有 solo 艺人 Billboard Hot 100 冠军单曲最多的纪录，共 19 首。",
+      "images": [
+        "assets/95d358d9ebcf419d.jpg"
+      ]
+    },
+    {
+      "id": "52bf899ff07a",
+      "source": "bill",
+      "sourceName": "Billboard",
+      "link": "https://www.billboard.com/photos/zhang-hanrui-billboard-china-global-no-1s-1236397685/",
+      "date": "2026-12-08T04:00:39+00:00",
+      "title": "张汉睿凭《Baby's Horizon》登顶 Billboard 中国 Global No.1s",
+      "summary": "2026 年 Billboard 中国 Global No.1s 由 Billboard 中国与 TME 榜单联合发布，TF 家族四代练习生张汉睿凭原创单曲《Baby's Horizon》夺冠。该曲于 10 月 18 日他生日当天发行，迅速登顶 TME 音乐榜日榜、连续两周称霸周榜并获白金认证。张汉睿包办词曲、编曲与制作，展现对音乐风格的实验精神，也让年轻音乐人的创作被更多听众看见。",
+      "images": []
+    },
+    {
+      "id": "496e7d050223",
+      "source": "fashion",
+      "sourceName": "FashionSnap",
+      "link": "https://www.fashionsnap.com/article/2026-12-08/new-era-number-nine-takahiro-miyashita/",
+      "date": "2026-12-08T03:57:05+00:00",
+      "title": "New Era 携手宫下贵裕 NUMBER(N)INE 推出 GORE-TEX 帽款",
+      "summary": "New Era 与设计师宫下贵裕主理的 Number(N)ine 合作推出联名帽款，12 月 9 日 21 时 9 分在品牌官方网店先行发售，12 月 10 日登陆 New Era 官网。联名以宫下偏爱的五片式 Jet Cap 为原型，黑色帽身饰以刺绣信息，并采用 GORE-TEX 面料兼顾造型与机能，定价 16500 日元。",
+      "images": [
+        "assets/106e049c6d47056a.jpg",
+        "assets/514fbd0c0cedb71e.jpg",
+        "assets/8448e94e753989b2.jpg",
+        "assets/7104cd30df31a92c.jpg",
+        "assets/3d0a465e2bc64b55.jpg",
+        "assets/d90f552c652c9e16.jpg",
+        "assets/2e8e0cd463ac053e.jpg"
+      ]
+    },
+    {
+      "id": "7b896f089e35",
+      "source": "hype",
+      "sourceName": "Hypebeast",
+      "link": "https://hypebeast.cn/2026/12/extremely-limited-virgil-abloh-archive-nike-air-force-1-low-desert-sand-drops-via-ticket-holder-raffle",
+      "date": "2026-12-08T03:22:10+00:00",
+      "title": "Virgil Abloh Archive x Nike Air Force 1 Low「Desert Sand」持票者专属抽签",
+      "summary": "为庆祝《Virgil Abloh: The Codes》在纽约开幕，Nike 与 Virgil Abloh Archive 推出限量 Air Force 1 Low「Desert Sand」，通过 EQL 平台独家开放给展览持票者抽签，不另作公开发售。展览于 2026 年 12 月 10 日至 2027 年 1 月 18 日在 The Shed 举行。此次抽签全部收益捐予 Virgil Abloh Foundation。",
+      "images": [
+        "assets/280004eaf257dc00.jpg",
+        "assets/8c05804bbad5813b.jpg",
+        "assets/39b37da6d86fb287.jpg"
+      ]
+    },
+    {
+      "id": "2442878e7ee6",
+      "source": "hype",
+      "sourceName": "Hypebeast",
+      "link": "https://hypebeast.cn/2026/12/the-north-face-skims-winter-2026-collaboration-collection-release-info",
+      "date": "2026-12-08T03:18:12+00:00",
+      "title": "The North Face x SKIMS 2026 冬季联名系列登场",
+      "summary": "The North Face 与 Kim Kardashian 主理的 SKIMS 第三度合作，冬季联名系列加入专属迷彩图案、全新剪裁与更丰富配色。系列以体积与线条对比为基础，内层贴身打底搭配立体外套，运用灰迷彩、梅红与薰衣草紫。广告由 Jackie Nickerson 在新西兰取景。系列于美东时间 12 月 10 日 9 时通过双方官网及指定门店发售。",
+      "images": [
+        "assets/a0a72474e5e53f99.jpg",
+        "assets/4d51cb4ca30d760b.jpg",
+        "assets/700f80ea99585d6a.jpg",
+        "assets/93061af0feb13967.jpg",
+        "assets/f9a802e559adbd45.jpg",
+        "assets/22abd326ff876299.jpg",
+        "assets/650b31453adb48e9.jpg",
+        "assets/203aac6967f70700.jpg"
+      ]
+    },
+    {
+      "id": "332cfeef76d0",
+      "source": "cons",
+      "sourceName": "Consequence",
+      "link": "https://consequence.net/2026/12/mariah-carey-to-sing-national-anthem-at-super-bowl-lxi/",
+      "date": "2026-12-08T03:17:09+00:00",
+      "title": "Mariah Carey 将献唱第 61 届超级碗国歌",
+      "summary": "Mariah Carey 将为 2027 年 2 月 14 日在加州 SoFi 体育场举行的第 61 届超级碗演唱国歌，与 JAY-Z 领衔的中场秀共同构成演出阵容。John Legend 演唱《Lift Every Voice and Sing》，Lainey Wilson 献唱《America the Beautiful》。比赛将通过 ESPN、ABC、Univision 转播，并在 Disney+ 上线，还将在 IMAX 影院放映。",
+      "images": [
+        "assets/56e91037e06257aa.jpg"
+      ]
+    },
+    {
+      "id": "49cf0563420c",
+      "source": "hype",
+      "sourceName": "Hypebeast",
+      "link": "https://hypebeast.cn/2026/12/supreme-winter-2026-tees-release-info",
+      "date": "2026-12-08T03:14:49+00:00",
+      "title": "Supreme 公开 2026 冬季 T-Shirt 系列发售情报",
+      "summary": "Supreme 揭晓 2026 冬季 T-Shirt 系列，带来 5 款全新图案 T 恤，涵盖短袖与长袖剪裁。其中「Drugs L/S Tee」是唯一长袖款，饰有 Myles Underwood 的原创作品；Angels Pond 为「Holy Night Tee」作画，Weirdo Dave 为「Irises Tee」提供图案，另有「Horus Tee」与「Crypt Tee」。系列 12 月 10 日起发售，亚洲 12 月 12 日上市。",
+      "images": [
+        "assets/0df1cf5b1f2b42af.jpg",
+        "assets/53e8260c8abf4a0e.jpg",
+        "assets/55c198a95307a785.jpg",
+        "assets/79109b7651f6a82b.jpg",
+        "assets/ac266461d83b0271.jpg",
+        "assets/515d9e707cf53c55.jpg",
+        "assets/cdc29497739bc830.jpg",
+        "assets/f9743fd7caf99038.jpg"
+      ]
+    },
+    {
+      "id": "4cfbab3ad42e",
+      "source": "hype",
+      "sourceName": "Hypebeast",
+      "link": "https://hypebeast.cn/2026/12/alo-2026-winter-atelier-collection-release",
+      "date": "2026-12-08T03:10:15+00:00",
+      "title": "ALO 发布 2026 Winter Atelier 系列，首推男装",
+      "summary": "ALO 发布 2026 Winter Atelier 系列，带来该支线 2022 年诞生以来首个男装系列。品牌从阿尔卑斯山景与雪后休闲文化汲取灵感，女装以深宝石红为主色并首度引入费尔岛针织纹样，男装涵盖派克大衣、廓形羽绒服与羊毛羊绒针织。品牌还在法国高雪维尔开设限时空间与 ALO Snow Club。",
+      "images": [
+        "assets/4abf51f8488c842a.jpg",
+        "assets/fad96f9152f53784.jpg",
+        "assets/17b85836a6412b98.jpg",
+        "assets/c33357581638cd02.jpg",
+        "assets/c28a1b3ee08fcc61.jpg",
+        "assets/eef755e2684a4b62.jpg",
+        "assets/a634a26780d9af5e.jpg",
+        "assets/7fd1c500080d64c8.jpg"
+      ]
+    },
+    {
+      "id": "9f9b2000e8dc",
+      "source": "bill",
+      "sourceName": "Billboard",
+      "link": "https://www.billboard.com/music/music-news/alphatheta-social-connection-study-best-friend-partner-1236398324/",
+      "date": "2026-12-08T02:48:56+00:00",
+      "title": "研究：逾半乐迷在舞池结识伴侣或挚友",
+      "summary": "Pioneer DJ 母公司 AlphaTheta 委托的研究显示，英国及欧洲 18 至 45 岁人群中，52% 曾通过本地音乐场景结识伴侣或挚友。这项由 One Poll 在英、德、法、荷八千人中进行的调查还发现，72% 在当地音乐活动中建立过难忘连结，包括找到挚友、融入社群或接触新曲风。结果随品牌短片《Shoutout to You》发布。",
+      "images": [
+        "assets/33688ec3950bbe42.jpg"
+      ]
+    },
+    {
+      "id": "2c716400e07a",
+      "source": "cons",
+      "sourceName": "Consequence",
+      "link": "https://consequence.net/2026/12/stewart-copeland-police-deranged-2027-orchestral-tour/",
+      "date": "2026-12-08T02:48:03+00:00",
+      "title": "Stewart Copeland 宣布 2027 年「Police Deranged」管弦巡演",
+      "summary": "为庆祝 75 岁生日与 The Police 成立 50 周年，前乐队鼓手 Stewart Copeland 宣布「Police Deranged」管弦巡演于 2027 年 3 月启动、持续至 10 月。他将与交响乐团重新演绎乐队经典曲目，巡演覆盖北美、英国、南美、冰岛与澳大利亚。Copeland 表示熟悉的金曲配以新管弦音色，他本人也在鼓技上越发纯熟。",
+      "images": [
+        "assets/47f2dffac993e36e.jpg"
+      ]
+    },
+    {
+      "id": "de24d3412150",
+      "source": "bill",
+      "sourceName": "Billboard",
+      "link": "https://www.billboard.com/music/chart-beat/pink-floyd-dark-side-of-the-moon-1000-weeks-billboard-200-1236398155/",
+      "date": "2026-12-08T02:02:00+00:00",
+      "title": "Pink Floyd《The Dark Side of the Moon》在 Billboard 200 满 1000 周",
+      "summary": "Pink Floyd 的《The Dark Side of the Moon》在 12 月 12 日榜单上迎来第 1000 个非连续在榜周，排名由第 147 位升至第 123 位，继续保有 Billboard 200 在榜周数最长专辑纪录。该专辑 1973 年发行，1983 年成为榜史上在榜最久专辑并保持至今。它曾连续在榜 813 周中的 741 周，2009 年榜单规则放宽后回归。",
+      "images": [
+        "assets/fe593a3d76038cd8.jpg"
+      ]
+    },
+    {
+      "id": "b9501835c225",
+      "source": "fashion",
+      "sourceName": "FashionSnap",
+      "link": "https://www.fashionsnap.com/article/2026-12-08/potr-pokemon/",
+      "date": "2026-12-08T01:55:11+00:00",
+      "title": "POTR 携手宝可梦推出 30 周年联名包袋",
+      "summary": "吉田卡班的 POTR 品牌为宝可梦 30 周年推出联名系列，12 月 23 日起在日本 PORTER STORE 与 POTR STORE 发售，官网 12 月 9 日至 15 日抽选。系列以「冒险」「旅行」为主题推出背包、托特包、工具包等 5 款，内衬饰有皮卡丘与百变怪表情，五金采用皮卡丘黄并点缀闪电刺绣。另有钥匙扣与 T 恤等商品。",
+      "images": [
+        "assets/b4f25a16867724fb.jpg",
+        "assets/662d528399d2ed2a.jpg",
+        "assets/a88cccd99362c61c.jpg",
+        "assets/17ad4834c8540a28.jpg",
+        "assets/c494e60148ff7ebf.jpg",
+        "assets/7a494264e4e5a526.jpg",
+        "assets/c31eb4a7c079da0c.jpg"
+      ]
+    },
+    {
+      "id": "477dc78cf33c",
+      "source": "glow",
+      "sourceName": "Glow Up Magazine",
+      "link": "https://glowupmag.com/magazine/%EB%8B%A4%EB%8B%88%EC%97%98-%EC%8B%9C%EC%A0%80%EC%9D%98-%EC%B7%A8%EB%AF%B8%EB%8A%94-%EB%82%9A%EC%8B%9C",
+      "date": "2026-12-08T01:52:57+00:00",
+      "title": "Daniel Caesar 的钓鱼爱好？",
+      "summary": "MISSION RANCH STUDIOS 总监 Camden 在社交账号公开几张用胶片相机拍摄的照片，记录 Daniel Caesar 与友人在河边度过闲暇时光。照片中他穿着钓鱼背心、笑容灿烂，还展示亲手钓起的彩虹鳟鱼。原文以图集为主、文字有限，仅说明这是一段暂时远离日常、享受爱好的片刻，配有照片与视频。",
+      "images": [
+        "assets/8be6a459f4e21ffb.webp",
+        "assets/74c27ffd81d39516.webp",
+        "assets/8366fa53ceb5dc84.webp"
+      ]
+    },
+    {
+      "id": "497202486387",
+      "source": "glow",
+      "sourceName": "Glow Up Magazine",
+      "link": "https://glowupmag.com/magazine/%EC%8A%A4%ED%82%B4%EC%8A%A4-x-%EB%85%B8%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4-%ED%98%91%EC%97%85-%EC%BB%AC%EB%A0%89%EC%85%98",
+      "date": "2026-12-08T01:50:08+00:00",
+      "title": "SKIMS x The North Face 联名系列公开",
+      "summary": "SKIMS 公开与 The North Face 的联名系列，将后者的技术力与前者贴近剪裁结合。系列核心是定制迷彩图案，白灰配色迷彩印在夹克与靴款上，短版蓬松羽绒服借图案营造立体感。此外还有压印双方 logo 的简洁单品，以及 leggings、手套等适合冬季的单品，可组成完整造型。这是两品牌第三次合作。",
+      "images": [
+        "assets/5abfb858a57fa3b8.webp",
+        "assets/c95d9a6b27fb6659.webp",
+        "assets/0b6350b15abcb9cc.webp",
+        "assets/a85db6d4ce732aeb.webp",
+        "assets/0f43ad1e3326a096.webp",
+        "assets/f91e41a8952b3ed7.webp",
+        "assets/51259668d6a01833.webp",
+        "assets/48c4e2f2b9ccf93c.webp"
+      ]
+    },
+    {
+      "id": "13896275dbf5",
+      "source": "fashion",
+      "sourceName": "FashionSnap",
+      "link": "https://www.fashionsnap.com/collection/anthem-a/2027ss/",
+      "date": "2026-12-08T01:47:23+00:00",
+      "title": "ANTHEM A 2027 春夏系列",
+      "summary": "ANTHEM A 发布 2027 年春夏系列，主题为「Everything In Its Right Place」。品牌 2021 年秋冬启动，主张将相反元素结合的「NEO MIXTURE STYLE」，跨越文化、时代与性别界限。原文主要为系列图集，文字部分为品牌与设计履历介绍，未提供可译的系列细节正文，故仅保留主题与品牌理念信息。",
+      "images": [
+        "assets/b5996dffc733a404.jpg",
+        "assets/a5f16f6f9f23e070.jpg",
+        "assets/18a9a2024e0f5431.jpg",
+        "assets/23d2437c0d2e52c0.jpg",
+        "assets/dfd955b991af4ea3.jpg",
+        "assets/b7899ce1ee530373.jpg",
+        "assets/186e8e4638114aeb.jpg"
+      ]
+    },
+    {
+      "id": "64d652007ba3",
+      "source": "bill",
+      "sourceName": "Billboard",
+      "link": "https://www.billboard.com/pro/sauce-walka-sex-trafficking-case-revealed-fbi-document/",
+      "date": "2026-12-08T01:39:09+00:00",
+      "title": "说唱歌手 Sauce Walka 性交易案细节披露",
+      "summary": "休斯敦说唱歌手 Sauce Walka（本名 Albert Walker Mondane）的性交易案细节在最新解封的法庭文件中披露。FBI 探员证词称，一名女性受害者指称 2020 至 2022 年间她在其控制下从事性工作，所得绝大部分被对方拿走并多次遭到殴打。文件还引用其社交媒体帖文作为证据。该案于 11 月由法官签发逮捕令，指控尚待司法程序审理。",
+      "images": [
+        "assets/0053403c84ffe3de.jpg",
+        "assets/5d310f3a6038eb98.jpg",
+        "assets/6dc94dd8bdc18b4d.jpg"
+      ]
+    },
+    {
+      "id": "9d3bcec856d0",
+      "source": "fashion",
+      "sourceName": "FashionSnap",
+      "link": "https://www.fashionsnap.com/article/2026-12-08/shinyakozuka-tsuchiyakaban-5th/",
+      "date": "2026-12-08T01:33:02+00:00",
+      "title": "SHINYAKOZUKA 与土屋鞄制造所第五度联名",
+      "summary": "SHINYAKOZUKA 与土屋鞄制造所皮革品牌 TSUCHIYA KABAN 的第五次联名将于 12 月 19 日发售。系列以酷似书包盖的托特包为原型，呼应「ISSUE #10」系列主题——摘下隐形眼镜时熟悉景色如水彩晕开的感觉，设计师小塚信哉逐只手绘。特殊涂料让笔迹立体，提供绿、蓝两色，大号 121000 日元。12 月 10 日在南青山举办现场手绘活动。",
+      "images": [
+        "assets/1fe565981a32a206.jpg",
+        "assets/4fecc0d3d8889dca.jpg",
+        "assets/47ab87d67715fb4e.jpg",
+        "assets/ed9e88e5886b5edb.jpg",
+        "assets/0678bee2767458f9.jpg",
+        "assets/dce641493a95c663.jpg",
+        "assets/f53b03590bcad22c.jpg"
+      ]
+    },
+    {
+      "id": "f4cfcf614594",
+      "source": "glow",
+      "sourceName": "Glow Up Magazine",
+      "link": "https://glowupmag.com/magazine/%EB%B0%94%EC%A1%B0-1199%EC%9D%98-%EB%91%90-%ED%95%9C%EA%B5%AD%EC%9D%B8-%EC%97%90%ED%94%BC%EC%99%80-%EC%86%8C%EA%B8%88%EC%9D%B4-%EB%A7%8C%EB%82%AC%EB%8B%A4",
+      "date": "2026-12-08T00:56:15+00:00",
+      "title": "BAPE 1199 的两位韩国人：Epi 与 Sogumm 同框",
+      "summary": "Epi 与 Sogumm 分享同框照片。Sogumm 刚在韩国完成 BAPE 1199 首次快闪，现场大排长龙，联名手链与既有手链、服饰系列亮相并迅速售罄。Epi 则是该品牌首个巴黎时装周秀场上唯一的韩国模特。原文为图集配简短说明，文字信息有限，仅记录两人因品牌结缘的同框。",
+      "images": [
+        "assets/76650b1cbe1a5c15.webp",
+        "assets/63fc990f01597a2f.webp"
+      ]
+    },
+    {
+      "id": "d8a6b0f04222",
+      "source": "glow",
+      "sourceName": "Glow Up Magazine",
+      "link": "https://glowupmag.com/magazine/%ED%88%AC%EB%AA%A8%EB%A1%9C%EC%9A%B0%EB%B0%94%EC%9D%B4%ED%88%AC%EA%B2%8C%EB%8D%94-%EC%9C%A0%EB%8B%88%EC%84%B8%ED%94%84-%EC%97%B0%EC%84%A4%EC%9E%90-%EC%84%A0%EC%A0%95",
+      "date": "2026-12-08T00:47:07+00:00",
+      "title": "Tomorrow X Together 获选联合国儿童基金会演讲嘉宾",
+      "summary": "Tomorrow X Together 将作为演讲嘉宾出席在纽约联合国总部大会厅举行的联合国儿童基金会成立 80 周年纪念活动。组合自 2025 年 9 月与 UNICEF 建立全球伙伴关系，通过「Together for Tomorrow」活动推动全球青少年心理健康。他们将在演讲中传递倾听彼此、共情的价值。UNICEF 韩国委员会秘书长表示，80 周年对韩国别有意义。",
+      "images": []
+    },
+    {
+      "id": "5ee91c0bba70",
+      "source": "glow",
+      "sourceName": "Glow Up Magazine",
+      "link": "https://glowupmag.com/magazine/%EC%A0%90%ED%94%84-%ED%8E%98%EC%8A%A4%ED%83%80-2027%EC%97%90%EC%84%9C-%EC%B2%B4%EC%9D%B8%EC%86%8C%EB%A7%A8-2%EA%B8%B0-%EC%9E%90%EA%B0%9D-%ED%8E%B8-%EC%A0%95%EB%B3%B4-%EA%B3%B5%EA%B0%9C",
+      "date": "2026-12-08T00:36:23+00:00",
+      "title": "Jump Festa 2027 将公开《电锯人》第二季暗杀篇情报",
+      "summary": "MAPPA 制作的《电锯人》第二季「暗杀篇」新情报将于 12 月 20 日在 Jump Festa 2027 公开。该篇延续剧场版《蕾塞篇》之后的故事，电次因拥有电锯人心脏而被各国刺客盯上，规模进一步扩大。活动将设暗杀篇专场舞台，电次配音演员户谷菊之介与特别嘉宾登台。原文未提供更多细节，外界关注是否会放出新预告或主视觉。",
+      "images": []
+    },
+    {
+      "id": "bf7e18a2f367",
+      "source": "wired",
+      "sourceName": "Wired",
+      "link": "https://www.wired.com/story/jensen-huang-and-nvidias-top-lawyer-cant-get-their-stories-straight/",
+      "date": "2026-12-08T00:15:08+00:00",
+      "title": "黄仁勋与英伟达首席法务官说法不一",
+      "summary": "周一公开的国会证词显示，英伟达总法律顾问 Tim Teter 对公司遵守美国出口管制的描述，在多个关键点上与 CEO 黄仁勋不一致。Teter 弱化了自己对合规的监督责任及追踪芯片位置的能力，并对客户 Megaspeed 相关知情情况给出不同说法。他称黄仁勋掌握的技术、商业与地缘信息范围极广。黄仁勋上周两次国会出席给出多项矛盾回答，本周四还将出席闭门听证。",
+      "images": [
+        "assets/b39d2613dcff763f.jpg"
+      ]
+    },
+    {
+      "id": "bb4986a87e57",
+      "source": "bof",
+      "sourceName": "BoF",
+      "link": "https://www.businessoffashion.com/articles/beauty/kitsch-acquired-marubeni/",
+      "date": "2026-12-07T23:03:33+00:00",
+      "title": "日本丸红收购美国护发品牌 Kitsch",
+      "summary": "独立护发与配饰品牌 Kitsch 将被日本综合商社丸红收购，成为其新美妆平台的核心。该品牌由 Cassandra Morales Thurswell 于 2010 年创立。原文仅有简短摘要，未提供更多可译正文，故只保留这笔收购的核心事实。",
+      "images": [
+        "assets/52febda0edb27e71.jpg"
+      ]
+    },
+    {
+      "id": "43244ba78a31",
+      "source": "pitch",
+      "sourceName": "Pitchfork",
+      "link": "https://pitchfork.com/story/fka-twigs-is-the-best-part-of-don-tolivers-vogue-video/",
+      "date": "2026-12-07T23:03:26+00:00",
+      "title": "Pitchfork：FKA twigs 是 Don Toliver《Vogue》MV 最亮眼的部分",
+      "summary": "Don Toliver 周五发行第六张专辑《Nitrous》，嘉宾阵容包括 Ye、SZA、The-Dream、Usher 与 FKA twigs。后者不仅参与 Tame Impala 联合制作的单曲《Vogue》，还在 Jordan Hemingway 执导的 MV 中大幅出镜。影片延续未来感全白配色，置于末日废土场景，而 twigs 的 voguing 段落令人想起她早年的《Glass & Patron》。",
+      "images": [
+        "assets/d5bd8423bd845410.png"
+      ]
+    },
+    {
+      "id": "f61b689bd43d",
+      "source": "highs",
+      "sourceName": "Highsnobiety",
+      "link": "https://www.highsnobiety.com/p/adidas-bw-00s-shoes/",
+      "date": "2026-12-07T23:03:23+00:00",
+      "title": "adidas 将军旅风运动鞋改造成复古滑板鞋 BW 00s",
+      "summary": "adidas 将 BW Army 改造成厚底复古滑板鞋 BW 00s，相当于给军旅训练鞋套上 Campus 00s 的处理：加厚鞋底、加宽鞋舌、蓬松鞋面，走 Y2K 滑板风。该款并非 ADV 滑板系列，只是造型上像滑板鞋。首发通用版保留 BW Army 鞋面，加入麂皮、帆布、翻毛皮与交叉三条纹。已在 adidas 官网发售，售价 120 美元。",
+      "images": [
+        "assets/e4065e0e37b86e6b.avif",
+        "assets/0e5ddec5d707560a.avif",
+        "assets/0742022ebb53d4e2.jpg"
+      ]
+    },
+    {
+      "id": "5793b76fbc03",
+      "source": "highs",
+      "sourceName": "Highsnobiety",
+      "link": "https://www.highsnobiety.com/p/adidas-formotion-f50-loafer-black/",
+      "date": "2026-12-07T23:01:17+00:00",
+      "title": "adidas 推出全黑 Formotion F50 乐福鞋",
+      "summary": "adidas 为 Formotion F50 Loafer 推出全黑配色，被形容为迄今最干净的款式。鞋面延续麂皮与网眼乐福鞋造型，搭配 Formotion F50 鞋底，为偏正式的轮廓带来运动鞋级舒适感，外形近似 New Balance 1906L。该款已在 Billy's 网站发售，售价 19800 日元（约 123 美元）。",
+      "images": [
+        "assets/8eb513bfdf6864ce.avif",
+        "assets/40a7ce497cea0d77.avif",
+        "assets/e60d960749310c8d.jpg"
+      ]
+    },
+    {
+      "id": "ef6e3f1c5958",
+      "source": "fashion",
+      "sourceName": "FashionSnap",
+      "link": "https://www.fashionsnap.com/article/theginza-ceo-interview/",
+      "date": "2026-12-07T23:00:24+00:00",
+      "title": "THE GINZA 社长谈成长战略：与美学共鸣的伙伴同行",
+      "summary": "资生堂高端护肤品牌 THE GINZA 在伊势丹新宿店开设百货首家常设店。2026 年品牌还在京都嘉佩乐酒店推出首个水疗护理，并在仙台开设东北首家常设柜。社长堀井清美回顾这一年为「大幅成长的一年」，表示疫情后人们更关注自身肌肤，百货快闪验证了客群，与伊势丹反复沟通后确信合作。她强调品牌不追逐潮流，重视体验与肌肤洞察。",
+      "images": [
+        "assets/d21488fa1751cab3.jpg",
+        "assets/456a9bdff6c0156b.jpg",
+        "assets/54b1024fc0e87dd4.jpg",
+        "assets/f5b09fdd4f256b0a.jpg",
+        "assets/dea9f6ef8f4ed2ef.jpg",
+        "assets/5545642e74ce583d.jpg",
+        "assets/eb508c92ce163682.jpg",
+        "assets/5409de61661b7b86.jpg"
+      ]
+    },
+    {
+      "id": "e3659856d0a3",
+      "source": "bof",
+      "sourceName": "BoF",
+      "link": "https://www.businessoffashion.com/news/luxury/why-kering-bought-minority-stake-willy-chavarria/",
+      "date": "2026-12-07T23:00:00+00:00",
+      "title": "开云集团为何入股 Willy Chavarria",
+      "summary": "法国奢侈品集团对这位纽约设计师的文化热度与忠实客群做出选择性押注，同时为品牌提供全球化扩张的运营支持，而不削弱其控制权。原文为简短摘要，未提供更多可译正文，故仅保留投资的核心逻辑。",
+      "images": [
+        "assets/e03f61a6f47847e9.jpg"
+      ]
+    },
+    {
+      "id": "f962487dd23b",
+      "source": "highs",
+      "sourceName": "Highsnobiety",
+      "link": "https://www.highsnobiety.com/p/slam-city-new-balance-numeric-440v2/",
+      "date": "2026-12-07T22:59:26+00:00",
+      "title": "Slam City 的 New Balance 联名鞋兼具滑板与越野造型",
+      "summary": "伦敦老牌滑板店 Slam City Skates 为庆祝 40 周年推出与 New Balance Numeric 的联名 440v2。鞋款为干净的米白色，采用透气麂皮鞋面、蓝色皮革点缀与红色品牌细节，并配上常见于户外鞋的抽绳系带。随鞋附赠滑板场地图，鞋领内侧「Four Forty For Forty」字样呼应周年。12 月 14 日在 NB 官网发售，定价 100 美元。",
+      "images": [
+        "assets/3f11ed94f29cd1b3.avif",
+        "assets/25abec6caf2a1a1c.jpg"
+      ]
+    },
+    {
+      "id": "3179f22bf15a",
+      "source": "highs",
+      "sourceName": "Highsnobiety",
+      "link": "https://www.highsnobiety.com/p/jordan-1-element-low-iron-grey/",
+      "date": "2026-12-07T22:56:12+00:00",
+      "title": "灰色 GORE-TEX Air Jordan 1 Element Low 呼应冬日气息",
+      "summary": "Nike 推出「Iron Grey」配色的 Jordan 1 Element Low A/T，灰色调与阴冷的冬日氛围相称。鞋款保留防水处理与 ACG 越野鞋同款的厚实防滑大底，同时采用经典 Air Jordan 1 鞋面，更易日常搭配。本周除铁灰外还推出「Dark Obsidian」配色，均适合寒冷季节轮换穿着。已在 Nike 日本官网发售，售价 29700 日元。",
+      "images": [
+        "assets/1d2176d4f164c9e2.jpg",
+        "assets/c7b70190b2c8732a.avif",
+        "assets/09f0bfa98d82c34a.jpg"
+      ]
+    },
+    {
+      "id": "5377c6771a20",
+      "source": "pitch",
+      "sourceName": "Pitchfork",
+      "link": "https://pitchfork.com/story/nts-launches-london-festival-with-atlas-sound-still-house-plants-more/",
+      "date": "2026-12-07T22:42:37+00:00",
+      "title": "NTS 电台在伦敦举办音乐节，Atlas Sound 等加盟",
+      "summary": "NTS Radio 将于 4 月在伦敦多个场地举办为期近一周的「NTS LDN」音乐节，并公布首批阵容，包括 Heavensouls、Helen、Klein、Merzbow、Still House Plants，以及久未露面的 Vashti Bunyan 和刚发行 15 年来首张个人专辑《Thanatos》的 Atlas Sound。更多艺人将在接下来一周陆续公布。",
+      "images": [
+        "assets/2f33275aa68332f0.jpg"
+      ]
+    },
+    {
+      "id": "c5c6fa77b391",
+      "source": "wwd",
+      "sourceName": "WWD",
+      "link": "https://wwd.com/footwear-news/shoe-trends/avengers-doomsday-fan-event-shoes-florence-pugh-aquazzura-1239484334/",
+      "date": "2026-12-07T22:25:14+00:00",
+      "title": "《复仇者联盟：末日》英国粉丝活动红毯鞋履盘点",
+      "summary": "漫威《复仇者联盟：末日》宣传行程升温，主演们近日在伦敦粉丝活动亮相，鞋履造型从缎面高跟到慵懒靴款各具看点。Florence Pugh 延续对 Aquazzura 的偏爱，穿黑色厚底 Aimee 凉鞋搭配 Iris van Herpen 高定裙；Vanessa Kirby 以 Christian Louboutin 银色缎面 Iriza 尖头鞋呼应 McQueen 春装。影片 12 月 18 日上映。",
+      "images": [
+        "assets/a806793396f023a2.jpg",
+        "assets/f11e8cbb023d6e80.jpg",
+        "assets/7cd8cea4688cf9a3.jpg",
+        "assets/59b4d7ae5d64dbf4.jpg",
+        "assets/7d1f02ed2c686beb.jpg",
+        "assets/925b90343ab2352d.jpg",
+        "assets/d8c39bc1b58a1b79.jpg",
+        "assets/a475bbbee89e7550.jpg"
+      ]
+    },
+    {
+      "id": "0433e80321d4",
+      "source": "highs",
+      "sourceName": "Highsnobiety",
+      "link": "https://www.highsnobiety.com/p/new-balance-district-vision-mittens/",
+      "date": "2026-12-07T22:22:00+00:00",
+      "title": "New Balance 跑步连指手套为腕表爱好者设计",
+      "summary": "New Balance 与 District Vision 合作推出 Windowed Running Mittens，在手腕处开小口，让佩戴者在运动中也能看时间，有亚麻灰与实验室灰两色。鞋款方面还推出低调版 SC Rebel 跑鞋与 Momoka Pacer NB 运动太阳镜。文章以幽默笔调调侃这类手套其实是给腕表爱好者「炫表」用的。已在 District Vision 发售。",
+      "images": [
+        "assets/f7c694ce7862dad7.avif",
+        "assets/8539576d6879f21d.avif",
+        "assets/95bea4821066d016.avif",
+        "assets/dd4564d8b4109b41.avif",
+        "assets/808346fe0bb531c1.avif",
+        "assets/6c82070a8136122a.jpg"
+      ]
+    },
+    {
+      "id": "c800e876997c",
+      "source": "wired",
+      "sourceName": "Wired",
+      "link": "https://www.wired.com/story/farmers-dog-food-treats-review-impressions/",
+      "date": "2026-12-07T22:01:05+00:00",
+      "title": "The Farmer's Dog 鲜食狗粮体验：让挑食爱犬清空食盆",
+      "summary": "作者以自己两岁的迷你金毛 Howie 为测试对象，它原对狗粮兴致缺缺。首次订购需填写问卷制定喂养计划，两天后冷链送达的熟食冷冻餐点改变了它的态度。文章记录了开箱、储存与喂食过程，属消费体验评测，核心是更新鲜的食材与可靠成分能否让挑食的狗重新爱上吃饭。",
+      "images": [
+        "assets/e6f3f544e158aafc.jpg",
+        "assets/82b8b448f324a801.jpg",
+        "assets/1d4ca129f0c33793.jpg",
+        "assets/5b2ac97ec97ec553.jpg"
+      ]
+    },
+    {
+      "id": "e5880e057d76",
+      "source": "wwd",
+      "sourceName": "WWD",
+      "link": "https://wwd.com/footwear-news/shoe-trends/kim-kardashian-f1-abu-dhabi-grand-prix-chicago-saint-shoes-1239483730/",
+      "date": "2026-12-07T21:55:33+00:00",
+      "title": "Kim Kardashian 带娃亮相阿布扎比 F1，鞋履亲子呼应",
+      "summary": "Kim Kardashian 带着三个年幼孩子在阿布扎比 Yas Marina 赛道围场观赛，支持男友、法拉利车手 Lewis Hamilton 的 2026 F1 收官战，鞋履与孩子们巧妙呼应。她身穿定制灰色 Rick Owens 挂脖长裙，脚踩浅灰 Manolo Blahnik 系带凉鞋。长女 North 未到场。文章盘点了她与孩子们的造型细节。",
+      "images": [
+        "assets/8d7e75955caf244a.jpg",
+        "assets/6c2dfadd411d398b.jpg",
+        "assets/3d29cd26db6909f5.jpg",
+        "assets/7df9595eae9c9fa0.jpg",
+        "assets/6a16e2d321ef95d1.jpg",
+        "assets/ece96d31a35b776c.jpg",
+        "assets/57918eac038c0683.jpg",
+        "assets/9a46be895a9ae090.jpg"
+      ]
+    },
+    {
+      "id": "e15441dd8545",
+      "source": "wired",
+      "sourceName": "Wired",
+      "link": "https://www.wired.com/story/nasas-first-roman-space-telescope-images-new-era-astronomy/",
+      "date": "2026-12-07T21:50:54+00:00",
+      "title": "NASA 罗曼太空望远镜首批影像开启天文学新纪元",
+      "summary": "NASA 的 Nancy Grace Roman 太空望远镜公布首批影像，包括数千个星系、恒星与行星诞生的星云，以及银河系中心超大质量黑洞周围的恒星。望远镜 2026 年 8 月 30 日发射，分辨率与哈勃相当、视场约大 100 倍，预计观测逾十亿星系、发现多达 20 万颗新行星。因轨道修正极小，燃料足够运行至少 22 年，部分科学家看到影像激动落泪。",
+      "images": [
+        "assets/85ade5f40007c2f2.jpg",
+        "assets/5632cda5e1919871.jpg",
+        "assets/953c305c1eba51a8.jpg",
+        "assets/b7783bf18365d4ef.jpg",
+        "assets/c1fdca743e5892b5.jpg",
+        "assets/974b47ff456b2e13.jpg"
+      ]
+    },
+    {
+      "id": "c13d7f92ec9d",
+      "source": "wwd",
+      "sourceName": "WWD",
+      "link": "https://wwd.com/footwear-news/shoe-trends/emily-blunt-christopher-nolan-uggs-matt-damon-1239484649/",
+      "date": "2026-12-07T21:47:04+00:00",
+      "title": "Emily Blunt 透露如何说服「讨厌 UGG」的诺兰穿上它",
+      "summary": "Christopher Nolan 不爱 UGG 鞋在圈内众所周知。Emily Blunt 与 Matt Damon 做客 Variety「Actors on Actors」时旧话重提，两人在家都爱穿 UGG 拖鞋。Blunt 表示自己成功让诺兰穿上了这双鞋，但原文未透露具体经过。文章围绕明星趣闻与鞋履话题展开，未提供更多可译的细节正文。",
+      "images": [
+        "assets/511de93156015409.jpg",
+        "assets/dd3a72c5701f3506.jpg",
+        "assets/3b604ce9a7e8368f.jpg",
+        "assets/2c94de16a176562e.jpg",
+        "assets/fcceb64a4cddb59a.jpg",
+        "assets/0e15ec9158ab2c85.jpg",
+        "assets/b4bd58f28b22eba2.jpg",
+        "assets/32a98231be788915.jpg"
+      ]
+    },
+    {
+      "id": "1677cb3a6219",
+      "source": "wwd",
+      "sourceName": "WWD",
+      "link": "https://wwd.com/sourcing-journal/industry-news/leap-uber-eats-partnership-von-dutch-bombas-1239483800/",
+      "date": "2026-12-07T21:43:17+00:00",
+      "title": "更多时尚与生活方式品牌入驻 Uber Eats",
+      "summary": "Uber 与零售即服务平台 Leap 达成合作，今年假日季将 20 多个高端时尚、配饰与生活方式品牌带上 Uber Eats，覆盖美国 11 个主要市场，包括 Bad Birdie、Bombas、JW Pei、Von Dutch 等。用户可在应用内选择门店、搜索品牌、下单并实时追踪配送。这标志着 Uber 零售业务扩张，也反映实体店正转型为更灵活销售渠道。",
+      "images": [
+        "assets/8fdb1ffa4914b21e.jpg"
+      ]
+    },
+    {
+      "id": "c924f7312a8d",
+      "source": "bof",
+      "sourceName": "BoF",
+      "link": "https://www.businessoffashion.com/news/beauty/report-revlon-seeks-deal-to-refinance-15-billion-loan-at-hefty-cost/",
+      "date": "2026-12-07T21:36:59+00:00",
+      "title": "报道称 Revlon 寻求以高昂成本为 15 亿美元贷款再融资",
+      "summary": "拥有 Elizabeth Arden 与 Almay 等品牌的 Revlon 正寻求以高昂成本为 15 亿美元贷款再融资。该公司近年经历动荡，包括 2023 年在债权人所有权下完成破产重组。原文为简短摘要，未提供更多可译正文，故只保留这笔再融资的核心事实。",
+      "images": [
+        "assets/298dc7202303ce81.jpg"
+      ]
+    },
+    {
+      "id": "00c59731f9b6",
+      "source": "cons",
+      "sourceName": "Consequence",
+      "link": "https://consequence.net/2026/12/james-t-russell-compact-disc-pioneer-dead-95/",
+      "date": "2026-12-07T21:29:22+00:00",
+      "title": "激光唱片技术先驱 James T. Russell 逝世，终年 95 岁",
+      "summary": "物理学家 James T. Russell 因在光学数字记录领域的开创性工作为 CD 奠定基础，11 月 25 日在华盛顿州家中去世，终年 95 岁。1964 年起他思考用光束替代唱针，1970 年为其系统申请专利，比索尼与飞利浦 1982 年推出现代 CD 早十余年。他的设计虽是静止透明卡片而非旋转碟片，但光学记录、播放与纠错成为核心技术。",
+      "images": [
+        "assets/2f6aff44eb8ad82a.jpg"
+      ]
+    },
+    {
+      "id": "9eec701cb7ee",
+      "source": "wwd",
+      "sourceName": "WWD",
+      "link": "https://wwd.com/sourcing-journal/industry-news/cash-strapped-shoppers-feel-a-recession-despite-growth-1239484339/",
+      "date": "2026-12-07T21:25:34+00:00",
+      "title": "Credit Karma 数据：财富增长下的消费者仍感经济压力",
+      "summary": "Credit Karma 最新数据显示，美国家庭在信用评分与退休账户保持稳定的同时，正大量依赖债务与「先买后付」应对日常开销上涨。消费者在支出金额与品类上保持谨慎，却仍在消费。文章援引数据说明财务表象与实际体感之间的落差。",
+      "images": [
+        "assets/73aa463f1765d2c4.jpg"
+      ]
+    },
+    {
+      "id": "63756fe97b8e",
+      "source": "bof",
+      "sourceName": "BoF",
+      "link": "https://www.businessoffashion.com/briefings/luxury/can-jonathan-anderson-square-concept-and-commerce-at-dior/",
+      "date": "2026-12-07T20:59:22+00:00",
+      "title": "Jonathan Anderson 的 Dior 都柏林秀获得更清晰的回应",
+      "summary": "Jonathan Anderson 近期在都柏林呈现为 Dior 设计的第九个系列，完整而自信地表达了他对品牌的构想。随着销售回暖，未来几个季度将检验 Dior 能否延续这股势能。原文为简短摘要，未提供更多可译正文。",
+      "images": [
+        "assets/62249d199253ee90.jpg"
+      ]
+    },
+    {
+      "id": "bbbe06dadc64",
+      "source": "jing",
+      "sourceName": "Jing Daily",
+      "link": "https://jingdaily.com/posts/vietnam-says-919-million-trump-tower-project-planned-in-hanoi",
+      "date": "2026-12-07T20:42:00+00:00",
+      "title": "越南称将在河内建设 9.19 亿美元特朗普大厦项目",
+      "summary": "越南公布一项价值 23.9 万亿越南盾（约 9.19 亿美元）的特朗普品牌项目计划，选址河内，由特朗普家族企业拓展东南亚布局。项目包括 86 层、360 米高的塔楼、六层地下室与 30 栋别墅，占地约 3.4 公顷，计划 2027 年第三季度至 2033 年第三季度建设。这将是河内最高建筑，资金来源未披露。越南同时正与美国谈判贸易协议以应对高关税。",
+      "images": [
+        "assets/fcc4769b27d37031.jpg"
+      ]
+    },
+    {
+      "id": "98b14b878187",
+      "source": "pitch",
+      "sourceName": "Pitchfork",
+      "link": "https://pitchfork.com/story/dj-haram-cleo-reed-kelly-moran-and-more-sign-open-letter-in-wake-of-pioneer-works-palantir-party/",
+      "date": "2026-12-07T19:56:20+00:00",
+      "title": "DJ Haram、Cleo Reed 等联署抗议 Pioneer Works 为 Palantir 办派对",
+      "summary": "一群艺术家向布鲁克林非营利艺术机构 Pioneer Works 发表公开信，抗议其将数据监控公司 Palantir 的假日派对安排在场馆举办。签署者包括 DJ Haram、Kelly Moran、Cleo Reed、Deerhoof 等数十位音乐人。他们在信中表示将暂停参与该场馆活动，直至其满足艺术社群提出的要求。12 月 3 日的派对曾引发场外抗议。",
+      "images": [
+        "assets/5eefe6db7b162bc8.jpg"
+      ]
+    },
+    {
+      "id": "8e55e52de3ab",
+      "source": "pitch",
+      "sourceName": "Pitchfork",
+      "link": "https://pitchfork.com/story/underscores-reboots-canceled-shows-for-2027/",
+      "date": "2026-12-07T19:29:16+00:00",
+      "title": "Underscores 重启 2027 年取消的演出",
+      "summary": "Underscores 为担任 Charli xcx 巡演暖场而取消的 2026 年北美场次已重新排期，大部分集中在 2027 年 3 月，盐湖城场延至 5 月，由 umru 暖场。已退款的原票观众将优先购票，她把这批演出称为「Galleria North American Chapter Redemption」。她的第三张专辑《U》于 3 月发行，并获格莱美最佳舞曲/电子录音提名。",
+      "images": [
+        "assets/2d429da2cbd68fae.jpg"
+      ]
+    },
+    {
+      "id": "d489552feec8",
+      "source": "fader",
+      "sourceName": "The FADER",
+      "link": "https://www.thefader.com/2026/12/07/kelela-meshell-ndegeocello-essay-80-musicians-beloved-overlooked-albums",
+      "date": "2026-12-07T18:53:55+00:00",
+      "title": "Kelela 谈深刻影响她的 Meshell Ndegeocello 专辑",
+      "summary": "Kelela 为新书《On the Records: 80 Musicians on Beloved and Overlooked Albums》撰文，推荐 Meshell Ndegeocello 2005 年的专辑《The Spirit Music Jamia: Dance Of The Infidel》。她回忆世纪初在华盛顿穿梭于爵士、地下嘻哈与实验 R&B 场景时，这张专辑成为各种交汇的时刻，令她「彻底崩解」。书中还有 Blood Orange、Billie Eilish 等音乐人撰文。",
+      "images": [
+        "assets/f88bdd397d0cc9ca.jpg",
+        "assets/f90035dafaff5810.jpg"
+      ]
+    },
+    {
+      "id": "59857b75eb67",
+      "source": "fader",
+      "sourceName": "The FADER",
+      "link": "https://www.thefader.com/2026/12/07/nts-radio-festival-2027-announce-merzbow-london",
+      "date": "2026-12-07T18:39:16+00:00",
+      "title": "NTS Radio 宣布在伦敦举办年度音乐节",
+      "summary": "NTS Radio 公布新年度音乐节「NTS London」首批阵容，2027 年 4 月 13 日至 18 日在伦敦多个场地举行。确认艺人包括 James Ferraro、Merzbow、klein、Liz Harris（Grouper）领衔的盯鞋乐队 Helen、Vashti Bunyan 与 Still House Plants。门票通过 DICE 开售，完整阵容待公布。音乐节延续电台 15 周年活动。",
+      "images": [
+        "assets/4efa719dd81fe1cb.jpg",
+        "assets/c6c58931a00db849.jpg"
+      ]
+    },
+    {
+      "id": "9211416f09ff",
+      "source": "pitch",
+      "sourceName": "Pitchfork",
+      "link": "https://pitchfork.com/story/burial-dub-cameron-winter-pz-and-more-this-weeks-pitchfork-selects-playlist/",
+      "date": "2026-12-07T18:10:30+00:00",
+      "title": "Pitchfork 本周精选歌单：Burial、Cameron Winter 等",
+      "summary": "Pitchfork 每周精选歌单汇集编辑与撰稿人循环播放的歌曲，唯一标准是「愿意推荐给朋友的作品」。本周入选包括 Burial 的《Later》、Thaiboy Digital 与 Eurohead 的合作曲、Cameron Winter 与 Dave Harrington 的《Nausicaä》、Pz' 的《D02s》、Roc Marciano 与 Q-Tip 合作的《Taxidermy》等，涵盖电子、说唱、独立等风格。",
+      "images": [
+        "assets/1780a5d0dc47ca1d.png"
+      ]
+    },
+    {
+      "id": "9f0d5670ca7c",
+      "source": "fader",
+      "sourceName": "The FADER",
+      "link": "https://www.thefader.com/2026/12/07/pioneer-works-open-letter-palantir-holiday-party",
+      "date": "2026-12-07T18:07:54+00:00",
+      "title": "艺术家联署抗议 Pioneer Works 接待 Palantir 派对",
+      "summary": "在 Pioneer Works 将场馆租给数据分析公司 Palantir 举办假日派对后，曾在此演出或展出的艺术家与音乐人联署公开信，包括 Kelly Moran、Cleo Reed、OHYUNG、DJ Haram 等。他们要求涉事领导说明决策过程并辞职、披露活动收入、向相关公益事业捐款，并保障受影响员工权益。事件还导致该场馆年度 Press Play 书展取消。",
+      "images": [
+        "assets/f8885535e95dcbfc.jpg"
+      ]
+    },
+    {
+      "id": "ce34f4167588",
+      "source": "dezeen",
+      "sourceName": "Dezeen",
+      "link": "https://www.dezeen.com/2026/12/07/elmo-studios-infinite-machine-electric-bike-showroom-headquarters-queens/",
+      "date": "2026-12-07T18:00:00+00:00",
+      "title": "Elmo Studios 将皇后区旧木工厂改造成电动车展厅",
+      "summary": "纽约建筑事务所 Elmo Studios 把长岛市一间废弃木工仓库改造成电动车品牌 Infinite Machine 的展厅、工坊与办公室。1 万平方英尺空间保留裸露钢构、彩绘砖墙与抛光混凝土地面，以极简金属美学呼应车辆设计。展厅位于前部，透过卷帘门向路人展示；车辆如雕塑般陈列在悬浮展台上，上方悬挂同比例灯箱。设计核心是让访客见证组装与测试过程。",
+      "images": [
+        "assets/64b34cf5ac36faf2.jpg",
+        "assets/ae6df0928934f0be.jpg",
+        "assets/485c125c1cd5d4ee.jpg",
+        "assets/bde8b3ca3062b977.jpg",
+        "assets/0b4fc5ac5374af1d.jpg"
+      ]
+    },
+    {
+      "id": "d6dcac78cf95",
+      "source": "fader",
+      "sourceName": "The FADER",
+      "link": "https://www.thefader.com/2026/12/07/bouyon-infectious-dominica-genre-wck-band-asa-bantan",
+      "date": "2026-12-07T17:50:12+00:00",
+      "title": "探访风靡全球的加勒比节奏 bouyon",
+      "summary": "作者在多米尼克世界克里奥尔音乐节期间探究 bouyon 这一快速、以鼓与键盘节奏为核心的音乐类型。它自 1980 年代兴起，虽近年走红，根基未变——WCK 乐队 1980 年代首支热门曲《Balance Batty》的节拍与 2025 年 Miimii KDS 的热单如出一辙。作者采访了 WCK 乐队创始人之一 Cornell「Fingaz」Philip，他回忆把传统节奏改编成电子鼓点的过程。",
+      "images": [
+        "assets/13b7d24449065e27.jpg",
+        "assets/b95f47f5db09b38f.jpg",
+        "assets/0586f7f39917cb00.jpg",
+        "assets/8284242a2ef40588.jpg",
+        "assets/340fa57feceaffb8.jpg",
+        "assets/1bf39e21c1bd228f.jpg",
+        "assets/d90a4850c039edd0.jpg",
+        "assets/49b2bcb32e570737.jpg"
+      ]
+    },
+    {
+      "id": "7b12f19fb7ac",
+      "source": "lady",
+      "sourceName": "Ladymax",
+      "link": "https://news.ladymax.cn/202612/07-39886.html",
+      "date": "2026-12-07T16:11:00+00:00",
+      "title": "深度｜随 Jonathan Anderson 回到都柏林，Dior 为何渐入佳境？",
+      "summary": "Dior 将 2027 秋季系列带到都柏林圣三一学院老图书馆，成为爱尔兰全国盛事。42 岁的创意总监 Jonathan Anderson 生于北爱尔兰，职业起步于都柏林百货 Brown Thomas，此番回归具有高度个人意义。他以爱尔兰手工艺与文学为线索重新梳理 Dior 历史，重访为「新风貌」命名的爱尔兰主编 Carmel Snow 与「都柏林的 Dior」Sybil Connolly。",
+      "images": [
+        "assets/adf7f6c3ab657196.jpg"
+      ]
+    },
+    {
+      "id": "87c3fd3ec3a7",
+      "source": "lady",
+      "sourceName": "Ladymax",
+      "link": "https://news.ladymax.cn/202612/07-39885.html",
+      "date": "2026-12-07T16:05:53+00:00",
+      "title": "Zara 创始人奥尔特加再度成为欧洲首富",
+      "summary": "彭博亿万富豪指数显示，Inditex 集团联合创始人 Amancio Ortega 净资产约 1350 亿美元，超过 LVMH 董事长 Bernard Arnault 的 1310 亿美元，成为欧洲首富，这是八年来榜首首次易主。Ortega 财富年内增长 4.9%，Arnault 则下滑 34.7%。Inditex 股价年内涨约 5.9% 并创新高，LVMH 跌约 38%，反映资本市场正重新评估两种时尚模式。",
+      "images": [
+        "assets/b094ea66cf33ca9a.jpg"
+      ]
+    },
+    {
+      "id": "a3b5de2167ec",
+      "source": "dezeen",
+      "sourceName": "Dezeen",
+      "link": "https://www.dezeen.com/2026/12/07/metas-muse-charm-design-team-interview/",
+      "date": "2026-12-07T15:30:00+00:00",
+      "title": "Meta 推出 Muse Charm 可穿戴设备，设计团队欲「建立对模型的信任」",
+      "summary": "Meta 正式发售其 AI 助理 Muse 的可穿戴设备 Muse Charm。Muse 于 2026 年 9 月发布，已获数百万下载，可接入 WhatsApp、Instagram、Facebook。为设计 UX 与硬件，Meta 聘请两位前苹果设计高管 Alan Dye 与 Billy Sorrentino，在新成立的未来设计工作室操刀。设备形似包饰，小屏显示可定制的 Muse 角色，以「角色化界面」让 AI 更亲切易用。",
+      "images": [
+        "assets/372532f1a164d4ed.jpg",
+        "assets/3b1da39e9881a3ca.jpg",
+        "assets/038b908e37af6af6.jpg",
+        "assets/eb6fd33f52f1f9d9.jpg",
+        "assets/314154bcfbb374a6.jpg"
+      ]
+    },
+    {
+      "id": "3a8473d26a39",
+      "source": "fader",
+      "sourceName": "The FADER",
+      "link": "https://www.thefader.com/2026/12/07/the-50-best-songs-2026",
+      "date": "2026-12-07T13:45:36+00:00",
+      "title": "The FADER 评选 2026 年 50 佳单曲",
+      "summary": "The FADER 发布 2026 年 50 佳单曲榜单，并由多位编辑撰文说明推荐理由。上榜作品包括地下说唱新人 diamond* 的《FØURS》、英国三人组 Say Now 的《Met My Match》、Victony 的《SLICK》，以及从 KATSEYE 竞逐者转型个人歌手的斯洛伐克艺人 ADÉLA 的《Ain't In LA》等，涵盖流行、说唱、电子等风格。",
+      "images": [
+        "assets/794a9c28cd190ab6.png",
+        "assets/66a0e8f28952264f.jpg",
+        "assets/4f7c4bc577252d79.jpg",
+        "assets/17e956e22503ed69.jpg",
+        "assets/c362f00ee87fe60d.jpg",
+        "assets/5cf1916e62197227.jpg",
+        "assets/81face6b7b0b0f0f.jpg",
+        "assets/fa9d3d458c901614.jpg"
+      ]
+    },
+    {
+      "id": "517d820aa4f2",
+      "source": "vogue",
+      "sourceName": "Vogue Business",
+      "link": "https://www.vogue.com/article/whats-in-store-for-fashion-supply-chains-this-winter",
+      "date": "2026-12-07T13:30:00+00:00",
+      "title": "今冬时尚供应链面临严寒考验",
+      "summary": "北半球入冬，极端寒冷已席卷欧洲大片地区，而时尚业对此准备不足，此前更关注极端高温。气候危机使两端天气更频繁剧烈，从原料到工厂都面临风险：土耳其与巴尔干制衣厂在暴雪中照常开工，工人却因工资被压低无力取暖；蒙古山羊牧民面临低于均值 5℃ 的严冬，可能引发「dzud」灾害导致牲畜大量死亡。史上最强厄尔尼诺叠加极地涡旋扰动，或带来更冷多雪的冬天。",
+      "images": [
+        "assets/407961d086c432df.jpg",
+        "assets/78bcfa742c95842a.jpg",
+        "assets/c91d06e3cd43902f.jpg",
+        "assets/2fb264a019dcefe3.jpg"
+      ]
+    },
+    {
+      "id": "2ed5421d365b",
+      "source": "wired",
+      "sourceName": "Wired",
+      "link": "https://www.wired.com/story/bhutan-secret-longevity-project-fell-apart/",
+      "date": "2026-12-07T12:00:00+00:00",
+      "title": "不丹秘密长寿项目为何胎死腹中",
+      "summary": "WIRED 获悉，不丹一个计划为抗衰老生物科技初创企业提供宽松监管与低税收的「Gelephu Frontier」项目，因未能筹得启动资金而在 2025 年前后夭折。项目声称与哈佛长寿研究者 David Sinclair 有关联，试图吸引 Altos Labs、New Limit 等获巨额投资的公司。但美欧监管机构不承认衰老为疾病，疗法难以获批，项目对本地人的好处也不明确。",
+      "images": [
+        "assets/d94e754ce4d09c43.jpg"
+      ]
+    },
+    {
+      "id": "bee7bb9bd048",
+      "source": "wired",
+      "sourceName": "Wired",
+      "link": "https://www.wired.com/story/most-detailed-3d-milky-way-map/",
+      "date": "2026-12-07T11:30:00+00:00",
+      "title": "天文学家发布迄今最详尽的银河系 3D 地图",
+      "summary": "欧空局盖亚（Gaia）任务发布迄今最详尽的银河系及其周边地图，基于 1.5 万亿次观测，识别出数千颗潜在新系外行星、数百万个多恒星系统和 23 个沉睡黑洞。数据覆盖 2014 年 7 月至 2020 年 1 月，记录 28 亿天体，超 400 TB。科学家可借此重建天体运动与演化。新发现的休眠黑洞质量至少为太阳 5 倍。",
+      "images": [
+        "assets/349ceb63beb96771.jpg",
+        "assets/446e8298e295bb3d.jpg"
+      ]
+    },
+    {
+      "id": "f7f4f6332601",
+      "source": "dezeen",
+      "sourceName": "Dezeen",
+      "link": "https://www.dezeen.com/2026/12/07/chunan-distillery-pra/",
+      "date": "2026-12-07T11:30:00+00:00",
+      "title": "PRA 为淳安酒厂覆以帆形铜色屋顶",
+      "summary": "本土事务所 Project for Research & Architecture 完成浙江千岛湖畔的淳安酒厂，为 Angus Dundee Distillers 在苏格兰之外的首个生产与体验设施。2.34 万平方米建筑借鉴徽派院落与深檐，下层夯土墙用约 3000 立方米开挖土方制成，呼应威士忌酿造的「时间缓慢」；上层全玻璃由四片三角帆形屋顶遮蔽，步道穿过浅水池连接各功能区。",
+      "images": [
+        "assets/17583d04e55ab49a.jpg",
+        "assets/03fa00dd5f19bf5e.jpg",
+        "assets/fa81458b61f08372.jpg",
+        "assets/96cfbe1a7e8e36cd.jpg",
+        "assets/ab4b3e5c020c61f6.jpg"
+      ]
+    },
+    {
+      "id": "a767337a7d42",
+      "source": "dezeen",
+      "sourceName": "Dezeen",
+      "link": "https://www.dezeen.com/2026/12/07/big-santanselmo-church-paris-center/",
+      "date": "2026-12-07T11:00:00+00:00",
+      "title": "BIG 为罗马设计首座教堂，十字架「不只是符号」",
+      "summary": "丹麦建筑事务所 BIG 与本土 B15a 公布其首个宗教空间——罗马 Sant'Anselmo 教堂与教区中心，位于 Cecchignola 区，近 1000 平方米。设计由两座相交的十字构成，采用木材与石材呼应本地材料传统。方形石墙支撑交错木梁，同一几何既承重又赋予教堂神圣表达。项目在竞赛中胜出，中殿为八角形，祭坛上方由堆叠玻璃盒采光。",
+      "images": [
+        "assets/d9b748e336d1b3b5.jpg",
+        "assets/9c8aa740ba7c675f.jpg",
+        "assets/e5294f6ae49d7649.jpg",
+        "assets/48297060e01fd8c3.jpg",
+        "assets/ac91c3d49b1d62f8.jpg"
+      ]
+    },
+    {
+      "id": "cba89706040c",
+      "source": "boom",
+      "sourceName": "Creative Boom",
+      "link": "https://www.creativeboom.com/inspiration/top-50-fonts-in-2027/",
+      "date": "2026-12-07T11:00:00+00:00",
+      "title": "影响 2027 年设计的 50 款字体",
+      "summary": "Creative Boom 延续年终传统，由设计师投票选出 2027 年最值得关注的 50 款字体。趋势包括手工感字体、经典重制与有故事的字体设计，首次出现明显的反 AI 情绪，以及无障碍可读性成为选字理由。原文主要为图集与字体展示，文字为简短导言。",
+      "images": [
+        "assets/e044586ff3a664df.webp",
+        "assets/38796a8d0d9c159b.webp",
+        "assets/53639dd0d441a417.webp",
+        "assets/9800a505bf28cf4e.webp"
+      ]
+    },
     {
       "id": "3cd9d10555ba",
       "source": "lady",
@@ -28,6 +873,18 @@
       "summary": "康仕广告（上海）发布声明，称发现员工张某某存在一系列严重违反员工行为准则的行为，已第一时间停职，后续将依公司制度进一步处分。声明未披露违规具体事项、发生时间与经过。此前12月5日凌晨，VOGUE编辑总监刘冲就编辑「挂人」事件致歉——一名大三学生求职邮件被编辑截图公开发布并配文「扶贫中」引发众怒，刘冲承认团队管理疏漏，承诺严肃处理并邀请该生来VOGUE实习。",
       "images": [
         "assets/6e2d106cc024030c.jpg"
+      ]
+    },
+    {
+      "id": "f49f395d7190",
+      "source": "dezeen",
+      "sourceName": "Dezeen",
+      "link": "https://www.dezeen.com/2026/12/07/foster-faisaliah-tower-riyadh-damage/",
+      "date": "2026-12-07T10:45:00+00:00",
+      "title": "福斯特设计的利雅得摩天楼遭无人机击中",
+      "summary": "福斯特事务所 2000 年完成的沙特首座摩天楼 Faisaliah Tower 周日夜间遭无人机袭击受损。这座 267 米高、顶部有巨型玻璃球的地标建筑内设办公室、酒店与商场。沙特民防部门称仅有限物质损坏、无人员伤亡，楼内员工下周居家办公。这是利雅得一个月内第五起高层建筑遇袭事件。原文聚焦建筑受损情况。",
+      "images": [
+        "assets/2fb638892679f07a.jpg"
       ]
     },
     {
@@ -43,6 +900,90 @@
       ]
     },
     {
+      "id": "f9779237d3ac",
+      "source": "hype",
+      "sourceName": "Hypebeast",
+      "link": "https://hypebeast.cn/2026/12/tomica-limited-vintage-desktop-cruise-01-release-info",
+      "date": "2026-12-07T09:19:47+00:00",
+      "title": "TOMYTEC 让 1/64 合金车模开启无尽公路巡航",
+      "summary": "日本模型厂商 TOMYTEC 借 tomica LIMITED VINTAGE 推出「Desktop Cruise 01」，专为 1/64 合金车模打造动态展示盒。装置将电动传送带与顶部 LED 灯效结合，营造车模在隧道中无尽飞驰的错觉。灯效有自动三色循环与手动六色可选，并可切换行驶方向。外观从经典 Hi-Fi 音响汲取灵感，售价 10780 日元，2027 年 8 月发售。",
+      "images": [
+        "assets/87f17ce9922eec9a.jpg",
+        "assets/8497cd9b65e63e7b.jpg",
+        "assets/6179eb7b62faf4ce.jpg",
+        "assets/feae2a7099925484.jpg",
+        "assets/efc493a46631a6a4.jpg",
+        "assets/316d6bb15f5be804.jpg"
+      ]
+    },
+    {
+      "id": "d36ee5161962",
+      "source": "hype",
+      "sourceName": "Hypebeast",
+      "link": "https://hypebeast.cn/2026/12/marvel-adidas-adizero-electric-ii-dr-doom-kh5536-release-info",
+      "date": "2026-12-07T09:15:32+00:00",
+      "title": "Marvel 为 adidas Adizero Electric II 换上「毁灭博士」装甲",
+      "summary": "Marvel x adidas Adizero Electric II 以主打速度与实战性能的足球钉鞋为基础，涂覆金属饰面致敬漫威历史。灰色配色灵感来自毁灭博士的装甲，作为 adidas《复仇者联盟：末日》联名阵容一员登场。鞋面混合合成与纺织物料兼顾轻量与耐用，标准剪裁与传统绑带提供稳定锁定，多场地外底适应天然草与人造草。",
+      "images": [
+        "assets/815a20a64bdd4020.jpg",
+        "assets/ca30806dbf3a88d4.jpg",
+        "assets/efa3ec25d08355d3.jpg",
+        "assets/95d92cb5ba3c1e19.jpg",
+        "assets/c186228beca58a26.jpg",
+        "assets/01615b9dd053bb5d.jpg",
+        "assets/af0f0ca2f1e72ed5.jpg",
+        "assets/6f1b71430bc35bc6.jpg"
+      ]
+    },
+    {
+      "id": "13f3d0f74cc8",
+      "source": "hype",
+      "sourceName": "Hypebeast",
+      "link": "https://hypebeast.cn/2026/12/dior-jonathan-anderson-dublin-ireland-fall-2027-runway-show",
+      "date": "2026-12-07T09:11:29+00:00",
+      "title": "Dior 歌颂爱尔兰精湛工艺，呈献 2027 秋季系列",
+      "summary": "Dior 在 Jonathan Anderson 带领下发布 2027 秋季系列，致敬爱尔兰手工作坊传统。系列融入 Carrickmacross 蕾丝与爱尔兰钩针蕾丝，仅钩针工艺就耗时近 900 小时；William Clark & Sons 工坊连续捶打亚麻 140 小时，赋予布料甲虫羽翼般光泽；Magee 1866 提供多尼戈尔粗花呢。系列 12 月 4 日在都柏林三一学院发布。",
+      "images": [
+        "assets/5848b9687446735e.jpg",
+        "assets/bc3fbd0c6d2a5b52.jpg",
+        "assets/f3fc4356b06e8233.jpg",
+        "assets/babc0fb8bc930d7f.jpg",
+        "assets/91016b67fac3640f.jpg",
+        "assets/fe4b9bba0aa49d24.jpg",
+        "assets/744b8a3ef8bb2d8e.jpg",
+        "assets/c2761d5d11fa6f58.jpg"
+      ]
+    },
+    {
+      "id": "f945a11ae9bb",
+      "source": "jing",
+      "sourceName": "Jing Daily",
+      "link": "https://jingdaily.com/posts/why-chinese-shoppers-are-swapping-tokyo-for-seoul",
+      "date": "2026-12-07T09:00:00+00:00",
+      "title": "中国游客为何从东京转向首尔购物",
+      "summary": "奥纬咨询 2026 年调查显示，到访或计划到访韩国的高收入中国游客比例从 2025 年的 14% 跃升至 39%，日本仅从 27% 微增至 28%。首尔零售商已受益，新世界百货上半年奢侈品外客消费增长 67%。Re-Hub 首席执行官称价格优势仍在，但政治氛围与签证便利让韩国更受欢迎。日本 11 月起改为离境退税，也降低了购物便利度。",
+      "images": [
+        "assets/f46c012c798edd4f.jpg"
+      ]
+    },
+    {
+      "id": "1152176dd0b3",
+      "source": "hype",
+      "sourceName": "Hypebeast",
+      "link": "https://hypebeast.cn/2026/12/g-shock-4",
+      "date": "2026-12-07T08:47:26+00:00",
+      "title": "G-SHOCK 推出羊年生肖款「金屹岩羊」",
+      "summary": "迎接 2027 丁未羊年，卡西欧 G-SHOCK 以高山岩羊为灵感，基于 GBM-2100 推出生肖限定「金屹岩羊」GBM-2100CXG-9A。腕表采用八角表圈、金色离子镀层与激光雕刻，呈现三只岩羊跃动山岩的图案，呼应「三羊开泰」；黑色表盘饰岩羊剪影，配金色指针与红金时标。中国限定礼盒另附生肖串珠挂绳。",
+      "images": [
+        "assets/114b3aeb1c017f5c.jpg",
+        "assets/5e11071af5fdc129.jpg",
+        "assets/99edc1ba6de87e3b.jpg",
+        "assets/c03291ab9b888d7f.jpg",
+        "assets/f5cab81194d19a62.jpg",
+        "assets/20fa1956e36c1d92.jpg"
+      ]
+    },
+    {
       "id": "9dc69a1d5dab",
       "source": "idol",
       "sourceName": "Idolology",
@@ -52,6 +993,63 @@
       "summary": "Idology 汇总 11 月 30 日至 12 月 6 日的偶像新作与编辑短评。太妍的新碟被赞收曲丰富、情绪层次细密，甜苦交织的风格展现成熟流行质感；文章亦讨论 PLAVE、RIIZE、Mark Lee 与 DAY6 的表现，呈现一周韩流偶像音乐的主要坐标。",
       "images": [
         "assets/57d0af1f402beac3.jpg"
+      ]
+    },
+    {
+      "id": "78a33efe6dc4",
+      "source": "hype",
+      "sourceName": "Hypebeast",
+      "link": "https://hypebeast.cn/2026/12/cardi-b-confirms-third-studio-album-2027-tour-while-stepping-away-from-acting",
+      "date": "2026-12-07T08:35:19+00:00",
+      "title": "Cardi B 确认第三张专辑与 2027 巡演，宣布淡出演艺圈",
+      "summary": "Cardi B 在洛杉矶 Variety Hitmakers 2026 活动红毯上确认，第三张录音室专辑与 2027 年巡演已进入筹备，并排除重返影坛的可能。她表示喜欢展示而非卖关子，灵感会随时记录。她曾参演《Hustlers》与《F9》，但对未来电影项目没有兴趣，称自己更爱饶舌、创作与表演。当晚她获颁全球创新者奖。",
+      "images": [
+        "assets/3231e3eea9521fc4.jpg",
+        "assets/1215ef6b1a2917d7.jpg"
+      ]
+    },
+    {
+      "id": "600945fe8d68",
+      "source": "hype",
+      "sourceName": "Hypebeast",
+      "link": "https://hypebeast.cn/2026/12/don-toliver-nitrous-album-stream",
+      "date": "2026-12-07T08:30:15+00:00",
+      "title": "Don Toliver 推出第六张专辑《NITROUS》",
+      "summary": "Don Toliver 发布第六张录音室专辑《NITROUS》，收录 16 首歌，距前作《OCTANE》不到一年，延续燃料主题并获保时捷合作。他包办全部录音、制作与混音，嘉宾包括 Ye、SZA、Tame Impala、FKA twigs、Usher 等。保时捷为专辑打造定制封面，他还执导短片并在保时捷博物馆取景。前作为他拿下首个 Billboard 200 冠军。",
+      "images": [
+        "assets/e08160bb013fa6a9.jpg",
+        "assets/80038b9bb0795b7f.jpg"
+      ]
+    },
+    {
+      "id": "67bc59177597",
+      "source": "hype",
+      "sourceName": "Hypebeast",
+      "link": "https://hypebeast.cn/2026/12/pokemon-yoshida-co-porter-tease-30th-anniversary-collaboration-announcement",
+      "date": "2026-12-07T08:15:40+00:00",
+      "title": "宝可梦与吉田包 PORTER 预告 30 周年联名企划",
+      "summary": "宝可梦与吉田卡班旗下 PORTER 宣布即将推出联名企划，适逢宝可梦 30 周年，结合创立于 1935 年的日本手袋品牌。具体款式仍保密，仅透过 PORTER 官方 Instagram 以「Coming soon.」与精灵球图片预告。2026 年宝可梦已推出众多时尚联名，包括 GCDS、HUMAN MADE、adidas Originals、UNIQLO UT、Crocs 等，系列详情待公布。",
+      "images": [
+        "assets/7eb439d9c99d402e.jpg"
+      ]
+    },
+    {
+      "id": "5d63ef65f763",
+      "source": "hype",
+      "sourceName": "Hypebeast",
+      "link": "https://hypebeast.cn/2026/12/p-a-m-asics-gel-stratus-mc-collaboration-release-info",
+      "date": "2026-12-07T08:11:02+00:00",
+      "title": "P.A.M. 为 ASICS GEL-STRATUS MC 披上做旧毛边丹宁",
+      "summary": "墨尔本工作室 Perks and Mini 与 ASICS SportStyle 再度合作，称这是其首个 ASICS 全球联名，继 8 月「Crafts for Minds」后再度回归 GEL-STRATUS MC，采用低调「Black/Black」配色。鞋面拼接以蓝染闻名的冈山丹宁布，原始毛边带来同色系纹理，反光细节点缀银色虎爪纹，后跟勾勒 P.A.M. 海胆图案。12 月 10 日全球发售。",
+      "images": [
+        "assets/81e9e65e305cbf66.jpg",
+        "assets/87d64288e8c847bb.jpg",
+        "assets/82b02f7467f09d20.jpg",
+        "assets/479d314abf0dd566.jpg",
+        "assets/10d6f3357ddbb1ec.jpg",
+        "assets/9a22704b31a0e3ea.jpg",
+        "assets/0d42f6808722bd6f.jpg",
+        "assets/da19c0c077e7d97b.jpg"
       ]
     },
     {
@@ -67,6 +1065,144 @@
         "assets/6fa0df8b1e445b49.jpg",
         "assets/8ace61cad24b93bb.jpg"
       ]
+    },
+    {
+      "id": "8d5bc2b4b7b1",
+      "source": "jing",
+      "sourceName": "Jing Daily",
+      "link": "https://jingdaily.com/posts/the-luxury-brands-still-winning-china-s-gen-z",
+      "date": "2026-12-07T08:00:00+00:00",
+      "title": "哪些奢侈品牌仍在赢得中国 Z 世代？",
+      "summary": "贝恩数据显示，中国大陆个人奢侈品市场 2024 年缩水 18% 至 20%，2025 年再降 3% 至 5%，今年一季度线上奢侈品销售回升 25% 至 35%，但复苏仍脆弱。随着部分 Z 世代接近 30 岁，其购买力上升，波士顿咨询预计 2030 年他们将占全球奢侈品消费四分之一。Jing Daily 采访 10 位中国 Z 世代时尚爱好者，分享他们仍愿意买单的品牌。",
+      "images": [
+        "assets/2bf0c95495fd58fa.jpg"
+      ]
+    },
+    {
+      "id": "3025dfcdc878",
+      "source": "boom",
+      "sourceName": "Creative Boom",
+      "link": "https://www.creativeboom.com/insight/when-we-asked-creative-leaders-for-their-2027-predictions-they-all-came-up-with-the-same-answer/",
+      "date": "2026-12-07T07:15:00+00:00",
+      "title": "创意领袖对 2027 年的预测，答案出奇一致",
+      "summary": "随着 AI 嵌入创作流程，Creative Boom 请资深从业者与创始人预判行业下一个重要转向。原文为简短导言配图集，文字信息有限，仅点明 AI 与创作的关系是讨论核心，未提供可编译的具体观点。",
+      "images": [
+        "assets/69b42c71c790854c.webp",
+        "assets/5153412007f9be29.webp"
+      ]
+    },
+    {
+      "id": "5f77dfd5236a",
+      "source": "jing",
+      "sourceName": "Jing Daily",
+      "link": "https://jingdaily.com/posts/heritage-is-luxury-s-most-overrated-asset",
+      "date": "2026-12-07T07:00:00+00:00",
+      "title": "「历史传承」是奢侈品最被高估的资产",
+      "summary": "文章质疑奢侈品业普遍认为「传承」驱动价值的观念，指出许多老牌品牌表现不佳甚至消失，传承与成功并无清晰关联。以全球最古老在产钢琴制造商 Sauter 为例，207 年手工历史仍难阻其 11 月申请破产。作者认为多数品牌看待传承的方式颠倒了——真正重要的是未来 50 至 100 年建立的历史。文章也承认历史能创造记忆与梦想。",
+      "images": [
+        "assets/4dd38c813e0168e2.jpg"
+      ]
+    },
+    {
+      "id": "2abc3426f914",
+      "source": "boom",
+      "sourceName": "Creative Boom",
+      "link": "https://www.creativeboom.com/inspiration/meet-benjamin-phillips-the-illustrator-behind-a-carnegie-shortlisted-graphic-novel-and-a-man-with-very-long-legs/",
+      "date": "2026-12-07T07:00:00+00:00",
+      "title": "插画家 Benjamin Phillips 用跨页寻找自己的声音",
+      "summary": "从 Michael Rosen、Bloomsbury 的合作，到在法国与荷兰出版的自主创作，插画家 Benjamin Phillips 在一页页跨页中确立风格。原文为简短导言配其黑斯廷斯工作室图集，文字信息有限，未提供更多可译正文。",
+      "images": [
+        "assets/186da2319a5a7183.webp",
+        "assets/00ce00a3599e2dc6.webp",
+        "assets/caf338682879dcd9.webp",
+        "assets/03fa9f0fd2ae9d8c.webp",
+        "assets/a2676e35a4105951.webp"
+      ]
+    },
+    {
+      "id": "de1a0080eed4",
+      "source": "boom",
+      "sourceName": "Creative Boom",
+      "link": "https://www.creativeboom.com/news/aardmans-christmas-idents-are-the-highlight-of-the-bbcs-festive-schedule/",
+      "date": "2026-12-07T06:45:00+00:00",
+      "title": "Aardman 圣诞台标成为 BBC 节日档亮点",
+      "summary": "为纪念 Aardman 成立 50 周年，工作室受委托制作圣诞台标，致敬 BBC 最受欢迎的节目。原文为简短导言配图集，文字信息有限，未展开更多细节。",
+      "images": [
+        "assets/c8ac4f53a1acaa52.webp",
+        "assets/42d40ad903b61282.webp"
+      ]
+    },
+    {
+      "id": "ed81b4f5ec68",
+      "source": "boom",
+      "sourceName": "Creative Boom",
+      "link": "https://www.creativeboom.com/news/how-saint-urbain-made-a-logo-by-pouring-chilli-oil-onto-a-desk/",
+      "date": "2026-12-07T06:45:00+00:00",
+      "title": "Saint-Urbain 用辣椒油在桌上「画」出标志",
+      "summary": "设计工作室 Saint-Urbain 为新莎莎辣酱品牌 Casa Macha 打造视觉识别，将滴落的字体与手持勺子的卓柏卡布拉结合。原文为简短导言配图集，文字信息有限，仅说明标志以辣椒油为灵感创作。",
+      "images": [
+        "assets/26acf533e695682f.webp",
+        "assets/32034cd37ff3883e.webp",
+        "assets/4cc822b65817c9ae.webp",
+        "assets/6bdea105e37daa13.webp",
+        "assets/e4a3b701a1fdccce.webp"
+      ]
+    },
+    {
+      "id": "8c98d569b102",
+      "source": "vogue",
+      "sourceName": "Vogue Business",
+      "link": "https://www.vogue.com/article/gen-zs-latest-jewelry-obsession-loose-gems",
+      "date": "2026-12-07T05:30:00+00:00",
+      "title": "Z 世代的新宠：散装宝石",
+      "summary": "伦敦古董零售商 Luxury Promise 首席执行官 Sabrina Sadiq 在一场 90 分钟直播中售出约 80 颗沙漠色裸钻，成交额 12 万美元，凸显 Z 世代对散装宝石的热情。买家随后可请团队定制耳环、戒指或吊坠，赋予比成衣珠宝更丰富的故事。她 2021 年推出爱马仕包加裸钻组合，发现客户只要宝石，进而组织巴西矿场探访并举办直播。",
+      "images": [
+        "assets/bebff06790925eae.jpg",
+        "assets/4fd592383f6c50f2.jpg",
+        "assets/f3b42cbc525ea061.jpg",
+        "assets/aeb8b45a120089c8.jpg",
+        "assets/9d39506a7e265c26.jpg",
+        "assets/26c930c3048d392e.jpg"
+      ]
+    },
+    {
+      "id": "b353a88bfcee",
+      "source": "vogue",
+      "sourceName": "Vogue Business",
+      "link": "https://www.vogue.com/article/how-new-balance-scouts-the-next-generation-of-talent",
+      "date": "2026-12-07T05:30:00+00:00",
+      "title": "New Balance 如何发掘下一代人才",
+      "summary": "New Balance 品牌总裁兼首席营销官 Chris Davis 与四届奥运奖牌得主 Sydney Levrone 在 Vogue Business 纽约全球峰会分享经验。Levrone 16 岁赢得 New Balance Nationals 后开始合作，该赛事自 2010 年起支持全美高中田径锦标赛，成为发掘年轻运动员的入口。Davis 强调通过「精英基层邀请赛」建立人与人的连接。品牌还赞助 Ayo Edebiri、Rosalía 等人才。",
+      "images": [
+        "assets/b041cd1b51bfe308.jpg",
+        "assets/39c1e6ae45c697f1.jpg",
+        "assets/621cc6cec17b97ba.jpg",
+        "assets/1557ef29e43d7350.jpg",
+        "assets/4439ef02013a0abb.jpg"
+      ]
+    },
+    {
+      "id": "6b58c82937d2",
+      "source": "vogue",
+      "sourceName": "Vogue Business",
+      "link": "https://www.vogue.com/article/kering-takes-minority-stake-in-willy-chavarria",
+      "date": "2026-12-07T05:30:00+00:00",
+      "title": "开云集团入股 Willy Chavarria",
+      "summary": "开云集团向 Vogue Business 独家确认，今年早些时候已对 Willy Chavarria 品牌进行少数股权投资，金额未披露。集团称并购不在议程，但会选择性支持与核心业务相邻的新兴品牌，此前已投资中国品牌 Icicle。联合创始人 Chavarria 与 David Ramirez 仍为主要股东。该品牌 2015 年创立，2025 年 1 月进入巴黎男装周。",
+      "images": [
+        "assets/b74f97b0ddb74997.jpg",
+        "assets/133c4366eef0a7ce.jpg"
+      ]
+    },
+    {
+      "id": "93974ef41939",
+      "source": "vogue",
+      "sourceName": "Vogue Business",
+      "link": "https://www.vogue.com/article/vogue-business-raises-a-glass-to-2026",
+      "date": "2026-12-07T04:00:00+00:00",
+      "title": "Vogue Business 举杯告别 2026",
+      "summary": "Vogue Business 在伦敦 Cafe Koko 举办 2026 年最后一场会员交流会，与会员、高管和编辑回顾这一年——从「颜值优化」、长寿、GLP-1 药物普及，到奢侈品被抢、工资抗议、IPO 与奢侈品缓慢复苏。原文主要为活动图集，文字简短。",
+      "images": []
     },
     {
       "id": "cb18c526f524",
@@ -265,6 +1401,93 @@
       "summary": "Taylor Swift 透露，《玩具总动员 5》片尾曲《I Knew It, I Knew You》源自她观看预映时的一幕：牛仔女孩 Jessie 意识到自己曾对初任主人 Emily 意义重大。这一转折让她找到写作入口。歌曲后来在 Billboard Hot 100 夺冠两周。",
       "images": [
         "assets/e5ca57a917ea7bbd.jpg"
+      ]
+    },
+    {
+      "id": "09589b86fc3c",
+      "source": "nice",
+      "sourceName": "It's Nice That",
+      "link": "https://www.itsnicethat.com/features/daniel-reeve-lord-of-the-rings-calligrapher-cartographer-typography-graphic-design-illustration-spotlight-071226",
+      "date": "2026-12-07T00:00:00+00:00",
+      "title": "《指环王》文字世界背后的书法家与地图绘制者",
+      "summary": "为纪念彼得·杰克逊《护戒使者》上映 25 周年，It's Nice That 采访了为托尔金作品赋予文字与地图生命的 Daniel Reeve。1999 年底，这位银行程序员得知心爱的小说将在惠灵顿开拍，寄去自己多年练习的精灵文样本，意外获聘为电影题字。他为《指环王》三部曲、《霍比特人》与《力量之戒》制作大量定制字体、道具卷轴与地图。",
+      "images": [
+        "assets/4fbbe465152c5b16.webp",
+        "assets/4d7b28b95e04544a.webp",
+        "assets/a32784c1c96a0a3d.webp",
+        "assets/38b0898556c74260.webp",
+        "assets/780d251dbf048988.webp",
+        "assets/d451e2726f4b5682.webp",
+        "assets/dfd782ac60b8bef1.webp"
+      ]
+    },
+    {
+      "id": "750ed9a002cd",
+      "source": "nice",
+      "sourceName": "It's Nice That",
+      "link": "https://www.itsnicethat.com/features/in-house-dr-martens-neil-cummings-creative-industry-071226",
+      "date": "2026-12-07T00:00:00+00:00",
+      "title": "Dr. Martens 全球品牌创意总监谈如何用历史创造品牌认同",
+      "summary": "Neil Cummings 2024 年加入 Dr. Martens 任全球品牌创意总监，近期推出新品牌平台「With Bouncing Soles」及焕新视觉识别，包括定制字体与重绘字标。品牌还在巴黎、慕尼黑、纽约与洛杉矶开设体验型「品牌中心」，并由 Chloë Sevigny 等出演形象广告。他认为在公司内部有时间深入理解哪些元素不可动摇，最好的新想法往往早已存在。",
+      "images": [
+        "assets/f122f1e3b0dc25f7.webp",
+        "assets/dbfd7b024b3a96f5.webp",
+        "assets/b2c7e366c5148188.webp",
+        "assets/7cd56b8a8cbd1d44.webp",
+        "assets/3f834209af90df47.webp",
+        "assets/bad7971d96814055.webp",
+        "assets/5509d4ffd5c4a511.webp",
+        "assets/3adca201f316d013.webp"
+      ]
+    },
+    {
+      "id": "44d7971ffdd6",
+      "source": "nice",
+      "sourceName": "It's Nice That",
+      "link": "https://www.itsnicethat.com/articles/deniz-sabuncu-photography-discover-071226",
+      "date": "2026-12-07T00:00:00+00:00",
+      "title": "Deniz Sabuncu 的「怪异」照片更像街头魔术",
+      "summary": "伊斯坦布尔摄影师 Deniz Sabuncu 携卡片机与闪光灯走上街头，捕捉幽默、反讽与偶遇的瞬间。他使用富士 X-T5 配 Godox V1 闪光灯，以强烈清晰度与扁平化景深营造 2D 般的超现实感。比如一张母亲指向远处的照片初看令人震惊，实则海边射击气球游戏。他通过后期微调对比与色调，让日常街景「稍微不对劲」，呈现梦境般的另类现实。",
+      "images": [
+        "assets/b5c8ec3b1ef962d9.jpg",
+        "assets/6071930a73d32759.jpg",
+        "assets/4521a952e6627009.jpg",
+        "assets/6994c2d5bfc98242.jpg",
+        "assets/814e220e197f12b3.jpg",
+        "assets/a50d71f609148b70.jpg",
+        "assets/1ee3928f6ebb90b9.jpg",
+        "assets/fb8a08987efa8c27.jpg"
+      ]
+    },
+    {
+      "id": "88f9e88aec66",
+      "source": "nice",
+      "sourceName": "It's Nice That",
+      "link": "https://www.itsnicethat.com/articles/no-ideas-book-ideas-graphic-design-project-071226",
+      "date": "2026-12-07T00:00:00+00:00",
+      "title": "Design harder, print slower：No Ideas 的出版实验",
+      "summary": "设计师 Devin Washburn 与 Phil DiBello 2018 年在纽约布鲁克林创立平面设计工作室 No Ideas，2025 年又用大项目利润再投资成立出版品牌 Book Ideas。他们强调为项目定义从创意到执行的视觉语言，无论品牌识别、书籍还是数字延伸。两人认为书籍设计的触觉特质与「一半系统、一半直觉」的过程，与设计工作室实践相通。",
+      "images": [
+        "assets/65566d43250e1b07.webp",
+        "assets/935b27d3be49577a.jpg",
+        "assets/b96f96778835ddf8.jpg",
+        "assets/7086c2ab8508cc39.jpg",
+        "assets/18e45e6206f4f101.jpg",
+        "assets/7bf997911568a072.jpg",
+        "assets/cca59a5ab380da36.jpg",
+        "assets/c7725e1f9966e359.jpg"
+      ]
+    },
+    {
+      "id": "6f8c8fb839f0",
+      "source": "nice",
+      "sourceName": "It's Nice That",
+      "link": "https://www.itsnicethat.com/articles/creative-career-condundrums-if-you-could-jobs-advice-071226",
+      "date": "2026-12-07T00:00:00+00:00",
+      "title": "「你仍在学习——我们都一样」",
+      "summary": "If You Could Jobs 旗下专栏本周由职业转型平台 Oh Yeah 创始人 Kat Wong 答疑。一位去年毕业的读者倾诉：面对空白画布不知创作什么，总把自己和持续产出作品的同行比较。Wong 指出这种感受完全正常，而判断力与愿景唯有在允许自己试验、犯错的过程中才能形成；允许作品「不太对」，反而能积累何为好的感知。",
+      "images": [
+        "assets/376e00535cc2e735.webp"
       ]
     },
     {

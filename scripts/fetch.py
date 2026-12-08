@@ -1,9 +1,16 @@
 #!/usr/bin/env python3
-"""抓取 10 个信源，提取近 N 天文章正文与配图，输出 data/raw.json 并下载图片到 assets/。
+"""抓取 22 个信源，提取近 N 天文章正文与配图，输出 data/raw.json 并下载图片到 assets/。
+
+整期抓取默认硬上限 5 分钟（--budget 300）：所有网络请求受全局截止约束，
+feed / 正文 / 图片三阶段并发，且按 id 复用上期 raw.json 的正文与本地图片，
+只有新文章才抓正文、下图。预算耗尽时预算内尽力而为并正常写盘，不破坏数据。
 
 用法：
-    python3 scripts/fetch.py                 # 默认近 5 天
+    python3 scripts/fetch.py                          # 默认近 5 天，预算 300 秒
     python3 scripts/fetch.py --days 5 --per-site 12
+    python3 scripts/fetch.py --budget 240            # 收紧总时限
+    python3 scripts/fetch.py --refresh               # 忽略增量缓存，全量重抓（排障）
+    python3 scripts/fetch.py --only pitch,bill       # 只抓指定站点
 """
 from __future__ import annotations
 
@@ -17,6 +24,7 @@ import json
 import os
 import re
 import subprocess
+import time
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -25,6 +33,31 @@ from html.parser import HTMLParser
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
 ASSETS = os.path.join(ROOT, "assets")
+
+# ── 抓取总时限（2026-12-08 用户要求：每次抓取不超过 5 分钟）────────────────
+# 所有网络请求都通过 eff_timeout() 收敛到「剩余预算」内，预算耗尽即快速失败；
+# 各阶段另有软预算，避免某个阶段吃光时间导致后续阶段完全没机会执行。
+BUDGET_SECONDS = 300.0
+# 线程池收尾时已发起的请求仍会跑完单次超时，故内部截止点提前 TAIL_RESERVE 秒，
+# 保证对外承诺的 --budget（默认 5 分钟）严格成立，而不是「预算 + 若干秒溢出」。
+TAIL_RESERVE = 12.0
+# 各阶段截止点 = 当前时刻 + 距内部截止的剩余 × 该比例（比例制，任意 --budget 都成立）
+STAGE_SHARE = {"feed": 0.30, "enrich": 0.45, "images": 0.90}
+DEADLINE = 0.0            # time.monotonic() 时间戳，由 main()/stage() 设置
+MAX_HTML_BYTES = 2_000_000
+MAX_IMAGE_BYTES = 3_000_000
+
+
+def budget_left() -> float:
+    return (DEADLINE - time.monotonic()) if DEADLINE else float("inf")
+
+
+def eff_timeout(t: float) -> float:
+    """把单次网络超时收敛到剩余总预算内；预算耗尽立刻失败，交由现有 except 跳过。"""
+    left = budget_left()
+    if left <= 0:
+        raise TimeoutError("fetch budget exhausted")
+    return max(1.0, min(float(t), left))
 
 SOURCES = [
     {"key": "hype", "name": "Hypebeast", "feed": "https://hypebeast.cn/feed"},
@@ -148,10 +181,11 @@ def parse_date(raw: str) -> dt.datetime | None:
         return None
 
 
-def fetch(url: str, timeout: int = 25, encoding: str = "utf-8") -> str:
+def fetch(url: str, timeout: int = 12, encoding: str = "utf-8") -> str:
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "zh-CN,zh;q=0.9,en;q=0.8"})
-    with urllib.request.urlopen(req, timeout=timeout) as r:
-        return r.read().decode(encoding, "ignore")
+    with urllib.request.urlopen(req, timeout=eff_timeout(timeout)) as r:
+        # 限制单次响应体积，防止慢速大页面把整期预算拖光
+        return r.read(MAX_HTML_BYTES).decode(encoding, "ignore")
 
 
 def strip_tags(s: str) -> str:
@@ -496,7 +530,7 @@ def extract_images(page: str, url: str, allow_gallery: bool = True) -> list[str]
         link = gallery_link(article, url)
         if link and urllib.parse.urlparse(link).hostname in ALLOWED_HOSTS:
             try:
-                gpage = fetch(link, timeout=30)
+                gpage = fetch(link, timeout=8)
             except Exception:
                 gpage = ""
             if gpage:
@@ -566,7 +600,7 @@ def scrape_nice(src: dict, homepage: str) -> list[dict]:
     # 合并首页 + /articles 列表页，路径放宽到 articles|features，按 slug 去重。
     pages = [homepage]
     try:
-        pages.append(fetch("https://www.itsnicethat.com/articles", timeout=40))
+        pages.append(fetch("https://www.itsnicethat.com/articles", timeout=12))
     except Exception as e:
         print(f"[warn] {src['name']}: /articles fetch failed: {e}")
     out: list[dict] = []
@@ -622,7 +656,9 @@ def scrape_vogue(src: dict, homepage: str) -> list[dict]:
     out: list[dict] = []
     chunks = re.split(r'<a[^>]+href="/article/', homepage)[1:]
     seen: set[str] = set()
-    for chunk in chunks[:14]:
+    cands: list[tuple[str, str, list[str]]] = []
+    # 下游每站最多取 5 篇，取 8 篇候选足够挑选且能显著省时
+    for chunk in chunks[:8]:
         slug = chunk.split('"', 1)[0]
         if slug in seen:
             continue
@@ -637,24 +673,34 @@ def scrape_vogue(src: dict, homepage: str) -> list[dict]:
             parts = [p.strip().split(" ")[0] for p in srcset.group(1).split(",")]
             cand = next((p for p in reversed(parts) if "w_1600" in p), parts[-1])
             imgs = [norm_url(cand, "https://www.voguebusiness.com/")]
-        link = "https://www.vogue.com/article/" + slug
+        cands.append(("https://www.vogue.com/article/" + slug, title, imgs))
+
+    def get_meta(c: tuple[str, str, list[str]]):
+        link, title, imgs = c
         try:
-            page = fetch(link)
+            page = fetch(link, timeout=10)
         except Exception:
-            continue
+            return None
         dm = re.search(r'<meta[^>]+property="article:published_time"[^>]+content="([^"]+)', page, re.I)
         if not dm:
             dm = re.search(r'"datePublished":"([^"]+)', page)
         if not dm:
-            continue
+            return None
         d = parse_date(dm.group(1))
         if not d:
-            continue
+            return None
         desc = ""
         mm = re.search(r'<meta[^>]+name="description"[^>]+content="([^"]+)', page, re.I)
         if mm:
             desc = html.unescape(mm.group(1))
-        out.append(make_item(src, link, title, d, desc, imgs))
+        return (link, title, imgs, d, desc)
+
+    # 逐篇串行取日期曾是最慢的单站环节；改为小并发，单篇仍受全局预算约束
+    with cf.ThreadPoolExecutor(max_workers=6) as ex:
+        for row in ex.map(get_meta, cands):
+            if row:
+                link, title, imgs, d, desc = row
+                out.append(make_item(src, link, title, d, desc, imgs))
     return out
 
 
@@ -718,7 +764,7 @@ def load_json_source(src: dict) -> list[dict]:
     return out
 
 
-def save_image(item: dict, idx: int, url: str) -> str:
+def save_image(url: str) -> str:
     try:
         p = urllib.parse.urlparse(url)
         base = hashlib.sha1(image_key(url).encode()).hexdigest()[:16]
@@ -728,15 +774,15 @@ def save_image(item: dict, idx: int, url: str) -> str:
         blob = b""
         try:
             req = urllib.request.Request(url, headers={"User-Agent": UA, "Referer": "https://www.google.com/"})
-            with urllib.request.urlopen(req, timeout=25) as r:
-                blob = r.read()
+            with urllib.request.urlopen(req, timeout=eff_timeout(8)) as r:
+                blob = r.read(MAX_IMAGE_BYTES)
         except Exception:
             pass
-        if not blob and p.hostname in PROXY_HOSTS:
+        if not blob and p.hostname in PROXY_HOSTS and budget_left() > 1:
             proxy = "https://images.weserv.nl/?url=" + urllib.parse.quote(url, safe="")
             try:
-                with urllib.request.urlopen(urllib.request.Request(proxy, headers={"User-Agent": UA}), timeout=30) as r:
-                    blob = r.read()
+                with urllib.request.urlopen(urllib.request.Request(proxy, headers={"User-Agent": UA}), timeout=eff_timeout(10)) as r:
+                    blob = r.read(MAX_IMAGE_BYTES)
             except Exception:
                 pass
         if len(blob) < 20000:
@@ -760,7 +806,7 @@ def save_image(item: dict, idx: int, url: str) -> str:
             try:
                 subprocess.run(
                     ["sips", "-Z", "1600", "-s", "format", "jpeg", "-s", "formatOptions", "75", path, "--out", tmp],
-                    check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
+                    check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=6,
                 )
                 jpg_path = os.path.join(ASSETS, base + ".jpg")
                 os.replace(tmp, jpg_path)
@@ -801,12 +847,61 @@ def dedupe_same_frame(rel_paths: list[str]) -> list[str]:
     return out
 
 
+# ── 增量缓存（2026-12-08）：历史文章不再重复抓正文 / 下图 ──────────────────
+def load_raw_cache() -> dict[str, dict]:
+    """上期 raw.json 的 id -> item，含 text / images / localImages。"""
+    p = os.path.join(DATA, "raw.json")
+    if not os.path.exists(p):
+        return {}
+    try:
+        with open(p, encoding="utf-8") as f:
+            d = json.load(f)
+        return {i["id"]: i for i in d.get("items", []) if i.get("id")}
+    except Exception:
+        return {}
+
+
+def load_article_images() -> dict[str, list[str]]:
+    """articles.json 的 id -> 本地图片路径，作为 raw 缓存缺失时的兜底。"""
+    p = os.path.join(DATA, "articles.json")
+    if not os.path.exists(p):
+        return {}
+    try:
+        with open(p, encoding="utf-8") as f:
+            d = json.load(f)
+        return {a["id"]: a.get("images", []) for a in d.get("articles", []) if a.get("id")}
+    except Exception:
+        return {}
+
+
+def reuse_cached(item: dict, raw_cache: dict[str, dict],
+                 art_imgs: dict[str, list[str]]) -> tuple[bool, bool]:
+    """返回 (跳过正文抓取, 跳过图片下载)。
+
+    历史文章按 id 复用上期正文与图片 URL，不再抓正文页；只有本地图片文件
+    缺失时才重新下图（具备自愈能力）。上期确认无图的纯文字稿也不再重试。
+    只复用 text/images/localImages，不触碰 title/link/date 等下游字段。
+    """
+    old = raw_cache.get(item["id"])
+    if not old:
+        item["localImages"] = []
+        return False, False
+    item["text"] = old.get("text") or item.get("text", "")
+    item["images"] = old.get("images") or item.get("images", [])
+    paths = [p for p in old.get("localImages", []) if os.path.exists(os.path.join(ROOT, p))]
+    if not paths:
+        paths = [p for p in art_imgs.get(item["id"], []) if os.path.exists(os.path.join(ROOT, p))]
+    item["localImages"] = paths[:MAX_IMAGES]
+    skip_download = bool(paths) or not item["images"]
+    return True, skip_download
+
+
 def enrich(item: dict) -> dict:
     url = item["link"]
     if item["source"] in ("boom", "bof"):  # 正文页有 Cloudflare 验证，只用 feed 数据
         return item
     try:
-        page = fetch(url, encoding="gb18030" if item["source"] == "lady" else "utf-8")
+        page = fetch(url, timeout=10, encoding="gb18030" if item["source"] == "lady" else "utf-8")
     except Exception:
         page = ""
     if page:
@@ -817,22 +912,39 @@ def enrich(item: dict) -> dict:
 
 
 def main() -> None:
+    global DEADLINE
     ap = argparse.ArgumentParser()
     ap.add_argument("--days", type=int, default=5)
     ap.add_argument("--per-site", type=int, default=12, help="每个站点最多保留多少篇")
     ap.add_argument("--no-images", action="store_true")
     ap.add_argument("--only", default="", help="comma-separated source keys")
+    ap.add_argument("--budget", type=float, default=BUDGET_SECONDS,
+                    help="整期抓取总时限（秒），默认 300；超时后预算内尽力而为并正常写盘")
+    ap.add_argument("--refresh", action="store_true",
+                    help="忽略增量缓存，强制全量重抓（排障用，仍受 --budget 约束）")
     args = ap.parse_args()
     only = {x.strip() for x in args.only.split(",") if x.strip()}
 
     os.makedirs(DATA, exist_ok=True)
     os.makedirs(ASSETS, exist_ok=True)
     now = dt.datetime.now(dt.timezone.utc)
+    t0 = time.monotonic()
+    global_end = t0 + max(5.0, args.budget - TAIL_RESERVE)
+    DEADLINE = global_end
+    timings: dict[str, float] = {}
 
-    items: list[dict] = []
-    for src in SOURCES:
-        if only and src["key"] not in only:
-            continue
+    def stage(name: str) -> None:
+        """本阶段截止点 = 现在 + 距全局截止的剩余 × 阶段比例，绝不超过全局截止。"""
+        global DEADLINE
+        left = max(0.0, global_end - time.monotonic())
+        DEADLINE = time.monotonic() + max(1.0, left * STAGE_SHARE[name])
+
+    def end_stage() -> None:
+        global DEADLINE
+        DEADLINE = global_end
+
+    # ── 阶段 1：22 站并发抓 feed（原先串行，单站最坏 80s）────────────────
+    def fetch_site(src: dict) -> tuple[str, list[dict]]:
         kind = src.get("kind", "rss")
         try:
             if kind == "json":
@@ -840,9 +952,9 @@ def main() -> None:
             else:
                 enc = "gb18030" if kind == "lady" else "utf-8"
                 try:
-                    doc = fetch(src["feed"], timeout=40, encoding=enc)
+                    doc = fetch(src["feed"], timeout=12, encoding=enc)
                 except Exception:
-                    doc = fetch(src["feed"], timeout=40, encoding=enc)  # 偶发代理 502，重试一次
+                    doc = fetch(src["feed"], timeout=8, encoding=enc)  # 偶发代理 502，短重试一次
                 if kind == "nice":
                     site_items = scrape_nice(src, doc)
                 elif kind == "izm":
@@ -888,7 +1000,7 @@ def main() -> None:
                 # weiv 对脚本请求偶发 TLS/连接重置，使用浏览器通道预先缓存的 feed 兜底
                 site_items = load_json_source({"key": "weiv", "name": src["name"], "feed": "data/weiv_feed.json"})
             else:
-                continue
+                return src["name"], []
 
         before = len(site_items)
         site_items = [i for i in site_items if not SOFT_PROMO.search(i.get("title", ""))]
@@ -898,35 +1010,98 @@ def main() -> None:
         recent.sort(key=lambda i: i["date"], reverse=True)
         chosen = recent[: src.get("max", args.per_site)]
         print(f"{src['name']}: feed={len(site_items)} recent={len(recent)} chosen={len(chosen)}")
-        items.extend(chosen)
+        return src["name"], chosen
 
-    if not args.no_images:
-        with cf.ThreadPoolExecutor(max_workers=3) as ex:
-            items = list(ex.map(enrich, items))
+    stage("feed")
+    items: list[dict] = []
+    t_stage = time.monotonic()
+    with cf.ThreadPoolExecutor(max_workers=10) as ex:
+        futs = [ex.submit(fetch_site, s) for s in SOURCES if not only or s["key"] in only]
+        for f in cf.as_completed(futs):
+            try:
+                items.extend(f.result()[1])
+            except Exception as e:
+                print(f"[warn] site task failed: {e}")
+    end_stage()
+    timings["feed"] = time.monotonic() - t_stage
+    print(f"[time] feed {timings['feed']:.1f}s, {len(items)} candidates")
+
+    # ── 阶段 2：按 id 增量复用，只有新文章才需要抓正文 / 下图 ──────────────
+    raw_cache = {} if args.refresh else load_raw_cache()
+    art_imgs = {} if args.refresh else load_article_images()
+    need_enrich: list[dict] = []
+    need_images: list[dict] = []
+    for it in items:
+        skip_enrich, skip_download = reuse_cached(it, raw_cache, art_imgs)
+        if not skip_enrich:
+            need_enrich.append(it)
+        if not skip_download:
+            need_images.append(it)
+    print(f"[cache] reused={len(items) - len(need_enrich)} "
+          f"fresh={len(need_enrich)} to_download={len(need_images)}")
+
+    if args.no_images:
+        for it in items:
+            it["localImages"] = []
+    else:
+        # ── 阶段 3：并发抓正文（仅新文章；原先 3 并发且全量重抓）──────────
+        if need_enrich and budget_left() > 5:
+            stage("enrich")
+            t_stage = time.monotonic()
+            with cf.ThreadPoolExecutor(max_workers=12) as ex:
+                list(ex.map(enrich, need_enrich))
+            end_stage()
+            timings["enrich"] = time.monotonic() - t_stage
+            print(f"[time] enrich {timings['enrich']:.1f}s ({len(need_enrich)} posts)")
+
         # 站点通用头像、相关文章缩略图会在多篇里重复出现，只保留其作为首图的文章
         counts: dict[str, int] = {}
         for item in items:
             for u in item.get("images", []):
                 k = image_key(u)
                 counts[k] = counts.get(k, 0) + 1
-        for item in items:
+        for item in need_images:
             kept = []
             for i, u in enumerate(item.get("images", [])):
                 if i > 0 and counts.get(image_key(u), 0) > 1:
                     continue
                 kept.append(u)
             item["images"] = kept[:MAX_IMAGES]
-        for item in items:
-            saved = []
-            for i, u in enumerate(item.get("images", [])[:MAX_IMAGES]):
-                p = save_image(item, i, u)
-                if p and p not in saved:
-                    saved.append(p)
-            # 同样画面只抓一张（URL 已归一化过 photo ID / 尺寸变体，这里按内容兜底）
-            item["localImages"] = dedupe_same_frame(saved)
-    else:
-        for item in items:
-            item["localImages"] = []
+
+        # ── 阶段 4：图片并发下载（原先完全串行；同一归一化 key 只下一次）──
+        uniq: dict[str, str] = {}
+        for it in need_images:
+            for u in it.get("images", [])[:MAX_IMAGES]:
+                uniq.setdefault(image_key(u), u)
+        saved_by_key: dict[str, str] = {}
+        if uniq and budget_left() > 5:
+            stage("images")
+            t_stage = time.monotonic()
+            with cf.ThreadPoolExecutor(max_workers=16) as ex:
+                futs = {ex.submit(save_image, u): k for k, u in uniq.items()}
+                for f in cf.as_completed(futs):
+                    k = futs[f]
+                    try:
+                        p = f.result()
+                    except Exception:
+                        p = ""
+                    if p:
+                        saved_by_key[k] = p
+            end_stage()
+            timings["images"] = time.monotonic() - t_stage
+            print(f"[time] images {timings['images']:.1f}s "
+                  f"({len(saved_by_key)}/{len(uniq)} saved)")
+        if uniq and len(saved_by_key) < len(uniq):
+            print(f"[warn] {len(uniq) - len(saved_by_key)} images not saved "
+                  f"(download failed or budget exhausted; will retry next run)")
+        for it in need_images:
+            rels: list[str] = []
+            for u in it.get("images", [])[:MAX_IMAGES]:
+                p = saved_by_key.get(image_key(u), "")
+                if p and p not in rels:
+                    rels.append(p)
+            # 同样画面只抓一张（URL 已归一化过 photo ID / 尺寸变体，按字节兜底）
+            it["localImages"] = dedupe_same_frame(rels)
 
     items.sort(key=lambda i: (i["date"], i["source"]), reverse=True)
     out = {
@@ -938,7 +1113,13 @@ def main() -> None:
     path = os.path.join(DATA, "raw.json")
     with open(path, "w", encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, indent=2)
+    total = time.monotonic() - t0
     print(f"wrote {path} ({len(items)} items)")
+    print(f"[time] total {total:.1f}s / budget {args.budget:.0f}s "
+          f"(feed {timings.get('feed', 0):.1f}s, enrich {timings.get('enrich', 0):.1f}s, "
+          f"images {timings.get('images', 0):.1f}s)")
+    if total > args.budget:
+        print(f"[warn] exceeded budget by {total - args.budget:.1f}s")
 
 
 if __name__ == "__main__":
