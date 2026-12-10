@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T00:49:46.202491+00:00",
+  "generatedAt": "2026-12-10T01:18:46.798551+00:00",
   "windowDays": 5,
   "sources": [
     "Hypebeast",
@@ -26,6 +26,1043 @@
     "Idolology"
   ],
   "articles": [
+    {
+      "id": "e96c9002e2e1",
+      "source": "glow",
+      "sourceName": "Glow Up Magazine",
+      "link": "https://glowupmag.com/magazine/%EC%97%B0%EB%A7%90%EC%97%90-%EC%9D%B4%EB%A0%87%EA%B2%8C%EB%A7%8C-%EC%9E%85%EC%96%B4%EC%A4%98",
+      "date": "2026-12-10T01:16:39+00:00",
+      "images": [
+        "assets/2bf23c4dfedcbc4b.webp",
+        "assets/8ad3bbf5c0e7b14d.webp",
+        "assets/3a6ec6ca8b6fef6a.webp",
+        "assets/5ed827ac037b5761.webp",
+        "assets/0a059a980ee0cf1d.webp",
+        "assets/223d132d283f9033.webp",
+        "assets/b6e93e1cb0205b9e.webp",
+        "assets/8335c95e9a0c3984.webp"
+      ],
+      "title": "H&M推出年末系列，演绎简约质感穿搭",
+      "summary": "H&M推出年末系列，主打2026年流行的「减法」趋势，以低调却耐看的细节取代抢眼设计。其男装设计师表示，系列风格可从白天自然延续到夜晚，单品能灵活应对多种场合，包括自然水洗的现代廓形牛仔裤、领口点缀绑带的长袖上衣及一脚蹬式皮鞋。短款无领皮夹克借鉴摩托车夹克细节，呈现高端产品般的工艺感。系列今日正式发售，消费者可在线选购部分单品。"
+    },
+    {
+      "id": "e1f58b891195",
+      "source": "glow",
+      "sourceName": "Glow Up Magazine",
+      "link": "https://glowupmag.com/magazine/%EB%B0%B0%EC%9A%B0-%EB%B0%95%EC%A7%84%EC%98%81%EC%9D%B4-%EC%95%84%EC%9A%B0%EB%94%94-%ED%99%8D%EB%B3%B4%EB%8C%80%EC%82%AC%EB%A1%9C-%EB%B0%9C%ED%83%81%EB%90%90%EB%8B%A4",
+      "date": "2026-12-10T01:09:47+00:00",
+      "images": [
+        "assets/d0589315583e4406.webp",
+        "assets/41bf067089ad494c.webp"
+      ],
+      "title": "演员朴珍荣出任奥迪品牌大使",
+      "summary": "奥迪宣布演员朴珍荣出任品牌新任大使。品牌方认为，朴珍荣特有的真诚与迎接新挑战的精神，与奥迪「技术引领进步」的品牌哲学相契合。近期他凭借电视剧《百日谎言》走红，并接连亮相综艺《You Quiz on the Block》，演艺势头正盛。文章期待他与奥迪合作碰撞出新的火花，展现双方在未来合作中的更多可能。"
+    },
+    {
+      "id": "57e4e5182b08",
+      "source": "glow",
+      "sourceName": "Glow Up Magazine",
+      "link": "https://glowupmag.com/magazine/%EB%8B%A4%EC%9D%B4%EC%95%A0%EB%82%98-%EC%99%95%EC%84%B8%EC%9E%90%EB%B9%84-%EB%B3%B5%EC%88%98-%EB%93%9C%EB%A0%88%EC%8A%A4-105%EC%96%B5-%EC%9B%90%EC%97%90-%EB%82%99%EC%B0%B0",
+      "date": "2026-12-10T00:55:12+00:00",
+      "images": [
+        "assets/2b5381900e0c0d2b.webp"
+      ],
+      "title": "戴安娜王妃「复仇裙」以105亿韩元成交",
+      "summary": "戴安娜王妃标志性的黑色「复仇裙」在拍卖会上以580万美元（约合85亿韩元）落槌，计入佣金后成交价达719.6万美元，约合105亿韩元，创下时尚单品拍卖历史最高纪录。这条由克里斯蒂娜·斯坦博利安设计的黑色露肩丝质礼服，是戴安娜1994年11月20日在查尔斯王子承认婚外情当晚穿着出席活动的造型，以优雅而大胆的姿态回应外界目光。最终成交价超过最初30万美元估价的20倍。"
+    },
+    {
+      "id": "de48a6288433",
+      "source": "glow",
+      "sourceName": "Glow Up Magazine",
+      "link": "https://glowupmag.com/magazine/2026%EB%85%84-%EA%B0%80%EC%9E%A5-%EC%82%AC%EB%9E%91%EB%B0%9B%EC%9D%80-%EC%95%B1-top-10",
+      "date": "2026-12-10T00:54:00+00:00",
+      "images": [
+        "assets/eaf3c85012b2dba8.webp",
+        "assets/1c3ca9a16ed57f72.webp",
+        "assets/3af92fdd73c03806.webp",
+        "assets/27a4b11b54d5365c.webp"
+      ],
+      "title": "苹果公布2026年韩国最受欢迎应用TOP10",
+      "summary": "苹果公布2026年韩国下载量最高的应用与游戏榜单。免费应用榜首为「谷歌Gemini」，该工具今年也曾登顶谷歌年度搜索热词，成为最受关注的AI产品；付费应用冠军是主打复古胶片质感、可自制滤镜配方的相机应用GIKA，第二名同为摄影类应用Oldi。免费游戏方面，休闲方块拼图《Block Blast!》夺冠；付费游戏则由经典之作《我的世界》（Minecraft）守住第一，彰显其持久人气。"
+    },
+    {
+      "id": "b914a1a3a4a7",
+      "source": "glow",
+      "sourceName": "Glow Up Magazine",
+      "link": "https://glowupmag.com/magazine/%EA%B3%A8%EB%93%A0%EB%93%80%EC%9D%98-2026-%ED%99%80%EB%A6%AC%EB%8D%B0%EC%9D%B4-%ED%94%84%EB%A1%9C%EB%AA%A8%EC%85%98-%EA%B9%80%ED%83%9C%EB%A6%AC-%ED%99%94%EB%B3%B4-%EA%B3%B5%EA%B0%9C",
+      "date": "2026-12-10T00:52:28+00:00",
+      "images": [],
+      "title": "GoldenDew推出2026假日促销，金泰梨画报出炉",
+      "summary": "珠宝品牌GoldenDew携手演员金泰梨发布2026假日系列画报，并推出圣诞及年末促销活动。活动涵盖假日系列新品与畅销珠宝，以特别优惠价回馈消费者，其中包括将露珠化为花朵造型的「Blossom Dew Pendant」，以及用钻石勾勒细腻蝴蝶轮廓的「Wishful Wings Pendant」。促销将持续至12月27日，为顾客提供以更合理价格入手心仪珠宝的机会。"
+    },
+    {
+      "id": "c6579719f274",
+      "source": "bill",
+      "sourceName": "Billboard",
+      "link": "https://www.billboard.com/pro/steve-schnur-award-2027-guild-of-music-supervisors-awards/",
+      "date": "2026-12-10T00:32:59+00:00",
+      "images": [
+        "assets/d045fa4fb71f6db7.jpg"
+      ],
+      "title": "游戏音乐监督先驱Steve Schnur将获传承奖",
+      "summary": "电子艺界（EA）全球音乐总裁Steve Schnur将获2027年音乐监督工会奖传承奖，颁奖礼于2月21日在洛杉矶举行。工会主席称其25年来不断提升游戏音乐水准并支持艺术家。他两获格莱美奖，主导《Madden NFL》《模拟人生》《星球大战》等系列音乐，曾与Linkin Park、Hans Zimmer合作。"
+    },
+    {
+      "id": "49af3736fd1e",
+      "source": "wwd",
+      "sourceName": "WWD",
+      "link": "https://wwd.com/sourcing-journal/industry-news/university-of-southampton-textile-fabric-dyenix-1239489046/",
+      "date": "2026-12-10T00:06:25+00:00",
+      "images": [
+        "assets/1a9f237c831acc8c.jpg"
+      ],
+      "title": "南安普顿大学研发染料回收技术Dyenix",
+      "summary": "南安普顿大学研发Dyenix技术，可在不损伤织物品质前提下从废旧衣物提取染料，令纺织品回收再制成衣。实验室测试约30分钟染料回收率超95%。负责人Nazmul Karim称染色耗费大量水与化学品，染料常成回收障碍，团队希望同时回收染料与面料。提取成分可重复利用，脱色布料可再染色。团队正寻找产业伙伴，计划将处理规模从数克扩至数百公斤。"
+    },
+    {
+      "id": "5fc5633eb32d",
+      "source": "bill",
+      "sourceName": "Billboard",
+      "link": "https://www.billboard.com/pro/musicares-expands-program-support-touring-pros-health/",
+      "date": "2026-12-10T00:06:15+00:00",
+      "images": [
+        "assets/d045fa4fb71f6db7.jpg"
+      ],
+      "title": "MusiCares扩展巡演从业者健康支持计划",
+      "summary": "MusiCares扩展「Resilience on the Road」计划，为巡演从业者提供更便捷的医疗、财务与身心健康资源。顾问团由Irving Azoff等领衔，Bruno Mars、Demi Lovato、Red Hot Chili Peppers等支持。调查显示，40%至70%的从业者错过关键体检，三分之一患慢性病，90%缺乏补充福利。计划将在音乐节现场提供健康服务、财务辅导与按需救助，并推动调研。"
+    },
+    {
+      "id": "5ce66c1998a6",
+      "source": "bill",
+      "sourceName": "Billboard",
+      "link": "https://www.billboard.com/music/awards/national-film-registry-2026-additions-reader-poll-vote-1236401098/",
+      "date": "2026-12-10T00:00:37+00:00",
+      "images": [
+        "assets/477ec86eb1a9925f.jpg"
+      ],
+      "title": "2026年美国国家电影名录入选影片读者投票",
+      "summary": "美国国会图书馆公布2026年入选国家电影名录的25部影片，Billboard发起读者投票选出最爱。入选影片音乐元素突出：《朝九晚五》《蝙蝠侠》《阿拉丁》《红磨坊》催生Hot 100冠军单曲；《血色将至》由Radiohead的Jonny Greenwood配乐。Tim Burton执导的《蝙蝠侠》《剪刀手爱德华》双双入选。名录要求影片上映至少10年，此次入选后总数达950部。"
+    },
+    {
+      "id": "fa548d5027de",
+      "source": "pitch",
+      "sourceName": "Pitchfork",
+      "link": "https://pitchfork.com/story/a-twin-peaks-video-game-is-coming/",
+      "date": "2026-12-09T23:56:00+00:00",
+      "images": [
+        "assets/c07c0b176dceaaab.jpg"
+      ],
+      "title": "《双峰》将推电子游戏，获大卫·林奇家族授权",
+      "summary": "大卫·林奇遗产管理方授权推出游戏《Twin Peaks: The Game》，由Observer Interactive等工作室开发，已在Game Awards展示，发售日期未定。故事设定在剧集二三季之间，玩家扮演被困黑山旅馆的Dale Cooper，追查Laura Palmer的遭遇，可遇见剧中角色，目前完成30多个。游戏灵感来自《生化危机》《恐龙危机》，玩家可进入「红房间」解谜战斗。"
+    },
+    {
+      "id": "7bb7fe9926da",
+      "source": "bill",
+      "sourceName": "Billboard",
+      "link": "https://www.billboard.com/music/rb-hip-hop/cardi-b-daughter-kulture-christmas-list-offset-1236400473/",
+      "date": "2026-12-09T23:54:56+00:00",
+      "images": [
+        "assets/d375c236077f2422.jpg"
+      ],
+      "title": "Cardi B公开女儿圣诞愿望，调侃找爸爸要铂金包",
+      "summary": "Cardi B在12月9日发布的Grow-Good Beauty广告中公开8岁女儿Kulture的圣诞愿望：看KATSEYE在巴黎埃菲尔铁塔演出、100个闪粉饺子、10个黄油捏捏乐、粉色Birkin包及2027年健康。她笑称演唱会愿望是孩子编的，让自己「找你爸爸」要包，并调侃Offset也有钱。她还提到2026年巡演票房逾7000万美元、售出45.3万张票。"
+    },
+    {
+      "id": "9a77fa7de036",
+      "source": "bill",
+      "sourceName": "Billboard",
+      "link": "https://www.billboard.com/video/billboard-hot-latin-songs-top-10-countdown-for-dec-12-2026/",
+      "date": "2026-12-09T23:51:41+00:00",
+      "images": [
+        "assets/f9b3972d5d8249b5.jpg"
+      ],
+      "title": "12月12日公告牌拉丁热门歌曲榜前十",
+      "summary": "Anuel AA凭新专辑《Real Hasta La Muerte II》多曲涌入公告牌拉丁热门歌曲榜前十，Karol G、Fuerza Regida和Bad Bunny继续占据前三。《Te Estoy Correteando》退至第10，合作曲空降第9，《Neblina》首登第7，《Vuelve》升至第6，《Suzuki》降至第3，《DTMF》回升第2，《Bby WOW》蝉联榜首第16周。"
+    },
+    {
+      "id": "79d28c763a36",
+      "source": "wwd",
+      "sourceName": "WWD",
+      "link": "https://wwd.com/sourcing-journal/logistics/uber-freight-lululemon-urban-outfitters-cargo-theft-lawsuit-dismissal-trucking-1239488957/",
+      "date": "2026-12-09T23:07:14+00:00",
+      "images": [
+        "assets/655582dc69495bd7.jpg"
+      ],
+      "title": "联邦法官驳回Uber Freight货物被盗索赔诉讼",
+      "summary": "旧金山联邦法官驳回货运代理EFL Global对Uber Freight逾71.3万美元索赔，认定经纪商无义务核实提货人身份。2025年初EFL委托其运送发往Lululemon和Urban Outfitters的三批货物，均被冒名司机提走；两品牌分别索赔约33.9万和37.7万美元。法官称协议未规定身份核验。数据显示2025年美国货物盗窃损失7.25亿美元，同比增60%。"
+    },
+    {
+      "id": "53e4c0f051d5",
+      "source": "fashion",
+      "sourceName": "FashionSnap",
+      "link": "https://www.fashionsnap.com/article/korea-beauty-02/",
+      "date": "2026-12-09T23:00:00+00:00",
+      "images": [
+        "assets/874566d40e0a3560.jpg",
+        "assets/93ea69f393e5abc0.jpg",
+        "assets/fbd132495e6b0feb.jpg",
+        "assets/bfbf21deb4c97067.jpg",
+        "assets/b4afe08ce4daf0d5.jpg",
+        "assets/01dcc0fabdfc6cb4.jpg",
+        "assets/3ed35652dd84a8a9.jpg",
+        "assets/27a36fd5b7b86499.jpg"
+      ],
+      "title": "韩国美容考察后篇：工厂与药局的真实面貌",
+      "summary": "FASHIONSNAP探访韩国化妆品ODM巨头科丝美诗（COSMAX）并走访明洞药局。ODM模式包揽品牌企划到制造，科丝美诗约99%业务为ODM，合作企业超4000家，2025年集团销售额约3万亿韩元。公司在全球设9家研究所、1300多名研究员，掌握约300项技术。平泽工厂生产的「桦树70爽肤水」日产约3.8万瓶；新品先在华城工厂小批量试产，反应良好再转平泽量产。"
+    },
+    {
+      "id": "1f21968723fc",
+      "source": "wired",
+      "sourceName": "Wired",
+      "link": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
+      "date": "2026-12-09T22:45:59+00:00",
+      "images": [
+        "assets/f24704dcbc79de01.jpg"
+      ],
+      "title": "英伟达警告黄仁勋丑闻或带来重大财务处罚",
+      "summary": "英伟达在延迟财报中警告，因或未按美国出口管制行事，可能面临重大罚款，正被SEC、司法部、商务部及多州调查。北加州检察官2025年12月就Megaspeed发出传票，黄仁勋承认与其前高管有染；台湾客户上季贡献303亿美元营收，约占四分之一。董事会将他的年薪降至1美元并取消至2028年1月激励，公司承认内控存在重大缺陷，仍称财报准确。"
+    },
+    {
+      "id": "d701098e3c8b",
+      "source": "wwd",
+      "sourceName": "WWD",
+      "link": "https://wwd.com/sourcing-journal/sustainability/fashion-retailers-ostrich-feathers-faux-animal-welfare-1239488922/",
+      "date": "2026-12-09T22:38:57+00:00",
+      "images": [
+        "assets/3edddcf5cafbe692.jpg"
+      ],
+      "title": "调查：零售商把真鸵鸟羽毛标为「人造羽毛」",
+      "summary": "世界动物保护协会等机构检测发现，Anthropologie、Farfetch、Nordstrom、Saks Fifth Avenue等七家零售商标为「人造羽毛」的产品均含真鸵鸟羽毛，价格从53美元凉鞋到297美元迷你裙不等。行业称羽毛来自自然换羽的说法站不住脚；南非供应全球75%鸵鸟产品，调查发现活拔毛现象。83%受访者支持禁止为时尚养殖屠宰鸵鸟，70%称会停止购买相关品牌。"
+    },
+    {
+      "id": "e4511cf89e4b",
+      "source": "wwd",
+      "sourceName": "WWD",
+      "link": "https://wwd.com/footwear-news/shoe-trends/jason-momoa-snakeskin-shoes-dune-part-three-premiere-1239488274/",
+      "date": "2026-12-09T22:28:30+00:00",
+      "images": [
+        "assets/720993a902e1683d.jpg",
+        "assets/a516bfc7ad3893df.jpg",
+        "assets/c0d05fde9c36a36f.jpg",
+        "assets/7b8cf245ff905c2c.jpg",
+        "assets/3532d449c28fda9d.jpg",
+        "assets/9ab810eb251a07fa.jpg",
+        "assets/d5ada52e0f50cb09.jpg",
+        "assets/ee815bf5b09d5b97.jpg"
+      ],
+      "title": "杰森·莫玛穿蛇纹鞋亮相《沙丘3》首映",
+      "summary": "杰森·莫玛在《沙丘：第三部》伦敦首映礼以紫色西装搭配大地色蛇纹短靴，杏仁头低粗跟设计助推爬行动物纹鞋履成为男女通用趋势。帕丁森此前穿Dior 2026秋冬蛇纹鞋亮相《The Drama》首映，迈克尔·B·乔丹也为《罪人》穿上响尾蛇纹靴。Rihanna、Miu Miu等早在2025年带火该趋势，2026年与鳄鱼压纹持续升温。影片12月18日上映，莫玛之子参演。"
+    },
+    {
+      "id": "52694e65ae53",
+      "source": "wwd",
+      "sourceName": "WWD",
+      "link": "https://wwd.com/business-news/retail/abercrombie-fitch-ruehl-revival-1239488437/",
+      "date": "2026-12-09T22:15:54+00:00",
+      "images": [
+        "assets/a52f85ece395aeb4.jpg"
+      ],
+      "title": "Abercrombie重启高端品牌Ruehl",
+      "summary": "Abercrombie & Fitch重启高端品牌Ruehl，以「Ruehl by Abercrombie & Fitch」名义上线，主打羊绒、真皮与麂皮，定价高于主品牌，面向更富裕客群。首批商品含550美元羊绒真丝开衫、同价皮大衣等，目前仅女装。Ruehl由前CEO Mike Jeffries于2004年创立，2009年关停，曾有约30家门店。现任CEO Fran Horowitz带领下公司连续16个季度增长超预期。"
+    },
+    {
+      "id": "11a76218851b",
+      "source": "wired",
+      "sourceName": "Wired",
+      "link": "https://www.wired.com/story/dune-part-three-offers-plenty-of-vibes-and-not-much-else/",
+      "date": "2026-12-09T22:00:00+00:00",
+      "images": [
+        "assets/8c00db993418bd81.jpg"
+      ],
+      "title": "《沙丘3》影评：视觉惊艳，人物叙事深度不足",
+      "summary": "WiRED评价维伦纽瓦执导的《沙丘：第三部》视觉惊艳、服装精致，但炫技与概念堆砌令其更像情绪板，人物和叙事缺乏深度。影片12月18日上映，讲述Paul Atreides巩固帝国、遭多方推翻，赞达亚饰演的Chani领导弗雷曼抵抗。导演称将Chani塑造成宗教殖民的批判者，但她的作用仍主要是让Paul显得人性化。影评认为影片未能真正探讨权力与殖民的危害。"
+    },
+    {
+      "id": "3fa7ebf7d8ae",
+      "source": "wired",
+      "sourceName": "Wired",
+      "link": "https://www.wired.com/story/howard-lutnick-is-about-to-sit-in-the-hot-seat/",
+      "date": "2026-12-09T22:00:00+00:00",
+      "images": [
+        "assets/90b260da3f3a2b3b.jpg"
+      ],
+      "title": "卢特尼克赴参议院听证，直面英伟达风波质询",
+      "summary": "美国商务部长卢特尼克将于12月17日出席参议院银行委员会听证，成为继英伟达CEO黄仁勋后第二位作证者，民主党拟将其塑造成英伟达丑闻新焦点。调查人员紧盯商务部说法与英伟达总法律顾问蒂姆·泰特闭门证词的矛盾：政府称2025年6月把Megaspeed列入禁售名单，泰特称是10月且未通报。调查还追问商务部是否在该公司仍是客户时泄露调查信息；卢特尼克方面称对AI芯片从宽系奉特朗普之意。"
+    },
+    {
+      "id": "c29e0437a52c",
+      "source": "wired",
+      "sourceName": "Wired",
+      "link": "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
+      "date": "2026-12-09T21:00:00+00:00",
+      "images": [
+        "assets/f355d2c7aff1cc62.jpg"
+      ],
+      "title": "OpenAI报告：重度用户推高AI查询用水与能耗",
+      "summary": "OpenAI周三发布迄今最详尽的用水报告，抽样分析7月0.1%的ChatGPT与Codex查询：中位查询现场用水0.002毫升、耗电0.33瓦时，前10%重度用户单次用水1毫升、耗电2.7瓦时，相差约500倍；平均查询耗电2.9瓦时，碳排放约为中位值10倍。发电环节场外用水平均达11毫升。公司称3月至7月单次耗电降超25%，但日均25亿次提示词仍累积巨大消耗，且未公布总体用水与排放。"
+    },
+    {
+      "id": "2049f548ace8",
+      "source": "bof",
+      "sourceName": "BoF",
+      "link": "https://www.businessoffashion.com/news/sports/lululemon-investors-brace-for-prolonged-turnaround-despite-new-ceos-overhaul-roadmap/",
+      "date": "2026-12-09T20:50:55+00:00",
+      "images": [
+        "assets/7f815871e87fe2b1.jpg"
+      ],
+      "title": "露露乐蒙投资者料新CEO改革难解增长困局",
+      "summary": "户外运动服饰品牌露露乐蒙（Lululemon）的投资者正准备迎接一场旷日持久的转型。尽管新任首席执行官已推出改革路线图，分析师仍预计需求疲软、产品端持续存在的问题以及激烈竞争，将使公司的扭转过程相当漫长。新CEO的改革计划未能立即缓解外界对前景的担忧，市场更关注品牌能否重新拉动需求、修复产品问题并在竞争中站稳脚跟；在这些因素改善之前，投资者对业绩回升保持谨慎。"
+    },
+    {
+      "id": "630fe4123ca9",
+      "source": "highs",
+      "sourceName": "Highsnobiety",
+      "link": "https://www.highsnobiety.com/p/jazz-luxury-miu-miu-new/",
+      "date": "2026-12-09T20:25:27+00:00",
+      "images": [
+        "assets/b0246d7cca102270.jpg",
+        "assets/0cd76a0e4ed77905.jpg",
+        "assets/df5ee50b81733c46.jpg"
+      ],
+      "title": "从读书会到爵士俱乐部：奢侈品牌的新文化社交",
+      "summary": "时尚界继读书会后迷上爵士俱乐部：Miu Miu 2024年创办文学俱乐部聚焦意大利女性主义文学，Prada邀作家莫什费格为2025春夏系列写短篇集《十个主角》，都带着缪西娅·普拉达的印记。如今Miu Miu五月在东京办爵士俱乐部，借鉴日本爵士喫茶文化，J.Crew也为迈尔斯·戴维斯联名系列配上现场爵士与马提尼，卡地亚Met Gala派对上爵士乐队几成标配。文章借布尔迪厄的品味理论指出，真正的奢侈是拥有闲适与教养。"
+    },
+    {
+      "id": "c4a12bd8bded",
+      "source": "fader",
+      "sourceName": "The FADER",
+      "link": "https://www.thefader.com/2026/12/09/soulections-art-basel-2026-party-photos",
+      "date": "2026-12-09T20:23:27+00:00",
+      "images": [
+        "assets/604b1c2c7e03da63.jpg",
+        "assets/f768330e2867db1d.jpg",
+        "assets/32c04e64bc74d9ee.jpg",
+        "assets/30417023c2172fcb.jpg",
+        "assets/24eca516f771fb74.jpg",
+        "assets/7d5c3fb5a9fce6a1.jpg",
+        "assets/7dea466b46005d05.jpg"
+      ],
+      "title": "Soulection现身巴塞尔艺术展，打造全球音乐派对",
+      "summary": "洛杉矶厂牌Soulection在巴塞尔艺术展周末携手Music Without Borders，于迈阿密ZeyZey举办“Soulection & Friends”派对，门票售罄。创始人Joe Kay与Silent Addy、Aya等轮番登场。受访者称因Soulection迷上巴西放克与海地康帕斯，有人忆及2016年纽约游船派对；谈及未来，期待更多跨风格融合，甚至出现“中国Amapiano”与日本go-go等混种。"
+    },
+    {
+      "id": "28bc46ccb1d3",
+      "source": "cons",
+      "sourceName": "Consequence",
+      "link": "https://consequence.net/2026/12/nicko-mcbrain-no-more-iron-maiden-albums/",
+      "date": "2026-12-09T19:51:06+00:00",
+      "images": [
+        "assets/6322f35e006b5204.jpg"
+      ],
+      "title": "铁娘子前鼓手：乐队不会再出录音室专辑",
+      "summary": "为宣传回忆录《Hello Boys and Girls!》，为铁娘子效力约40年的退休鼓手尼克·麦克布雷恩表示，这支摇滚名人堂乐队不太可能再录新专辑，未来更多是巡演；接替他的西蒙·道森让乐队得以延续。主唱布鲁斯·迪金森6月受访时却说，二选一他更想进棚做新专辑，而贝斯手史蒂夫·哈里斯倾向不停巡演。乐队最近专辑仍是2021年的《Senjutsu》，正筹备“Run for Your Lives”巡演北美站。"
+    },
+    {
+      "id": "7adb9121067c",
+      "source": "bof",
+      "sourceName": "BoF",
+      "link": "https://www.businessoffashion.com/podcasts/beauty/has-beauty-turned-menopause-into-a-marketing-gimmick/",
+      "date": "2026-12-09T19:45:29+00:00",
+      "images": [
+        "assets/e4efe2f10902f48e.jpg"
+      ],
+      "title": "美妆业是否把更年期变成了营销噱头？",
+      "summary": "随着美国更年期相关产品与服务市场规模迈向约1310亿美元，美妆行业对此关注度升温。BoF播客《The Debrief》中，Business of Beauty执行编辑Priya Rao与资深记者Sheena Butler-Young讨论：美妆品牌在更年期议题上究竟满足了真实需求，还是借势营销牟利。两人围绕产品定位与市场热度辨析，试图分辨哪些举措回应了被忽视的护肤痛点，哪些只是把更年期包装成新的营销概念。"
+    },
+    {
+      "id": "f83fe81d2e40",
+      "source": "wired",
+      "sourceName": "Wired",
+      "link": "https://www.wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe/",
+      "date": "2026-12-09T19:45:00+00:00",
+      "images": [
+        "assets/aff65da50f162d15.jpg"
+      ],
+      "title": "Siri联合创始人打造AI购物协议，破解网购乱象",
+      "summary": "Siri联合创始人汤姆·格鲁伯创立非营利组织Agentic Ecommerce Commons，为AI购物制定协议：买卖双方智能体可发布商品、分享评价、协商交易，身份由金融机构签名的令牌验证，不设中心化权威。Meta的Muse、OpenAI的Dots虽方便，广告业务却可能影响推荐。联合创始人Ben Vigoda演示智能体筛选电吉他并核验评价。Mozilla前董事Behlendorf强调须回答“智能体为谁工作”。"
+    },
+    {
+      "id": "80206710d58e",
+      "source": "fader",
+      "sourceName": "The FADER",
+      "link": "https://www.thefader.com/2026/12/09/songs-you-need-in-your-life-december-9-2026",
+      "date": "2026-12-09T18:52:38+00:00",
+      "images": [
+        "assets/04fcccf09a843ddc.jpg",
+        "assets/25fa101b242109a8.jpg"
+      ],
+      "title": "Slayyyter的《*hymn*》及本周必听新歌",
+      "summary": "本周荐歌：Slayyyter《*hymn*》为《wor$t man in america》收尾；Rockie Rode《Diana》展现根源摇滚；Alemeda用电吉他宣告结束依赖型关系；贝克斯菲尔德艺人延续热单势头；deer park与ivy knight融合木吉他、钢鼓与口琴；Fakemink在《Burn It》演绎Wegonebeok的post-rage之声；维也纳trip-hop二人组时隔三十余年回归。"
+    },
+    {
+      "id": "fb11f675ffdc",
+      "source": "dezeen",
+      "sourceName": "Dezeen",
+      "link": "https://www.dezeen.com/2026/12/09/dialog-the-hive-vancouver-mass-timber-exoskeleton/",
+      "date": "2026-12-09T18:00:00+00:00",
+      "images": [
+        "assets/90ceb340b307a4f6.jpg",
+        "assets/98ce921e6922fb41.jpg",
+        "assets/405f80c4f0521ae6.jpg",
+        "assets/6df9791f3f8dfcba.jpg",
+        "assets/f036d40aabd8dfa0.jpg"
+      ],
+      "title": "Dialog为温哥华大楼披上巨型木结构外骨架",
+      "summary": "建筑事务所Dialog为温哥华十层办公楼“The Hive”采用蜂窝状外骨架，称其为北美最高木结构抗震建筑。项目位于东温哥华轻轨站旁，设计将抗震荷载推向外围以释放室内空间：一侧斜撑外挑成阳台，另一侧与玻璃幕墙齐平。斜撑用胶合木、剪力墙用交叉层压木，底部为混凝土；因多雨，外围包覆铝板，阳台底部保留裸木。建筑借Tectonus阻尼器实现震后自复位，并配种植槽与雨水过滤系统。"
+    },
+    {
+      "id": "12a2ce196346",
+      "source": "bof",
+      "sourceName": "BoF",
+      "link": "https://www.businessoffashion.com/news/news-analysis/princess-dianas-revenge-dress-sold-for-a-record-58-million/",
+      "date": "2026-12-09T17:54:01+00:00",
+      "images": [
+        "assets/ca8580571429a1d6.jpg"
+      ],
+      "title": "戴安娜王妃“复仇裙”拍出720万美元创纪录",
+      "summary": "戴安娜王妃那件著名的“复仇裙”在拍卖会上以720万美元成交，创下礼服拍卖的新纪录。买家身份未予披露，这件因王室风波而广受关注的服装由此成为史上售价最高的拍卖礼服。报道指出，该裙的成交价刷新了同类拍品的纪录，也再次印证王室相关藏品在收藏市场上的吸引力；尽管买家匿名，这场拍卖仍成为时尚与王室收藏界热议的焦点。"
+    },
+    {
+      "id": "99a07d7c2975",
+      "source": "highs",
+      "sourceName": "Highsnobiety",
+      "link": "https://www.highsnobiety.com/p/antoni-tudisco-google-gemini/",
+      "date": "2026-12-09T17:31:05+00:00",
+      "images": [
+        "assets/c7040c127b610d94.jpg",
+        "assets/a35aea91d75c45e9.jpg",
+        "assets/e4b6dfe6024a85de.jpg",
+        "assets/2c99bf42819d6aca.jpg"
+      ],
+      "title": "Google Gemini携手数字艺术家拓展想象边界",
+      "summary": "数字艺术家Antoni Tudisco与Google Gemini全球合作，借新模型Nano Banana 3推出风格“Synthetic Dreams”，让普通人把想象可视化。他曾合作Gucci、路易威登、芬迪、范思哲；新风格以超大蓬松高定、雕塑感头盔、镀铬与半透明材质为特色。Tudisco强调时装元素必不可少，用鱼眼镜头让结果多样，快速出图不等于选对图像。Gemini同步上线沉浸式编辑器与模板。"
+    },
+    {
+      "id": "108dc33ec4d9",
+      "source": "pitch",
+      "sourceName": "Pitchfork",
+      "link": "https://pitchfork.com/story/modern-baseball-announce-10th-anniversary-reissue-of-holy-ghost/",
+      "date": "2026-12-09T17:14:29+00:00",
+      "images": [
+        "assets/7289b345f2480295.jpg",
+        "assets/c83bac55b522eef1.jpg"
+      ],
+      "title": "Modern Baseball十周年再版经典专辑",
+      "summary": "费城情绪摇滚乐队Modern Baseball仍未重组，却宣布3月12日发行《Holy Ghost》十周年版，收录未发行珍品、小样及2016年Vintage Vinyl完整现场，公开隐藏曲《Stranger Rises》与《Just Another Face》小样。该团2017年休团，2024年曾为《You're Gonna Miss It All》十周年推出附96页摄影集的再版。Bren Lukens今夏九年来首次登台。"
+    },
+    {
+      "id": "95030723ce66",
+      "source": "highs",
+      "sourceName": "Highsnobiety",
+      "link": "https://www.highsnobiety.com/p/cian-moore-tenure-interview/",
+      "date": "2026-12-09T17:00:01+00:00",
+      "images": [
+        "assets/bcf60e70f78be8ea.avif",
+        "assets/0f05d7be03637996.avif",
+        "assets/0807c571cbdcb79d.avif",
+        "assets/0e1291ec2655b53c.avif",
+        "assets/60c24e6b38e09415.avif",
+        "assets/b88b2d61b552d496.avif",
+        "assets/9c4af366c0a0bcf5.avif",
+        "assets/43bf013943c60209.jpg"
+      ],
+      "title": "全身穿白“摄影设计师”：生活太脏，何须洁净",
+      "summary": "Highsnobiety专栏聚焦自称“摄影设计师”的Cian Moore：他因与说唱歌手Sheck Wes合作踏入创意圈，拍摄其2018年首专封面，并为Stüssy、Nike拍摄。全白着装是他的标志。展览《Cian Moore: Tenure!》12月10日至13日在CART Department举行，展出科达克·布莱克、埃米纳姆等肖像。他从Supreme白裤起步，2022年整年只穿白，直言“生活太脏”。"
+    },
+    {
+      "id": "4e69d72155df",
+      "source": "highs",
+      "sourceName": "Highsnobiety",
+      "link": "https://www.highsnobiety.com/p/sneaker-releases-2026-december-week-2/",
+      "date": "2026-12-09T16:25:39+00:00",
+      "images": [
+        "assets/37fcbc9453c6e2cb.jpg",
+        "assets/99c53f7e6aa46f0b.jpg",
+        "assets/13efe8ed592dcd84.jpg",
+        "assets/12b8417c934ff086.jpg",
+        "assets/a2ad48bcf4a0d1ac.jpg",
+        "assets/9a967c3456e0b96d.jpg",
+        "assets/050769cbb060f3f7.jpg",
+        "assets/618840c0c3865100.jpg"
+      ],
+      "title": "本周七双值得入手的运动鞋：从New Balance到Nike",
+      "summary": "本周七双：New Balance 990v7、Nike Vomero Plus SP、SOULGOODS x Salomon XA PRO 3D、Invincible x Madness x ASICS 12.1于12月11日发售；District Vision x NB SuperComp Rebel、Paisaboys x Nike SB P-Rod于12月8日发售；Air Jordan 11“Space Jam”12月12日回归，涵盖老爹鞋、徒步鞋等。"
+    },
+    {
+      "id": "8f360eb7acc2",
+      "source": "fader",
+      "sourceName": "The FADER",
+      "link": "https://www.thefader.com/2026/12/09/watch-wednesday-band-fader-documentary",
+      "date": "2026-12-09T16:12:45+00:00",
+      "images": [
+        "assets/7598684218d04b25.jpg"
+      ],
+      "title": "Wednesday主唱：用歌曲书写此刻的真实生活",
+      "summary": "北卡罗来纳州位于纽约与亚特兰大巡演要道之间，近年成为另类乡村音乐重镇，代表乐队Wednesday及自学成才的主唱Karly Hartzman是核心。新FADER纪录片中，她称当地保守气质催生愤怒与抵抗，也造就好音乐，在这里当朋克“意味着更多”。影片用两天跟随她走访格林斯伯勒的家，展示日记与未完成歌曲片段。她坦言写歌为挑战自己，核心主题始终是“身处此地是何种感受”。纪录片由Alex Hodor-Lee执导。"
+    },
+    {
+      "id": "68cc709a5f89",
+      "source": "highs",
+      "sourceName": "Highsnobiety",
+      "link": "https://www.highsnobiety.com/p/lil-yachty-nike-us-force-1/",
+      "date": "2026-12-09T15:29:01+00:00",
+      "images": [
+        "assets/4d8f53e0d68f34fc.avif",
+        "assets/93b7d4a56c32eaa4.avif",
+        "assets/030d132528aec2b9.avif",
+        "assets/db16bbc0bde2ad7b.avif",
+        "assets/0240607db64ced13.avif",
+        "assets/41c924a38c23834c.avif"
+      ],
+      "title": "Lil Yachty联名Nike致敬千禧年嘻哈风",
+      "summary": "继黄色与粉色限定后，Lil Yachty及Concrete Boys推出与Nike合作的Air Force 1 Mid“Team Scarlet/Deep Royal Blue”。Yachty在2026年让这款绑带鞋重回视野：鲜红皮革叠加深宝蓝覆面，白色棒球缝线贯穿，致敬2000年代中期嘻哈美学；后跟压印Concrete Boys标志，鞋舌与鞋垫印“It's Us”。Hidden系列已预览，印证其对2000年代说唱的热爱。"
+    },
+    {
+      "id": "f4fc9b73613b",
+      "source": "pitch",
+      "sourceName": "Pitchfork",
+      "link": "https://pitchfork.com/story/hurray-for-the-riff-raff-plots-2027-tour/",
+      "date": "2026-12-09T15:05:43+00:00",
+      "images": [
+        "assets/8389b8ea75634324.jpg",
+        "assets/05e433708e1736c6.jpg"
+      ],
+      "title": "Hurray for the Riff Raff公布巡演",
+      "summary": "Hurray for the Riff Raff公布2027年巡演，主唱Alynda Segarra为3月新专辑《Utopian Impulse》安排乐队史上最大规模演出。巡演分两段北美行程，中间穿插4月欧洲场次：3月11日从底特律启程，4月2日抵芝加哥；欧洲站4月13日起到巴黎、都柏林，4月25日登陆伦敦Barbican。5月6日从达拉斯开启北美第二程，5月26日在爱荷华收官，Sen Morimoto等分场助阵。"
+    },
+    {
+      "id": "bebc991c6a04",
+      "source": "hype",
+      "sourceName": "Hypebeast",
+      "link": "https://hypebeast.cn/2026/12/jacquemus-provencal-winter-holiday-pop-up-boutique-shanghai-maison-dongliang-opening-announcement",
+      "date": "2026-12-09T13:58:30+00:00",
+      "images": [
+        "assets/4fa78713bc90b1d6.jpg",
+        "assets/b3fb33623cb0e638.jpg",
+        "assets/7e1dd9c17abcbcc2.jpg",
+        "assets/2b20d14df862fd85.jpg",
+        "assets/252f87602baf215d.jpg",
+        "assets/2c1f90b54214a855.jpg",
+        "assets/b9400b3f08d52fb2.jpg",
+        "assets/0497907f24d737ff.jpg"
+      ],
+      "title": "JACQUEMUS入驻上海栋梁之家，呈现南法冬日假期",
+      "summary": "JACQUEMUS在上海长宁区武夷路188号栋梁之家百年别墅一层开设冬日限定空间，以普罗旺斯冬日假期为灵感，将成衣、手袋、配饰与艺术品、设计家具并置。12月9日奥黛丽·塔图现身。空间引入黄加煜等画家的作品，搭配王克平铸铜雕塑、Brigitte Crouail陶瓷花瓶及Edgar Jayet贵妃椅，户外花园以圣诞树延续南法氛围。品牌2009年由Simon Porte Jacquemus创立，展至2027年1月5日。"
+    },
+    {
+      "id": "9bb88f96f5be",
+      "source": "hype",
+      "sourceName": "Hypebeast",
+      "link": "https://hypebeast.cn/2026/12/baccarat-virgil-abloh-the-codes-baccarat-crystal-clear-tumbler-reissued",
+      "date": "2026-12-09T13:54:48+00:00",
+      "images": [
+        "assets/1cef3c6063ba5683.jpg"
+      ],
+      "title": "Baccarat复刻Virgil Abloh水晶杯",
+      "summary": "Baccarat复刻与已故设计师Virgil Abloh于2019年合作的「Crystal Clear」水晶杯，纪念纽约The Shed的《Virgil Abloh: The Codes》展览开幕。新版换上亮红色吸管。艺术总监Clément Houssiaux-Proust称其蕴含低调奢华；基金会创意总监Athiththan Selvendran赞其历久弥新。展览于2026年12月10日至2027年1月18日举行。"
+    },
+    {
+      "id": "e4c84860e71c",
+      "source": "bof",
+      "sourceName": "BoF",
+      "link": "https://www.businessoffashion.com/news/beauty/belle-brands-appoints-its-first-ceo/",
+      "date": "2026-12-09T13:50:00+00:00",
+      "images": [
+        "assets/d5cce1f3e50ccacd.jpg"
+      ],
+      "title": "美妆平台Belle Brands任命首位CEO",
+      "summary": "拥有JVN Hair、Versed和Vegamour等品牌的美妆平台Belle Brands宣布，任命全球总裁Teresa Lo为公司首席执行官，这是该平台首次设立CEO一职，属于集团一系列高层人事调整的一部分，标志着这一多品牌美妆平台在管理架构上迈出关键一步。作为涵盖护发、护肤等品类的平台，引入首位CEO被视为品牌组合扩张后的领导层升级。报道未披露其他高管任命细节。"
+    },
+    {
+      "id": "b03714b36e74",
+      "source": "bof",
+      "sourceName": "BoF",
+      "link": "https://www.businessoffashion.com/articles/beauty/thc-hemp-cannabis-drinks-us-ban-looms/",
+      "date": "2026-12-09T13:17:12+00:00",
+      "images": [
+        "assets/ce989a5e20e45841.jpg"
+      ],
+      "title": "美国THC大麻饮料商面临联邦禁令冲击",
+      "summary": "美国含THC的大麻衍生饮料品牌正面临联邦禁令即将生效的危机。据企业高管透露，在禁令生效前仅剩数日之际，批发商订单已骤降至零，多家公司被迫将仓储迁往其他州并暂停生产，同时展开游说以求避免产品被禁。这一突如其来的政策使这个快速成长的新兴品类陷入生存困境，行业内企业不得不紧急调整运营与供应链布局应对眼前的禁令。"
+    },
+    {
+      "id": "6283a3b97a3e",
+      "source": "lady",
+      "sourceName": "Ladymax",
+      "link": "https://news.ladymax.cn/202612/09-39889.html",
+      "date": "2026-12-09T12:32:42+00:00",
+      "images": [],
+      "title": "Lululemon宣布退出鞋类业务",
+      "summary": "Lululemon于12月8日宣布计划退出鞋类业务，预计2027年上半年停售所有鞋类产品，距其进入该市场仅约四年半，是新任首席执行官Heidi O'Neill上任后的首批重大业务调整。第三季度净营收23.43亿美元，同比下降9%，美洲营收降16%，中国大陆增长12%至5.197亿美元。公司下调全年营收预期，并预计第四季度录得3000万至3500万美元退出费用。"
+    },
+    {
+      "id": "04840c518177",
+      "source": "jing",
+      "sourceName": "Jing Daily",
+      "link": "https://jingdaily.com/posts/dine-first-stay-later-st-regis-on-the-bund-s-playbook",
+      "date": "2026-12-09T12:11:00+00:00",
+      "images": [
+        "assets/c9786d80da44d057.jpg"
+      ],
+      "title": "上海外滩瑞吉酒店：先餐饮后住宿的增长打法",
+      "summary": "上海外滩瑞吉酒店开业两年来已成为奢侈品牌活动与本地精英聚会的热门场地。总经理Alan Jin表示，品牌焕新首月日均房价上涨近50%，两年累计涨近100%，连续两年超出经营目标并获一颗米其林钥匙。酒店保留装饰艺术美学与上海文化元素，引入管家服务，并依托21层的Spago中国首店及底层The St. Regis Brasserie的餐饮文化体验，吸引大量本地消费者，把住宿延伸为城市生活方式。"
+    },
+    {
+      "id": "294e3122a1fd",
+      "source": "pitch",
+      "sourceName": "Pitchfork",
+      "link": "https://pitchfork.com/story/barack-obamas-songs-of-2026-tinashe-ratboys-kelela/",
+      "date": "2026-12-09T11:56:24+00:00",
+      "images": [
+        "assets/39d42f99a00bbc1d.jpg"
+      ],
+      "title": "奥巴马公布2026年度歌曲清单",
+      "summary": "美国前总统奥巴马公布2026年度最爱歌曲清单，延续其「什么都喜欢一点」的口味。榜单涵盖Mitski、Bruce Springsteen、Tinashe、D'Angelo、The Strokes等常客，既有Ratboys的独立摇滚、Swapmeet的澳洲松弛曲目，也有雷鬼顿混音与反ICE抗议歌曲，同时搭配Gracie Abrams、Noah Kahan等甜腻流行作品，共列出约40首曲目，展现其广泛而多元的音乐趣味。"
+    },
+    {
+      "id": "f6fee1d0cade",
+      "source": "hype",
+      "sourceName": "Hypebeast",
+      "link": "https://hypebeast.cn/2026/12/jjjjound-hanwag-lhasa-ii-debut-collaborative-boot-black-release-info",
+      "date": "2026-12-09T11:47:22+00:00",
+      "images": [
+        "assets/4336f33dcd6cc395.jpg",
+        "assets/9b91111bcbb2e30b.jpg",
+        "assets/0b30ac6270612742.jpg",
+        "assets/5a45b20a53b7227f.jpg",
+        "assets/6a3beea383f46ea3.jpg",
+        "assets/125d3a279d9619b6.jpg",
+        "assets/2fb5261897a31d55.jpg",
+        "assets/b4a92ec39bbdf075.jpg"
+      ],
+      "title": "Hanwag x JJJJound联名徒步靴Lhasa II",
+      "summary": "德国制靴品牌Hanwag与JJJJound首度合作，推出特别版Lhasa II徒步靴，融合前者百年制靴工艺与后者简约设计，灵感源自2000年代初纽约街头与嘻哈影像。鞋款采用单色全黑设计，配银色金属细节与JJJJound金属名牌。全程在欧洲制造且鞋底可全面更换，鞋面用柔软牦牛皮与麂皮，内衬为米白色无铬皮革，搭配Vibram大底。黑色款已在JJJJound发售。"
+    },
+    {
+      "id": "6bd7ab79b9b1",
+      "source": "hype",
+      "sourceName": "Hypebeast",
+      "link": "https://hypebeast.cn/2026/12/bvlgari-hangzhou-lighting-event",
+      "date": "2026-12-09T11:36:23+00:00",
+      "images": [
+        "assets/c1bf6e7df7a613b8.jpg",
+        "assets/e68fd4ddeb21befe.jpg",
+        "assets/0a6a1f3cb7807d24.jpg",
+        "assets/fc23229b497d5f3e.jpg",
+        "assets/2ebc6428030a2b70.jpg",
+        "assets/567f0d69e111bf19.jpg",
+        "assets/10bd9d1a344830e1.jpg",
+        "assets/eee45d2374bac840.jpg"
+      ],
+      "title": "宝格丽携手宁艺卓点亮杭州万象城",
+      "summary": "宝格丽于12月4日在杭州万象城举行节日亮灯仪式，品牌大使宁艺卓（NINGNING）共同揭幕全新节日灯光装置。装置从Divas' Dream系列汲取灵感，以金色几何结构勾勒圣诞树轮廓并融入标志性扇形图案。宁艺卓佩戴镶嵌约23.62克拉坦桑石的Divas' Dream项链及17.07克拉坦桑石的Color Treasures戒指亮相。装置展期从2026年12月4日至2027年1月3日。"
+    },
+    {
+      "id": "a9aa80a60c52",
+      "source": "dezeen",
+      "sourceName": "Dezeen",
+      "link": "https://www.dezeen.com/2026/12/09/lza-luner-coffee-cafe-pavilion-china/",
+      "date": "2026-12-09T11:30:00+00:00",
+      "images": [
+        "assets/d3df190c152a26c1.jpg",
+        "assets/94418279feedf57f.jpg",
+        "assets/bb225dc74e7d7684.jpg",
+        "assets/4bc500ab51a10e8a.jpg",
+        "assets/790012348c14aef4.jpg"
+      ],
+      "title": "LZA在成都湖心岛设计弧形玻璃咖啡亭",
+      "summary": "中国建筑事务所LZA在成都麓湖生态城的湖心岛完成「Luner Coffee」咖啡亭，以弧形通高玻璃墙与镜面让建筑「隐入背景」。设计环绕场地原有树木展开，其中一棵被玻璃管包裹置于中心，室内围绕树庭院与吧台组织。创始人张烨称座位按「观树、近树、面湖」三种关系布置，并借反光金属柱与小圆镜将绿意引入室内，屋顶内侧为灰泥，地面用深色木材。"
+    },
+    {
+      "id": "439875a293b3",
+      "source": "hype",
+      "sourceName": "Hypebeast",
+      "link": "https://hypebeast.cn/2026/12/tag-heuer-carrera-year-of-the-sheep-limited-edition-chronograph",
+      "date": "2026-12-09T11:25:56+00:00",
+      "images": [
+        "assets/c96e65995c683333.jpg",
+        "assets/b12ce09a2d447663.jpg",
+        "assets/305fbcca5158d11a.jpg",
+        "assets/52e8d175bd25d3b5.jpg",
+        "assets/07ebcf16cdf6f6d6.jpg",
+        "assets/47040f5d037ccb35.jpg",
+        "assets/3be7bc82a9143f71.jpg"
+      ],
+      "title": "泰格豪雅推出Carrera羊年限定计时码表",
+      "summary": "为迎接2027农历羊年，泰格豪雅推出Carrera卡莱拉系列羊年限定计时码表，以Glassbox腕表为蓝本，融合生肖文化与泛美公路赛赛车美学。腕表采用39毫米精钢表壳、米黄色太阳纹磨砂表盘与18K玫瑰金时标，6点位上方饰小篆「羊」字图腾。搭载TH20-10自制机芯，防水100米，透明表背饰12只奔羊，全球限量250枚，配深棕色穿孔小牛皮表带。"
+    },
+    {
+      "id": "49973577263c",
+      "source": "dezeen",
+      "sourceName": "Dezeen",
+      "link": "https://www.dezeen.com/2026/12/09/libby-njoya-interview-20x20-es-devlin/",
+      "date": "2026-12-09T11:25:00+00:00",
+      "images": [
+        "assets/2e1385eb8890df7d.jpg",
+        "assets/8875237ad4f19e6a.jpg",
+        "assets/0e298a52182c3946.jpg",
+        "assets/7f4d6b15e0ad0262.jpg"
+      ],
+      "title": "Es Devlin力荐设计师Ibby Njoya",
+      "summary": "英国舞台设计师Es Devlin在Dezeen 20×20项目中看好喀麦隆裔英国布景设计师Ibby Njoya，视其为未来20年最具影响力设计师。从业不足十年的他为《Vogue》《GQ》《Dazed》打造金·卡戴珊、碧昂丝、蕾哈娜等封面，并为爱马仕创作「Brides de Galaxy」沙漠星球沉浸装置。他强调设计应调动触觉、嗅觉与味觉，其色彩灵感源于非洲成长经历与家族工艺传统。"
+    },
+    {
+      "id": "2cbbbfcbd354",
+      "source": "dezeen",
+      "sourceName": "Dezeen",
+      "link": "https://www.dezeen.com/2026/12/09/kingdom-tower-riyadh-houthi-strike/",
+      "date": "2026-12-09T10:45:00+00:00",
+      "images": [
+        "assets/a285562d65815baf.jpg",
+        "assets/5cd9901741355288.jpg",
+        "assets/ceaddfd1d4c19508.jpg"
+      ],
+      "title": "利雅得王国塔遭胡塞武装袭击受损",
+      "summary": "也门胡塞武装于周二晚间发射的投射物击中沙特利雅得99层的王国塔，据报至少13人受伤。这座300米高的玻璃摩天楼由美国Ellerbe Becket与沙特Omrania设计，2002年落成时曾为沙特最高建筑，内设购物中心、酒店、公寓、办公室与清真寺，顶部65米长天桥横跨倒抛物拱形开口。沙特民防部门称其遭受「物质损坏」，损失仍在评估，这是该市一个月内第六起高层建筑遇袭。"
+    },
+    {
+      "id": "29059a3eff48",
+      "source": "dezeen",
+      "sourceName": "Dezeen",
+      "link": "https://www.dezeen.com/2026/12/09/muir-architecture-bruce-street-house-melbourne-australia/",
+      "date": "2026-12-09T10:35:00+00:00",
+      "images": [
+        "assets/c6d3d3a430fcf5f2.jpg",
+        "assets/0f76ed7e854be12e.jpg"
+      ],
+      "title": "Muir Architecture设计墨尔本无障碍住宅",
+      "summary": "墨尔本事务所Muir Architecture在Bruce Street陡坡地块设计了一座面向自然保护区的无障碍住宅，为年长住户提供单层通行与独立生活，同时兼顾公共景观。临街砖墙后退为路人打开视野，卧室、客厅、卫浴与厨房均设于地面层，下层另设两间客房供年轻家人经后门进入。屋顶设10度坡并将太阳能板隐藏，两处开放庭院促进通风，灰砖立面与周边景观呼应。"
+    },
+    {
+      "id": "ac1d859819d1",
+      "source": "lady",
+      "sourceName": "Ladymax",
+      "link": "https://news.ladymax.cn/202612/09-39888.html",
+      "date": "2026-12-09T10:34:19+00:00",
+      "images": [
+        "assets/f7ec596ffbdd60e9.jpg"
+      ],
+      "title": "开云集团入股独立设计师品牌Willy Chavarria",
+      "summary": "开云集团披露已收购美国设计师品牌Willy Chavarria少数股权，金额未透露，设计师与联合创始人David Ramirez仍为主要股东。该品牌2015年创立于纽约，以宽松廓形及拉丁裔、移民议题立场著称，曾登上巴黎男装周并与adidas、Zara合作。开云近期重排创意阵容，任命Martine Rose执掌Balenciaga等，外界认为投资意在建立长期关系，并为未来创意总监任命提前布局。"
+    },
+    {
+      "id": "5bc64190a9f1",
+      "source": "hype",
+      "sourceName": "Hypebeast",
+      "link": "https://hypebeast.cn/2026/12/new-era-shanghai-concept-store-info",
+      "date": "2026-12-09T10:27:59+00:00",
+      "images": [
+        "assets/5e5e737755525271.jpg",
+        "assets/2f6d4880f1f53f93.jpg",
+        "assets/658e14dd34c3cbd6.jpg",
+        "assets/6df3535aaf0a4e3f.jpg",
+        "assets/8db52588734f03f2.jpg",
+        "assets/feb0ec3224ed778b.jpg",
+        "assets/f91c67f1bd675eca.jpg",
+        "assets/6bc57f859bc8ef3f.jpg"
+      ],
+      "title": "New Era上海安福路概念空间开幕",
+      "summary": "New Era纽亦华在上海安福路322号揭幕全新概念空间，以原创艺术形象FFALO与帽饰文化为核心。入口设融入上海元素的巨型FFALO公仔，店内集结八位韩国艺术家的作品，并邀请Panda Mei、Radio Woon与Sean沈天宇以「FFALO in SHANGHAI」为主题创作三件在地艺术作品。空间提供帽饰定制与护理服务，开幕期间率先发售与美国品牌Diet Starts Monday的联名系列。"
+    },
+    {
+      "id": "d8255ee5f324",
+      "source": "fashion",
+      "sourceName": "FashionSnap",
+      "link": "https://www.fashionsnap.com/article/2026-12-09/pandora-holiday-popup/",
+      "date": "2026-12-09T09:59:17+00:00",
+      "images": [
+        "assets/2e0c9f31a13d2ab0.jpg",
+        "assets/ba5fde19395c0f44.jpg",
+        "assets/ae0ae7bf5749a001.jpg",
+        "assets/042edaaf53494571.jpg",
+        "assets/8ce0df87e0315cc0.jpg",
+        "assets/0afac2de0222441d.jpg",
+        "assets/8c18ccbf9601d63d.jpg"
+      ],
+      "title": "潘多拉在涩谷开设快闪店并设限定吊饰自动售货机",
+      "summary": "丹麦珠宝品牌潘多拉（PANDORA）在东京涩谷友都八喜J6大厦举办「WISH FOR YOU」假日快闪活动，持续至12月14日。活动主打用手与声音向重要的人传递心意，设留言与手绘刻印体验、生成杂志封面视觉的数字定制区、播客工作室造型拍照点、贺卡工作坊，以及可购买刻印吊饰的限定自动售货机。品牌同时在关东、关西等全国六地区播出2026年假日广告。"
+    },
+    {
+      "id": "96d4c6ffb81f",
+      "source": "fashion",
+      "sourceName": "FashionSnap",
+      "link": "https://www.fashionsnap.com/article/korea-beauty-01/",
+      "date": "2026-12-09T09:30:00+00:00",
+      "images": [
+        "assets/cd85a14b522a15dd.jpg",
+        "assets/1e3d959813e72c19.jpg",
+        "assets/c7879beb31dc0479.jpg",
+        "assets/009c51fefcdaca22.png",
+        "assets/75b673c83be77dd3.jpg",
+        "assets/ca02a844ad9bd7ae.jpg",
+        "assets/8c948435e8e50b80.jpg",
+        "assets/1ad4caabd4d17afc.jpg"
+      ],
+      "title": "韩国美妆考察（上）：Anua如何把潮流变成信任",
+      "summary": "FASHIONSNAP以护肤品牌Anua（アヌア）的媒体考察为契机探访韩国美妆市场，剖析其以顾客心声驱动开发、因地制宜的全球战略。运营方The Founders 2025年集团营收约850亿日元，覆盖160多国，海外占比超九成。日本店铺从2023年约3000家增至2026年约1.6万家，五年营收增约65倍；美国亚马逊洁面品类连续156周居首。明星产品鱼腥草77爽肤水销量超2000万瓶。"
+    },
+    {
+      "id": "1a82e2253e3d",
+      "source": "hype",
+      "sourceName": "Hypebeast",
+      "link": "https://hypebeast.cn/2026/12/sashiko-gals-sio-collaboration-collection-release-info",
+      "date": "2026-12-09T09:03:36+00:00",
+      "images": [
+        "assets/d8dacccffe101117.jpg",
+        "assets/c72a6dc47f887d5c.jpg",
+        "assets/c3cba4a84ead345d.jpg",
+        "assets/889ae07a8c0361a5.jpg",
+        "assets/2524af9319f53472.jpg",
+        "assets/f8b18794fb3cbe35.jpg",
+        "assets/247201a0ac49b94a.jpg",
+        "assets/a77dd146cef870fd.jpg"
+      ],
+      "title": "SASHIKO GALS携手sio推出刺子绣球衣",
+      "summary": "东京餐厅sio AOYAMA与手工艺团体SASHIKO GALS推出节日限定系列「sio FANTASISTA COLLECTION feat. SASHIKO GALS」，以二手足球球衣为基础全手工刺子绣。每件球衣由主厨鸟羽周作挑选、工匠逐一缝制，图案致敬马拉多纳、皮尔洛等10号球员及2014、2018年日本国家队。系列12月14日至27日发售，仅面向在餐厅用膳顾客。该团体2024年成立，源自大槌町灾后手工艺项目。"
+    },
+    {
+      "id": "54b45723354e",
+      "source": "hype",
+      "sourceName": "Hypebeast",
+      "link": "https://hypebeast.cn/2026/12/timberland-denim-tears-fall-winter-fw-2026-collaboration-collection-release-info",
+      "date": "2026-12-09T09:01:33+00:00",
+      "images": [
+        "assets/d68f3ea1d2dcb8d1.jpg",
+        "assets/519853d3ecc6701c.jpg",
+        "assets/3b91df57e5ca2c06.jpg",
+        "assets/f7e18b443fdf3772.jpg",
+        "assets/1378cd5ccb4eb761.jpg",
+        "assets/776d63da680a1430.jpg",
+        "assets/56c9d728f572699c.jpg",
+        "assets/e1992853ee0f78d0.jpg"
+      ],
+      "title": "Timberland x Denim Tears联名系列发布",
+      "summary": "Timberland与Tremaine Emory的Denim Tears合作推出FW26联名系列，以纽约为灵感。核心为Premium 6-Inch防水靴「Wheat」与「Black」配色，鞋面压印Denim Tears招牌Cotton Wreath图案；Field Boot改用深色水洗牛仔布与金色刺绣。服饰含牛仔夹克、皮夹克与长裤。系列12月11日经Denim Tears及纽约、亚特兰大发售，并登陆芝加哥、首尔、东京。"
+    },
+    {
+      "id": "04fcbbca38ad",
+      "source": "fashion",
+      "sourceName": "FashionSnap",
+      "link": "https://www.fashionsnap.com/article/comedian-costume-zazy/",
+      "date": "2026-12-09T09:00:00+00:00",
+      "images": [
+        "assets/6b5f6ef2077fb2d6.jpg",
+        "assets/c2a840e037f2d120.jpg",
+        "assets/6b49b5b193f9b9b7.jpg",
+        "assets/49edcb07bc040a5b.jpg",
+        "assets/ba0e9c44b105c8d5.jpg",
+        "assets/674bd6424ca59733.jpg",
+        "assets/b2257a3f48bd38fe.jpg",
+        "assets/277d11622205e793.jpg"
+      ],
+      "title": "拆解艺人服装 第4回：ZAZY的决胜服如何诞生",
+      "summary": "FASHIONSNAP在年末搞笑特节目活跃之际推出短篇连载，解读艺人在漫才、短剧等工作服中倾注的执着与巧思。第四篇聚焦单人搞笑艺人ZAZY：长金发配热裤、高跟靴与大羽毛，大胆造型让人看一眼便难忘。在「不再被要求新东西」的社会里，ZAZY坦言「发现费钱的事就会兴奋」，分享自己对决胜服的执着与背后想法。"
+    },
+    {
+      "id": "519a2e59013c",
+      "source": "hype",
+      "sourceName": "Hypebeast",
+      "link": "https://hypebeast.cn/2026/12/jjjjound-pas-normal-studios-second-collaborative-cycling-collection-release-info",
+      "date": "2026-12-09T08:59:07+00:00",
+      "images": [
+        "assets/3458386cf73d451f.jpg",
+        "assets/032c046760a1e687.jpg",
+        "assets/5f2e55189c85cfab.jpg",
+        "assets/c9c3023e342bb86a.jpg",
+        "assets/6d66d859f9ff4a6c.jpg",
+        "assets/32da737cd4cc8182.jpg",
+        "assets/4ef3a1929f346ebf.jpg",
+        "assets/27e0c950964ac108.jpg"
+      ],
+      "title": "JJJJound x Pas Normal 单车联名第二弹",
+      "summary": "JJJJound与Pas Normal Studios带来第二波单车联乘系列，以闪电升华印花与纯黑主调演绎全速下坡的速度感。意大利制Mechanism Jersey骑行服采用86%聚酯纤维与14%弹性纤维；长袖版立陶宛制造，带抓绒内衬；吊带裤配四层泡沫护垫；荷兰制500毫升水樽含20%回收塑料。系列12月10日发售。"
+    },
+    {
+      "id": "5fc35b332334",
+      "source": "hype",
+      "sourceName": "Hypebeast",
+      "link": "https://hypebeast.cn/2026/12/neighborhood-adidas-originals-sstr-n-2026-collaboration-release-info",
+      "date": "2026-12-09T08:56:50+00:00",
+      "images": [
+        "assets/d7ba65c7a954f82c.jpg",
+        "assets/87899fdded79ff9e.jpg",
+        "assets/d0357d1c97681f90.jpg",
+        "assets/94b4000c0c4814ee.jpg",
+        "assets/a78ffc221dd2dde7.jpg",
+        "assets/858a5c4b2714b3c2.jpg",
+        "assets/37f2870407670993.jpg",
+        "assets/c6b4a9f894f00528.jpg"
+      ],
+      "title": "NEIGHBORHOOD x adidas 全黑Superstar联名",
+      "summary": "阔别鞋履联乘近两年，NEIGHBORHOOD与adidas Originals以Superstar为蓝本推出SSTR N 2026，采用全黑单色设计。鞋面为纹理牛皮，与麂皮三间及鞋跟标签形成对比；中底边条饰立体闪电与凸起「TOKYO」字样；附双面鞋带扣及额外灰色鞋带。12月12日发售，定价24200日元。"
+    },
+    {
+      "id": "d13cefc48894",
+      "source": "jing",
+      "sourceName": "Jing Daily",
+      "link": "https://jingdaily.com/posts/meet-the-ai-cats-selling-prada-beauty-s-perfume",
+      "date": "2026-12-09T08:17:00+00:00",
+      "images": [
+        "assets/c4bac7e611c9671e.jpg",
+        "assets/9b59f8c7a1b33f76.jpg"
+      ],
+      "title": "卖普拉达香水的AI猫：品牌营销的新渠道",
+      "summary": "欧莱雅授权的Prada Beauty十月与AI短视频账号「猫子柒」合作，猫咪在乡村做饭做手工，被称作「猫界李子柒」。该账号自2026年4月更新以来跨小红书、抖音获超200万粉丝、5亿播放。赞助视频让猫制作香水。成都90后创作者独自用即梦AI与剪映制作，每条耗时两三天、花费500至1000元，客户还包括雅诗兰黛、瑞幸等。"
+    },
+    {
+      "id": "d5d485aa4e50",
+      "source": "fashion",
+      "sourceName": "FashionSnap",
+      "link": "https://www.fashionsnap.com/article/2026-12-09/kiko-kostadinov-dr-martens-collaboration/",
+      "date": "2026-12-09T08:12:24+00:00",
+      "images": [
+        "assets/163f4ff2eb7b5ed9.jpg",
+        "assets/cc692e82297e849d.jpg",
+        "assets/ce944952308d8234.jpg",
+        "assets/41fb81b37a71bd59.jpg",
+        "assets/a46adb1548f35923.jpg",
+        "assets/1ee930a7142a77a3.jpg",
+        "assets/afdf0bccdc85f2e9.jpg"
+      ],
+      "title": "KIKO KOSTADINOV 与 Dr. Martens 第二弹联名鞋",
+      "summary": "KIKO KOSTADINOV与Dr. Martens推出第二弹联名，12月10日起在旗舰店及官网发售，19日登陆KIKO KOSTADINOV TOKYO。沿用2025年11月伦敦发布的「Dante」系列首次亮相的鞋型并换用新素材：女款TOE BOX Shoe融合玛丽珍与牛津鞋，配鳄鱼纹压花黑皮与酒红皮革；男款STRAP Shoe通体黑色麂皮，配铆钉交叉魔术贴，两款均为49500日元。"
+    },
+    {
+      "id": "9d624a58bbe2",
+      "source": "hype",
+      "sourceName": "Hypebeast",
+      "link": "https://hypebeast.cn/2026/12/tiffany-co-shanghai-marathon-medal-info",
+      "date": "2026-12-09T08:03:46+00:00",
+      "images": [
+        "assets/55faf7ab43d025cf.jpg",
+        "assets/53488e9af155b050.jpg",
+        "assets/ccb5bec6d76458a5.jpg",
+        "assets/858ef23f3253d434.jpg",
+        "assets/5b36bbcc880ef7d3.jpg",
+        "assets/6c84cba906aa9193.jpg"
+      ],
+      "title": "蒂芙尼再度为上海马拉松打造专属奖杯与奖牌",
+      "summary": "2026上海马拉松12月6日收官，Tiffany & Co.再度为男女前三、中国籍男女前三及竞速轮椅组前三打造奖杯奖牌，并连续第四年在上海体育场设展示空间。设计取跑者冲线高举双臂之姿，融入东方明珠、上海中心等天际线。冠军杯925银配24K镀金高45.7厘米，亚军41.3厘米，季军36.1厘米，均配蒂芙尼蓝礼盒；轮椅组奖杯手工打造。"
+    },
+    {
+      "id": "76d86398f624",
+      "source": "hype",
+      "sourceName": "Hypebeast",
+      "link": "https://hypebeast.cn/2026/12/bvlgari-37mm-octo-finissimo-release",
+      "date": "2026-12-09T07:57:34+00:00",
+      "images": [
+        "assets/e850229827443fdd.jpg",
+        "assets/ead262b07d735daf.jpg",
+        "assets/65870b4ae23f3603.jpg",
+        "assets/93fa98c40524ea41.jpg",
+        "assets/357b011642dc52e6.jpg",
+        "assets/054c8c1062a342d8.jpg",
+        "assets/e5e1d61a636b491f.jpg"
+      ],
+      "title": "宝格丽推出全新37mm Octo Finissimo腕表",
+      "summary": "宝格丽发布37mm Octo Finissimo，将原40mm表径缩小并重制机芯与壳型。两款钛金属版本104351为缎面抛光表壳配蛋白石色表盘，104089为喷砂钛金属配黑色指针，厚均6.45mm。搭载自制BVF 100超薄自动机芯，厚2.35mm，微型摆陀，约72小时动力，21600次振频；占用空间减约20%。防水30米，透明表背饰日内瓦波纹，技术探索从「薄」转向「小」。"
+    },
+    {
+      "id": "d463c806b848",
+      "source": "jing",
+      "sourceName": "Jing Daily",
+      "link": "https://jingdaily.com/posts/cartier-meets-oura-china-is-ai-wearables-proving-ground",
+      "date": "2026-12-09T07:33:00+00:00",
+      "images": [
+        "assets/d41d7bf22592f91d.jpg"
+      ],
+      "title": "卡地亚遇上Oura：中国成AI可穿戴设备试验场",
+      "summary": "数学家王虹七月获菲尔兹奖时，卡地亚Clash戒指旁叠戴芬兰Oura智能戒指，被视为「知识分子风」。中国成试验场有三因：智能眼镜今年一月纳入国补，15%补贴上限500元，IDC称2025年出货增87.1%至246万枚，天猫双十一增2500%，但2026年二季度首降8%；京东调查超九成消费为「悦己」，愈到研究院估疗愈经济超10万亿元；开云CEO德梅奥称中国是集团创新之源。"
+    },
+    {
+      "id": "7994278d88ff",
+      "source": "idol",
+      "sourceName": "Idolology",
+      "link": "https://idology.kr/19799",
+      "date": "2026-12-09T06:01:21+00:00",
+      "images": [],
+      "title": "JUST B《k-pop》访谈②：Baein与Gunwoo",
+      "summary": "2026年10月28日JUST B发行挑衅性EP《k-pop》，交织千禧年末歌谣与超流行。大阪终场前Idology采访视觉总监Baein与编舞兼A&R Gunwoo。Baein自幼爱Lady Gaga造型，走上视觉指导；Gunwoo从BIGBANG粉丝退居协调位，每专辑编舞至少一曲，2023年私信Sueco开启A&R。他判断失真音效与耳机收听必将让超流行走红。"
+    },
+    {
+      "id": "7890ee2dd9a2",
+      "source": "idol",
+      "sourceName": "Idolology",
+      "link": "https://idology.kr/19793",
+      "date": "2026-12-09T06:01:09+00:00",
+      "images": [
+        "assets/e96d1d7fbc7387b6.jpg"
+      ],
+      "title": "JUST B《k-pop》访谈①：制作人Doyeom",
+      "summary": "10月28日JUST B发行EP《k-pop》，负责全曲制作的成员Doyeom接受采访。他因与走红同学往来遭非议，毕业照那天深受打击，约二十分钟写下《愿冰冷街道上暂有暖阳》自愈，成员喜爱使之成为单曲并收录专辑。他偏爱原声曲风，崇拜Prince、迈克尔·杰克逊与hide。参加《Road to Kingdom》时团队濒临解散，Gunwoo力荐超流行，他被「帅气」说服并拓宽了视野。"
+    },
+    {
+      "id": "8f4917a8afe0",
+      "source": "vogue",
+      "sourceName": "Vogue Business",
+      "link": "https://www.vogue.com/article/is-the-influencer-executive-era-over-or-just-beginning",
+      "date": "2026-12-09T05:30:00+00:00",
+      "images": [
+        "assets/360092ff3b979d67.jpg",
+        "assets/38b6a603c83b9c97.jpg",
+        "assets/676f7c6a66d0bfd5.jpg",
+        "assets/05238cb4a3e9b671.jpg",
+        "assets/c943d0dd8868bd29.jpg",
+        "assets/b2de0cace45d6156.jpg"
+      ],
+      "title": "网红高管时代是终结还是刚刚开始？",
+      "summary": "2026年「创始人」成互联网主角：Tara Keeney播客《Look Who I Found》涨粉超18万，Skims联合创始人Emma Grede八城书巡售罄令新书畅销。领英称80%创业者认为必须做内容。Nasty Gal创始人Amoruso指出创业与当创作者是两种技能。投资人Sweeting称注意力碎片化抬高门槛；Amoruso坦言做内容如角色扮演，但曝光对获客与融资至关重要。"
+    },
+    {
+      "id": "5e336a3874ad",
+      "source": "vogue",
+      "sourceName": "Vogue Business",
+      "link": "https://www.vogue.com/article/the-menswear-brand-that-charges-a-dollar12000-membership-fee",
+      "date": "2026-12-09T05:30:00+00:00",
+      "images": [
+        "assets/e22a27ccda69bb49.jpg",
+        "assets/8cd88aedb40350a8.jpg",
+        "assets/2685a349e5758b6e.jpg",
+        "assets/4119bd27dc35924e.jpg",
+        "assets/b81aa3d4c8fdbac0.jpg"
+      ],
+      "title": "年费1.2万美元的男装品牌NB44",
+      "summary": "贝弗利山男装品牌NB44由Nicolas Bijan于2022年创立，以订阅制切入高端市场：全球40城数百名会员，年费1.2万美元、年均消费近10万美元。入会先视频面试，获德国制收藏箱作私人衣橱；每年四套全身造型，App兼虚拟衣橱与意见征集。2023年营收数百万美元，2024年盈利，2025年翻倍，今年预计增50%，全靠口碑。客户含Chris Evans、Jon M. Chu等，品牌称所有会员都是VIC。"
+    },
+    {
+      "id": "4e9e69976162",
+      "source": "vogue",
+      "sourceName": "Vogue Business",
+      "link": "https://www.vogue.com/article/bourgeois-label-balzac-is-pariss-next-affordable-luxury-export",
+      "date": "2026-12-09T05:30:00+00:00",
+      "images": [
+        "assets/6fac60d48f5a8f4b.jpg",
+        "assets/251d52f77233cab5.jpg",
+        "assets/3cb0c533e99c4d1b.jpg",
+        "assets/21f3657076f20294.jpg"
+      ],
+      "title": "中产轻奢品牌Balzac进军伦敦",
+      "summary": "巴黎当代品牌Balzac在法国有10家店，深受里尔至里昂中产女性喜爱，创立于2011年后首度跨海在伦敦马里波恩开店。创始人Victorien称「伦敦是欧冠赛场」。品牌以巴尔扎克命名，由夫妻与姐夫家族经营，从阁楼卖领结起家，2014年文学组合毛衣女款24小时售罄。定价100至650欧元，营收5000万至1亿欧元，目标年增30%。"
+    },
+    {
+      "id": "7188a2497d74",
+      "source": "vogue",
+      "sourceName": "Vogue Business",
+      "link": "https://www.vogue.com/article/the-business-of-zendaya",
+      "date": "2026-12-09T05:30:00+00:00",
+      "images": [
+        "assets/e827aa1545126087.jpg",
+        "assets/c80ef3bca62a23c7.jpg",
+        "assets/048758c30f30d74e.jpg",
+        "assets/766b6abd0d232ba4.jpg",
+        "assets/a1d9509dc01bc39d.jpg",
+        "assets/75bbfc0c2ff9a799.jpg",
+        "assets/c49a9bba8d5d3530.jpg",
+        "assets/ffd9d475a044e82a.jpg"
+      ],
+      "title": "赞达亚的生意经",
+      "summary": "赞达亚正进行2026年第五次《沙丘3》宣传，每场首映换至多三套造型：高缇耶高定、穆勒不对称礼服、纪梵希机车夹克等。她以年内四部影片40亿美元票房成为年度最高票房演员。2024年穆勒机器人装单周创1330万美元媒体价值；洛杉矶首映两套高缇耶48小时达1400万美元。《戏剧》宣传中她以「新旧借蓝」主题呼应婚礼，一场空运造型创2190万美元。"
+    },
     {
       "id": "57c85ad09ef2",
       "source": "bill",
@@ -100,6 +1137,80 @@
       "images": [
         "assets/1c52a701f98666e5.jpg"
       ]
+    },
+    {
+      "id": "5d9c64488bdc",
+      "source": "nice",
+      "sourceName": "It's Nice That",
+      "link": "https://www.itsnicethat.com/features/tove-jansson-moomins-atelier-illustration-spotlight-091226",
+      "date": "2026-12-09T00:00:00+00:00",
+      "images": [
+        "assets/753e28f4f02a696f.webp",
+        "assets/4a6f7ec93688ffab.jpg",
+        "assets/92c2107b9a7a6d73.webp",
+        "assets/a30227a6fd1192a6.webp",
+        "assets/4a6086a023839344.webp",
+        "assets/7851fc9e26e87765.jpg",
+        "assets/57325eeb898c1b7b.jpg"
+      ],
+      "title": "走进赫尔辛基工作室：姆明背后的创作家族",
+      "summary": "It's Nice That探访从未开放的朵贝·杨松赫尔辛基工作室。杨松1914年生、2001年逝，姆明已81岁。母亲是芬兰首位职业邮票设计师，父亲为雕塑家，弟弟拉尔斯翻译早期故事、接手1957年漫画并独力创作至1975年；姆明原型源自她与弟弟争论康德时画的长鼻哲学家。1990年动画推动「姆明热潮」。赫尔辛基艺术博物馆围绕《乡村派对》《城市派对》壁画改陈，展示这个融合芬兰文化与家族协作的IP。"
+    },
+    {
+      "id": "1457d3ed15a5",
+      "source": "nice",
+      "sourceName": "It's Nice That",
+      "link": "https://www.itsnicethat.com/articles/the-big-issue-beyond-the-streets-publication-project-091226",
+      "date": "2026-12-09T00:00:00+00:00",
+      "images": [
+        "assets/de4805d48898f17a.webp",
+        "assets/3ddc57412e49f400.webp",
+        "assets/8bebdeee6c3be669.webp",
+        "assets/7212a003fc386004.jpg",
+        "assets/50a641c7bba4b4f3.jpg",
+        "assets/1245a8fd4c4be14a.webp",
+        "assets/dcb3f863d369e9df.jpg",
+        "assets/feba27e066c270f0.webp"
+      ],
+      "title": "从大卫·什里格利到达赖喇嘛：《大志》35年六款封面",
+      "summary": "1991年伦敦逾6000人露宿街头，《The Big Issue》创刊，以「给机会而非施舍」让无家者按成本购报转售。萨奇画廊「Beyond the Streets」展览中，编辑MacKenzie从1746期中选出六款封面：创刊号的追问、1996年George Michael打破沉默、2014年阿富汗伤兵Rick Clement由Bryan Adams拍摄、就移民议题采访达赖喇嘛，以及六岁女孩April的「和平」获奖作品。"
+    },
+    {
+      "id": "b9bf07a99571",
+      "source": "nice",
+      "sourceName": "It's Nice That",
+      "link": "https://www.itsnicethat.com/articles/luke-stephenson-basic-needs-photography-project-091226",
+      "date": "2026-12-09T00:00:00+00:00",
+      "images": [
+        "assets/ae3bcbb5ea116d55.webp",
+        "assets/af01640ca11d4df7.webp",
+        "assets/c36eff4a65e6456d.jpg",
+        "assets/520cc517626fe416.jpg",
+        "assets/e775b52fe53a138e.webp",
+        "assets/7edf589c88758f7b.webp",
+        "assets/5141ed999529a7a4.webp",
+        "assets/f410166b706c7c15.webp"
+      ],
+      "title": "摄影师Luke Stephenson把日用品拍成奢侈品",
+      "summary": "伦敦摄影师Luke Stephenson向来爱拍古怪题材，此次对准家族批发商Basic Needs的70余种小商品。他先为每件拍白底照，再选50件以奢侈品广告质感呈现：缝衣针超近拍针眼、创可贴贴膝盖、图钉扎鞋底，还买来Corsa排挡杆还原车内橡皮筋。创作受《Sparkling Past》启发，用持续光与100mm微距镜头。他称这是时代胶囊：「人仍需开瓶、剪指甲。」"
+    },
+    {
+      "id": "bd568667d40c",
+      "source": "nice",
+      "sourceName": "It's Nice That",
+      "link": "https://www.itsnicethat.com/articles/trade-secrets-mpb-photography-webinars-guide-brand-partnership-091226",
+      "date": "2026-12-09T00:00:00+00:00",
+      "images": [
+        "assets/3ed71a2a2761204b.webp",
+        "assets/f98e061ef4f0c229.jpg",
+        "assets/6adec30fc9be848b.webp",
+        "assets/3d8b036be0d570dd.jpg",
+        "assets/58c96c2e918af1dd.jpg",
+        "assets/a12ac86bc1786ff9.webp",
+        "assets/f13c6332f8978eeb.jpg"
+      ],
+      "title": "一张照片如何诞生？三位摄影师分享秘诀",
+      "summary": "It's Nice That与二手器材平台MPB合办「Trade Secrets」研讨会，三位摄影师分享创作方法。伦敦的Sam Nicklin揭秘为Alessi拍摄的静物系列《Chrome & Colour》，直接在自己家中使用私人器材试错；Arielle Bobb-Willis以服装、动作、光线拆解风格；秘瑞混血摄影师Ana Margarita Flores借研究与合作呈现安第斯女性的服饰身份。三人证明创作不靠无限资源。"
     },
     {
       "id": "6ba139076bd8",
@@ -966,6 +2077,18 @@
         "assets/cc73c41aea020175.webp",
         "assets/ce08e3bb8907222c.webp"
       ]
+    },
+    {
+      "id": "93f3bf0966ed",
+      "source": "idol",
+      "sourceName": "Idolology",
+      "link": "https://idology.kr/19778",
+      "date": "2026-12-08T08:34:00+00:00",
+      "images": [
+        "assets/484202039135be18.jpg"
+      ],
+      "title": "PAIX PER MIL 访谈：Yves 与制作人 Aioa",
+      "summary": "Yves自2024年个人出道两年内发行五张EP，确立「独立电子（K）流行女孩」定位，11月20日推出第五张《Cute & Anxiety》。她与制作人Aioa视频受访，谈及九月Stone Island Sound伦敦演出：Aioa久违以DJ身份登台，Yves享受与观众近距离的俱乐部氛围。两人同岁却路径不同，初见时她的搞笑PPT无人笑场，被形容「像无声图书馆」。Aioa称与Yves合作自主性更高。"
     },
     {
       "id": "e3b040dfdcb7",
