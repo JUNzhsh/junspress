@@ -11,11 +11,11 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data", "articles.json")
 OUT = os.path.join(ROOT, "index.html")
 
-# 22 个固定信源的内容分类；顺序即筛选按钮顺序。
+# 23 个固定信源的内容分类；顺序即筛选按钮顺序。
 CATEGORY_DEFS = [
     {"key": "all", "label": "全部", "sources": []},
     {"key": "fashion", "label": "时尚", "sources": ["hype", "wwd", "fashion", "highs", "jing", "glow", "bof", "lady", "vogue"]},
-    {"key": "design", "label": "设计", "sources": ["dezeen", "boom", "nice", "field"]},
+    {"key": "design", "label": "设计", "sources": ["dezeen", "boom", "nice", "field", "gooood"]},
     {"key": "music", "label": "音乐", "sources": ["bill", "pitch", "kindie", "cons", "fader", "izm", "idol", "weiv"]},
     {"key": "tech", "label": "科技", "sources": ["wired"]},
 ]

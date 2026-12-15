@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""抓取 22 个信源，提取近 N 天文章正文与配图，输出 data/raw.json 并下载图片到 assets/。
+"""抓取 23 个信源，提取近 N 天文章正文与配图，输出 data/raw.json 并下载图片到 assets/。
 
 整期抓取默认硬上限 5 分钟（--budget 300）：所有网络请求受全局截止约束，
 feed / 正文 / 图片三阶段并发，且按 id 复用上期 raw.json 的正文与本地图片，
@@ -73,6 +73,7 @@ SOURCES = [
     {"key": "boom", "name": "Creative Boom", "kind": "json", "feed": "data/creativeboom_feed.json", "max": 5},
     {"key": "fashion", "name": "FashionSnap", "feed": "https://www.fashionsnap.com/rss.xml", "max": 5},
     {"key": "dezeen", "name": "Dezeen", "feed": "https://www.dezeen.com/feed/", "max": 5},
+    {"key": "gooood", "name": "gooood", "kind": "gooood", "feed": "https://www.gooood.cn/", "max": 5},
     {"key": "glow", "name": "Glow Up Magazine", "feed": "https://glowupmag.com/feed/", "max": 5},
     {"key": "pitch", "name": "Pitchfork", "feed": "https://pitchfork.com/rss/news/", "max": 5},
     {"key": "fader", "name": "The FADER", "feed": "https://www.thefader.com/feed", "max": 5},
@@ -94,6 +95,8 @@ ALLOWED_HOSTS = (
     "www.highsnobiety.com",
     "wwd.com",
     "www.dezeen.com",
+    "oss.gooood.cn",
+    "www.gooood.cn",
     "m.itsnicethat.com",
     "assets.vogue.com",
     "media.creativeboom.com",
@@ -678,6 +681,31 @@ def scrape_nice(src: dict, homepage: str) -> list[dict]:
     return out
 
 
+def scrape_gooood(src: dict, homepage: str) -> list[dict]:
+    """gooood 没有 RSS，正文文章以服务端渲染的 <article class="article"> 卡片列出。"""
+    base = "https://www.gooood.cn/"
+    out: list[dict] = []
+    seen: set[str] = set()
+    for chunk in re.split(r'<article[^>]+class="[^"]*\barticle\b[^"]*"', homepage)[1:]:
+        ml = re.search(r'class="article-cover-link"\s+href="([^"]+)"', chunk)
+        mt = re.search(r'<h3>\s*<a[^>]*\bdata-zh="([^"]*)"', chunk, re.I)
+        md = re.search(r'<time[^>]+datetime="(\d{4}-\d{2}-\d{2})', chunk, re.I)
+        if not (ml and mt and md):
+            continue
+        link = urllib.parse.urljoin(base, html.unescape(ml.group(1)))
+        if link in seen:
+            continue
+        d = parse_date(md.group(1))
+        if not d:
+            continue
+        seen.add(link)
+        mi = re.search(r'<img[^>]+src="([^"]+)"', chunk, re.I)
+        imgs = [norm_url(html.unescape(mi.group(1)), base)] if mi else []
+        out.append(make_item(src, link, mt.group(1), d, "", imgs))
+    out.sort(key=lambda i: i["date"], reverse=True)
+    return out
+
+
 def scrape_ladymax(src: dict, homepage: str) -> list[dict]:
     out: list[dict] = []
     chunk = homepage.split('<div id="list">', 1)[-1].split('<div id="lb">', 1)[0]
@@ -993,7 +1021,7 @@ def main() -> None:
         global DEADLINE
         DEADLINE = global_end
 
-    # ── 阶段 1：22 站并发抓 feed（原先串行，单站最坏 80s）────────────────
+    # ── 阶段 1：23 站并发抓 feed（原先串行，单站最坏 80s）────────────────
     def fetch_site(src: dict) -> tuple[str, list[dict]]:
         kind = src.get("kind", "rss")
         try:
@@ -1009,6 +1037,8 @@ def main() -> None:
                     site_items = scrape_nice(src, doc)
                 elif kind == "izm":
                     site_items = scrape_izm(src, doc)
+                elif kind == "gooood":
+                    site_items = scrape_gooood(src, doc)
                 elif kind == "lady":
                     site_items = scrape_ladymax(src, doc)
                 elif kind == "vogue":
