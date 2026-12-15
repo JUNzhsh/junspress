@@ -505,6 +505,48 @@ def collect_imgs(node: Node, base: str, add, tokens: set[str] | None = None,
             add(u)
 
 
+def extract_flight_images(page: str, base: str) -> list[str]:
+    """Jing Daily 等 Next.js App Router 站点正文只用 <img> 渲染封面，
+    正文配图以 Sanity figure 块存在于 self.__next_f.push 的 RSC Flight 载荷里。
+    这里从载荷中还原 figure.image.asset 的原图 URL。"""
+    if "self.__next_f" not in page:
+        return []
+    chunks: list[str] = []
+    for m in re.finditer(r"self\.__next_f\.push\((\[.*?\])\)</script>", page, re.S):
+        try:
+            arr = json.loads(m.group(1))
+        except Exception:
+            continue
+        for x in arr:
+            if isinstance(x, str):
+                chunks.append(x)
+    if not chunks:
+        return []
+    flight = "".join(chunks)
+    if '"_type":"figure"' not in flight:
+        return []
+    # project id 从载荷动态取，避免硬编码；取不到时用 Jing Daily 已知 id 兜底
+    pm = re.search(r"cdn\.sanity\.io/images/([a-z0-9]+)/production", flight)
+    project = pm.group(1) if pm else "f8lauh0h"
+    out: list[str] = []
+    seen: set[str] = set()
+    # asset._id / _ref 形如 image-<hash>-<WxH>-<ext>，转回 CDN 原图直链
+    for aid in re.findall(
+        r'"_type":"figure"[^}]*?"image":\{"asset":\{"_(?:id|ref)":"(image-[a-f0-9]+-\d+x\d+-(?:jpe?g|png|webp|avif|gif))"',
+        flight, re.S,
+    ):
+        m = re.match(r"image-([a-f0-9]+)-(\d+x\d+)-(\w+)", aid)
+        if not m:
+            continue
+        h, wh, ext = m.groups()
+        u = f"https://cdn.sanity.io/images/{project}/production/{h}-{wh}.{ext}"
+        n = norm_url(u, base)
+        if n and n not in seen:
+            seen.add(n)
+            out.append(n)
+    return out
+
+
 def extract_images(page: str, url: str, allow_gallery: bool = True) -> list[str]:
     root = parse_tree(page)
     tokens = author_tokens(page)
@@ -524,6 +566,10 @@ def extract_images(page: str, url: str, allow_gallery: bool = True) -> list[str]
     # 1) 正文区图片（含懒加载属性与 srcset），按页面出现顺序
     article = select_article_node(root)
     collect_imgs(article, url, add, tokens, article_url=url)
+
+    # 1.5) Next.js App Router（Jing Daily 等）正文图藏在 RSC Flight 载荷里，DOM 只有封面
+    for u in extract_flight_images(page, url):
+        add(u)
 
     # 2) 秀场评测常把整套图放在图库页，跟随正文里的「View Gallery / N Photos」链接
     if allow_gallery and len(found) < MAX_IMAGES:
