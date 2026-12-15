@@ -185,7 +185,9 @@ def parse_date(raw: str) -> dt.datetime | None:
 
 
 def fetch(url: str, timeout: int = 12, encoding: str = "utf-8") -> str:
-    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "zh-CN,zh;q=0.9,en;q=0.8"})
+    # 韩文/中文站的文章链接可能直接包含非 ASCII 字符，需百分号编码后再请求。
+    request_url = urllib.parse.quote(url, safe=":/?&=#%+@~._-!*'(),;$")
+    req = urllib.request.Request(request_url, headers={"User-Agent": UA, "Accept-Language": "zh-CN,zh;q=0.9,en;q=0.8"})
     with urllib.request.urlopen(req, timeout=eff_timeout(timeout)) as r:
         # 限制单次响应体积，防止慢速大页面把整期预算拖光
         return r.read(MAX_HTML_BYTES).decode(encoding, "ignore")
@@ -850,7 +852,10 @@ def save_image(url: str) -> str:
                 return "assets/" + base + ext
         blob = b""
         try:
-            req = urllib.request.Request(url, headers={"User-Agent": UA, "Referer": "https://www.google.com/"})
+            # Glow Up 等韩文站的图片路径含非 ASCII 字符；urllib 直接请求会抛
+            # UnicodeEncodeError，需先按 RFC 3986 百分号编码，保留 URL 语法字符。
+            fetch_url = urllib.parse.quote(url, safe=":/?&=#%+@~._-!*'(),;$")
+            req = urllib.request.Request(fetch_url, headers={"User-Agent": UA, "Referer": "https://www.google.com/"})
             with urllib.request.urlopen(req, timeout=eff_timeout(8)) as r:
                 blob = r.read(MAX_IMAGE_BYTES)
         except Exception:
