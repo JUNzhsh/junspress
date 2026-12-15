@@ -83,6 +83,9 @@ h1{margin:22px 0 12px;font-size:clamp(44px,6.2vw,88px);line-height:.98;letter-sp
 .carousel{position:relative;aspect-ratio:16/10;background:#E8E5DF;overflow:hidden;margin-bottom:16px}
 .carousel img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .45s ease;cursor:zoom-in}
 .carousel img.active{opacity:1}
+.no-photo{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;color:#8B857C}
+.no-photo svg{width:28px;height:28px;stroke:currentColor;fill:none;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
+.no-photo span{font-size:11px;line-height:1;letter-spacing:.06em}
 .carousel button{position:absolute;top:50%;transform:translateY(-50%);width:34px;height:42px;border:0;
   background:rgba(250,249,246,.9);color:var(--ink);font-size:17px;line-height:1;cursor:pointer;
   opacity:0;transition:opacity .2s;z-index:2}
@@ -266,7 +269,7 @@ DATA.articles.forEach(a=>{
   const alt = a.title.replace(/"/g,'&quot;');
   const dots = imgs.length>1 ? `<div class="dots">${imgs.map((_,i)=>`<i class="${i?'':'on'}"></i>`).join('')}</div>` : '';
   const arrows = imgs.length>1 ? `<button class="prev" aria-label="上一张">‹</button><button class="next" aria-label="下一张">›</button><span class="count">1 / ${imgs.length}</span>` : '';
-  const first = imgs.length ? `<img src="${imgs[0]}" alt="${alt}" loading="lazy" data-idx="0" class="active">` : '';
+  const first = imgs.length ? `<img src="${imgs[0]}" alt="${alt}" loading="lazy" data-idx="0" class="active">` : `<div class="no-photo" role="img" aria-label="No photo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h3l1.5-2h7L17 7h3a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1Z"/><circle cx="12" cy="13" r="3.5"/></svg><span>no photo</span></div>`;
   const catLabel = sourceCategory[a.source] || '';
   card.innerHTML = `
     <div class="meta"><b>${a.sourceName}</b>${catLabel?`<em class="cat">${catLabel}</em>`:''}<span></span>${date}</div>
