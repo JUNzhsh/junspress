@@ -132,7 +132,9 @@ footer{border-top:1px solid var(--line);padding:26px 0 44px;display:flex;flex-wr
   h1{margin-top:16px}.carousel button{opacity:1;width:30px;height:38px}
   .lede{font-size:9px}
   .category-tabs{gap:2px 18px}.cat-item>button{font-size:13px}
-  .site-popup{min-width:0;max-width:calc(100vw - 36px)}
+  /* 小屏：浮层相对整条分类栏定位并占满宽度，避免收缩到单个 tab 宽导致文字竖排 */
+  .cat-item{position:static}
+  .site-popup{min-width:0;width:100%;max-width:none;box-sizing:border-box;left:0}
   .popup-list,.popup-list.cols3{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 18px}
   .site-item{white-space:normal}
 }
