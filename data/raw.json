@@ -265,7 +265,7 @@
       ],
       "localImages": [
         "assets/8cef0c592e2fa7a5.jpg",
-        "assets/c3eff1f8a9d94be9.avif",
+        "assets/c3eff1f8a9d94be9_compat.jpg",
         "assets/fabed42bfe6dd8fe.jpg"
       ]
     },
@@ -282,8 +282,8 @@
         "https://www.highsnobiety.com/static-assets/dato/1797285230-adidas-tokyo-mj-black-1.jpg"
       ],
       "localImages": [
-        "assets/09a6830c3dd5e05a.avif",
-        "assets/d3f8e668c23a92d9.avif"
+        "assets/09a6830c3dd5e05a_compat.jpg",
+        "assets/d3f8e668c23a92d9_compat.jpg"
       ]
     },
     {
@@ -300,8 +300,8 @@
         "https://www.highsnobiety.com/static-assets/dato/1797270502-jordan-1-low-light-army-0.jpg"
       ],
       "localImages": [
-        "assets/86319f12da5384e3.avif",
-        "assets/2b2dd057229c66c0.avif",
+        "assets/86319f12da5384e3_compat.jpg",
+        "assets/2b2dd057229c66c0_compat.jpg",
         "assets/7d6577409f2b25c9.jpg"
       ]
     },
@@ -319,9 +319,9 @@
         "https://www.highsnobiety.com/static-assets/dato/1797270360-nike-sb-tennis-classic-wheat-0.jpg"
       ],
       "localImages": [
-        "assets/9949066e19fd709c.avif",
-        "assets/195d50cbfc7291a9.avif",
-        "assets/c3ba2e49b63364ad.avif"
+        "assets/9949066e19fd709c_compat.jpg",
+        "assets/195d50cbfc7291a9_compat.jpg",
+        "assets/c3ba2e49b63364ad_compat.jpg"
       ]
     },
     {
@@ -367,7 +367,7 @@
         "https://www.highsnobiety.com/static-assets/dato/1797270092-nike-lunar-force-1-boots-black-0.jpg"
       ],
       "localImages": [
-        "assets/8f465cd811cf8bd8.avif",
+        "assets/8f465cd811cf8bd8_compat.jpg",
         "assets/5565f5319a2a6a24.jpg"
       ]
     },

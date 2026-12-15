@@ -850,11 +850,12 @@ def save_image(url: str) -> str:
         path = os.path.join(ASSETS, name)
         with open(path, "wb") as f:
             f.write(blob)
-        if len(blob) > 450_000 and ext != ".avif":
+        # AVIF 在部分浏览器/WebView 中不显示；统一转成 JPEG，保证 GitHub Pages 兼容性。
+        if len(blob) > 450_000 or ext == ".avif":
             tmp = os.path.splitext(path)[0] + "_small.jpg"
             try:
                 subprocess.run(
-                    ["sips", "-Z", "1600", "-s", "format", "jpeg", "-s", "formatOptions", "75", path, "--out", tmp],
+                    ["sips", "-Z", "1600", "-s", "format", "jpeg", "-s", "formatOptions", "80", path, "--out", tmp],
                     check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=6,
                 )
                 jpg_path = os.path.join(ASSETS, base + ".jpg")

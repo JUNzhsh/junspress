@@ -249,7 +249,7 @@
       "summary": "adidas 推出偏正装风格的 Samba 新鞋款，采用亮面复古绿色皮革鞋面和金色品牌标识，仍保留经典足球鞋轮廓。此前品牌曾以 Frezieit、WTR 等厚底版本探索奢华材质。新款不做完全正式化处理，以考究细节延续 Samba 的日常搭配属性，官网售价 110 美元。",
       "images": [
         "assets/8cef0c592e2fa7a5.jpg",
-        "assets/c3eff1f8a9d94be9.avif",
+        "assets/c3eff1f8a9d94be9_compat.jpg",
         "assets/fabed42bfe6dd8fe.jpg"
       ],
       "generatedAt": "2026-12-15T01:18:40.233206+00:00",
@@ -264,8 +264,8 @@
       "title": "adidas Tokyo Mary Jane 加入钩针细节",
       "summary": "adidas 将钩针编织融入 Tokyo MJ 芭蕾风玛丽珍鞋，最醒目的设计是以钩针缝出侧面三条纹。鞋款保留黑白基础配色与搭带轮廓，细节近看才显现。Tokyo MJ 于今年首次推出，随后陆续出现多种配色及全皮革版本；本次钩针款已在 Premier 网站发售，价格 90 美元。",
       "images": [
-        "assets/09a6830c3dd5e05a.avif",
-        "assets/d3f8e668c23a92d9.avif"
+        "assets/09a6830c3dd5e05a_compat.jpg",
+        "assets/d3f8e668c23a92d9_compat.jpg"
       ],
       "generatedAt": "2026-12-15T01:18:40.233206+00:00",
       "windowDays": 5
@@ -279,8 +279,8 @@
       "title": "Nike Air Jordan 1 Low 加入网眼与反光设计",
       "summary": "新款 Jordan 1 Low 标注 FT23 Flight Tech，将通常用于弹力抓绒等服装的技术引入鞋款。网眼内衬提升透气性并带反光效果，搭配柔软皮革与 Light Army 配色，呈现实用风格；同设计也推出中帮版本。低帮鞋已在 Nike Japan 上架，售价 18,700 日元。",
       "images": [
-        "assets/86319f12da5384e3.avif",
-        "assets/2b2dd057229c66c0.avif",
+        "assets/86319f12da5384e3_compat.jpg",
+        "assets/2b2dd057229c66c0_compat.jpg",
         "assets/7d6577409f2b25c9.jpg"
       ],
       "generatedAt": "2026-12-15T01:18:40.233206+00:00",
@@ -295,9 +295,9 @@
       "title": "Nike SB Zoom Tennis Classic 回归小麦色",
       "summary": "Nike SB Zoom Tennis Classic 以 Wheat 配色回归，沙色绒面鞋面搭配奶油白皮革细节，没有额外装饰。该鞋从网球鞋进入滑板领域后，逐渐加入更厚鞋舌、鞋底与 Air Zoom 缓震，但保留极简轮廓。新款已在 Nike Japan 发售，售价 13,530 日元。",
       "images": [
-        "assets/9949066e19fd709c.avif",
-        "assets/195d50cbfc7291a9.avif",
-        "assets/c3ba2e49b63364ad.avif"
+        "assets/9949066e19fd709c_compat.jpg",
+        "assets/195d50cbfc7291a9_compat.jpg",
+        "assets/c3ba2e49b63364ad_compat.jpg"
       ],
       "generatedAt": "2026-12-15T01:18:40.233206+00:00",
       "windowDays": 5
@@ -339,7 +339,7 @@
       "title": "Nike Lunar Force 1 冬靴回归黑胶底配色",
       "summary": "Nike Lunar Force 1 冬季靴款再度推出 2026 秋冬配色，并恢复 2016 年首次发布的 Black/Gum。鞋款延续防水黑色皮革鞋面、棕色生胶大底与 Air 气垫，外底增加抓地纹路，星形图案也保留在鞋底和前掌。该配色已在 Nike Japan 发售，售价 25,850 日元。",
       "images": [
-        "assets/8f465cd811cf8bd8.avif",
+        "assets/8f465cd811cf8bd8_compat.jpg",
         "assets/5565f5319a2a6a24.jpg"
       ],
       "generatedAt": "2026-12-15T01:18:40.233206+00:00",
@@ -1410,7 +1410,7 @@
       "link": "https://www.highsnobiety.com/p/new-balance-992-sport-green/",
       "date": "2026-12-13T21:17:44+00:00",
       "images": [
-        "assets/f4f15a3ac8f86d01.avif",
+        "assets/f4f15a3ac8f86d01_compat.jpg",
         "assets/8f0e735932397a15.jpg"
       ],
       "title": "New Balance 992「运动绿」配色，化身忍者神龟风复古跑鞋",
@@ -1424,7 +1424,7 @@
       "date": "2026-12-13T21:08:34+00:00",
       "images": [
         "assets/ab3441ee5c6a8ee5.jpg",
-        "assets/91a09b6b9741730f.avif",
+        "assets/91a09b6b9741730f_compat.jpg",
         "assets/4a8f2de72b65cba1.jpg"
       ],
       "title": "adidas Stan Smith 芭蕾鞋去掉绑带，升级「首席芭蕾舞者」",
@@ -1439,7 +1439,7 @@
       "images": [
         "assets/f03605e9f6cc59d9.webp",
         "assets/f1247d42a4e6e5cf.jpg",
-        "assets/15c771bf0b7c22d8.avif"
+        "assets/15c771bf0b7c22d8_compat.jpg"
       ],
       "title": "Nike 为科技跑鞋换上麂皮「冬装」，Zoom Skylon 11 变身复古帅鞋",
       "summary": "网眼跑鞋帅气却不适合冬天，Nike 为此推出最暖的 Zoom Skylon 11：将这款复古科技跑鞋的鞋面覆以毛茸茸的棕色麂皮，点缀奶油色皮革与焦红刺绣，更显优雅。文章称其采用与 Zoom Vomero 5 相同的 Air Zoom 缓震，舒适度相当，兼具复古魅力与出色配色，却一直少人问津。毛绒质感的 Zoom Skylon 11 现已在 Nike 香港官网发售，售价 949 港元，约合 121 美元。"
@@ -1451,7 +1451,7 @@
       "link": "https://www.highsnobiety.com/p/ben-g-nike-sb-air-force-1-light-chocolate/",
       "date": "2026-12-13T21:03:48+00:00",
       "images": [
-        "assets/a8c971312790e290.avif",
+        "assets/a8c971312790e290_compat.jpg",
         "assets/dd385c95ab67ee2d.jpg"
       ],
       "title": "Ben-G 巧克力色 Nike SB Air Force 1 滑板鞋，去掉 Logo 依旧出色",
@@ -1464,7 +1464,7 @@
       "link": "https://www.highsnobiety.com/p/jordan-1-low-method-of-make-black/",
       "date": "2026-12-13T21:01:24+00:00",
       "images": [
-        "assets/50fa56e5ee785ddf.avif",
+        "assets/50fa56e5ee785ddf_compat.jpg",
         "assets/22e2b366fbbdc1d3.jpg",
         "assets/a208eb3934087fcc.jpg"
       ],
@@ -2652,12 +2652,12 @@
       "link": "https://www.highsnobiety.com/p/dr-martens-collabs/",
       "date": "2026-12-10T21:01:39+00:00",
       "images": [
-        "assets/738910255479baf0.avif",
-        "assets/4870d06357522e5b.avif",
+        "assets/738910255479baf0_compat.jpg",
+        "assets/4870d06357522e5b_compat.jpg",
         "assets/4f36014a61a05fbf.jpg",
         "assets/c641a9802513b73e.jpg",
         "assets/bd8092df7edd19cb.jpg",
-        "assets/f9a72fe79056d625.avif"
+        "assets/f9a72fe79056d625_compat.jpg"
       ],
       "title": "Dr. Martens 几乎能和任何人联名",
       "summary": "文章盘点 Dr. Martens 近年一系列出人意料又相当成功的联名，称其几乎能与任何人合作。马汀博士既能做朋克靴、学院牛津鞋、厨师钢头鞋，也是作者中学时代的鞋。品牌带有浓郁的“Union Jack”气质，虽与主流时尚时好时坏，但从未真正离开文化现场——Tumblr 推送 80 年代朋克乐队与辣妹照片，Urban Outfitters 又把这些经典制服改"
@@ -2873,13 +2873,13 @@
       "link": "https://www.highsnobiety.com/p/stone-island-factory-visit-ice-jacket/",
       "date": "2026-12-10T16:33:49+00:00",
       "images": [
-        "assets/4c0dff904c13cfcf.avif",
+        "assets/4c0dff904c13cfcf_compat.jpg",
         "assets/da1b25290d414264.jpg",
-        "assets/e3a5c40f93525c0d.avif",
+        "assets/e3a5c40f93525c0d_compat.jpg",
         "assets/e56594629b0d252b.jpg",
         "assets/dbe26f9999bcd294.jpg",
         "assets/5c206d526b45308a.jpg",
-        "assets/de92fb352be42489.avif",
+        "assets/de92fb352be42489_compat.jpg",
         "assets/5d20a8ff26918a12.jpg"
       ],
       "title": "亲眼看 Stone Island 打造最“冷”的夹克",
@@ -2950,11 +2950,11 @@
       "date": "2026-12-10T15:36:20+00:00",
       "images": [
         "assets/b846e27580f5d469.jpg",
-        "assets/546079236843c1ae.avif",
+        "assets/546079236843c1ae_compat.jpg",
         "assets/228e6b14e5c02283.jpg",
         "assets/6304745f2ba58bea.jpg",
         "assets/c27f59a2ca1f7375.jpg",
-        "assets/23387a33144a3ff6.avif"
+        "assets/23387a33144a3ff6_compat.jpg"
       ],
       "title": "adidas 把整座城市刷成柔和色彩",
       "summary": "文章报道 adidas 与 Zalando 为 adiSignature 系列在柏林举办的品牌活动，堪称“如何办一场完美品牌活动”的典范：三明治做成经典三叶草形状，现场演出持续至深夜，还安排共创艺术环节，把柏林创作者聚在一起。活动最大亮点是着装要求——全员穿 adiSignature 新系列、自选颜色。蓝色、粉色、红色与紫色构成当晚基调，从卫衣贯穿到每道菜。"
@@ -3926,13 +3926,13 @@
       "link": "https://www.highsnobiety.com/p/cian-moore-tenure-interview/",
       "date": "2026-12-09T17:00:01+00:00",
       "images": [
-        "assets/bcf60e70f78be8ea.avif",
-        "assets/0f05d7be03637996.avif",
-        "assets/0807c571cbdcb79d.avif",
-        "assets/0e1291ec2655b53c.avif",
-        "assets/60c24e6b38e09415.avif",
-        "assets/b88b2d61b552d496.avif",
-        "assets/9c4af366c0a0bcf5.avif",
+        "assets/bcf60e70f78be8ea_compat.jpg",
+        "assets/0f05d7be03637996_compat.jpg",
+        "assets/0807c571cbdcb79d_compat.jpg",
+        "assets/0e1291ec2655b53c_compat.jpg",
+        "assets/60c24e6b38e09415_compat.jpg",
+        "assets/b88b2d61b552d496_compat.jpg",
+        "assets/9c4af366c0a0bcf5_compat.jpg",
         "assets/43bf013943c60209.jpg"
       ],
       "title": "全身穿白“摄影设计师”：生活太脏，何须洁净",
@@ -3992,12 +3992,12 @@
       "link": "https://www.highsnobiety.com/p/lil-yachty-nike-us-force-1/",
       "date": "2026-12-09T15:29:01+00:00",
       "images": [
-        "assets/4d8f53e0d68f34fc.avif",
-        "assets/93b7d4a56c32eaa4.avif",
-        "assets/030d132528aec2b9.avif",
-        "assets/db16bbc0bde2ad7b.avif",
-        "assets/0240607db64ced13.avif",
-        "assets/41c924a38c23834c.avif"
+        "assets/4d8f53e0d68f34fc_compat.jpg",
+        "assets/93b7d4a56c32eaa4_compat.jpg",
+        "assets/030d132528aec2b9_compat.jpg",
+        "assets/db16bbc0bde2ad7b_compat.jpg",
+        "assets/0240607db64ced13_compat.jpg",
+        "assets/41c924a38c23834c_compat.jpg"
       ],
       "title": "Lil Yachty联名Nike致敬千禧年嘻哈风",
       "summary": "继黄色与粉色限定后，Lil Yachty及Concrete Boys推出与Nike合作的Air Force 1 Mid“Team Scarlet/Deep Royal Blue”。Yachty在2026年让这款绑带鞋重回视野：鲜红皮革叠加深宝蓝覆面，白色棒球缝线贯穿，致敬2000年代中期嘻哈美学；后跟压印Concrete Boys标志，鞋舌与鞋垫印“It's Us”。Hidden系列已预览，印证其对2000年代说唱的热爱。"
@@ -4718,8 +4718,8 @@
       "title": "adidas 巧克力皮革 Stan Smith 优雅诱人",
       "summary": "adidas 为经典 Stan Smith 推出巧克力棕皮革新配色。鞋身覆以略带做旧感的深棕皮革，搭配更深棕细节、米色皮革内衬与银色 branding，质感奢华，几乎达到正装鞋水准。Highsnobiety 称其令人垂涎，甚至惊讶它并非 Stan Smith Lux 高端版本，但也提醒穿去上班有违反着装规范之虞。",
       "images": [
-        "assets/1d28502d5527c8bc.avif",
-        "assets/af235862769d0e5e.avif"
+        "assets/1d28502d5527c8bc_compat.jpg",
+        "assets/af235862769d0e5e_compat.jpg"
       ]
     },
     {
@@ -4731,7 +4731,7 @@
       "title": "假日宅家舒适穿搭清单",
       "summary": "Highsnobiety 为假日季各种外出应酬之外的宅家时光整理了一份舒适穿搭指南，选品来自 MR PORTER。文章分上装、下装与点睛配饰三部分：上装推荐宽松羊绒运动衫与各种针织衫，作为沙发造型核心；下装建议整天甚至数天穿着睡衣，从柔软棉裤、羊绒裤到精致睡衣款式一应俱全；最后建议用质感睡袍与拖鞋把「宅」进行到底，让居家时光同样讲究。",
       "images": [
-        "assets/97de88423eb9d3df.avif",
+        "assets/97de88423eb9d3df_compat.jpg",
         "assets/b2c9c158c6a1f3e3.jpg",
         "assets/6f0161e190c6444a.jpg",
         "assets/f7e5ac3694436838.jpg",
@@ -4747,9 +4747,9 @@
       "title": "adidas 把爷爷最爱的皮革乐福鞋改造得更好",
       "summary": "adidas 推出 Handball Loafer Freizeit 皮革乐福鞋，将经典爷爷款正装鞋重新演绎。此前 11 月推出的麂皮版本走复古风，新棕色皮革版更优雅奢华，质感柔滑且略带运动气息，鞋面结构与橡胶底隐约致敬 Handball Spezial。该款也称 Handball Riviera LF，另有黑色皮革版可选。",
       "images": [
-        "assets/fba728dd16eac718.avif",
-        "assets/909d47f9238b45c7.avif",
-        "assets/c043f378044b597d.avif"
+        "assets/fba728dd16eac718_compat.jpg",
+        "assets/909d47f9238b45c7_compat.jpg",
+        "assets/c043f378044b597d_compat.jpg"
       ]
     },
     {
@@ -4761,9 +4761,9 @@
       "title": "Nike rugged Air Force 1 化身冬季靴款造型",
       "summary": "Nike 推出两款走冬季靴风格的 Air Force 1，属造型致敬而非真正机能靴。「Olive Flak」以麂皮与网眼覆盖鞋面呈青苔绿，配金属鞋眼与扁平鞋带模仿传统靴带系法；另有棕色「Tawny」配色。文章强调这些是「冬季风格鞋」，而非配备 Vibram、GORE-TEX 的真正冬季战靴。",
       "images": [
-        "assets/11709cd179ec2b42.avif",
-        "assets/e5156c9fa32fff60.avif",
-        "assets/dd13c3cd572aaa04.avif"
+        "assets/11709cd179ec2b42_compat.jpg",
+        "assets/e5156c9fa32fff60_compat.jpg",
+        "assets/dd13c3cd572aaa04_compat.jpg"
       ]
     },
     {
@@ -4775,9 +4775,9 @@
       "title": "Nike ACG Zegama Hike 推出不怕弄脏的大地色越野靴",
       "summary": "Nike ACG Zegama Hike 越野鞋夏季首发后再推寒冬新配色「College Grey」，浅灰搭配大地棕与苔绿，看似奇怪却很适合这款徒步鞋。作为 Nike 至今最具风格的越野鞋，其网眼鞋面与超厚 Vibram 大底保持不变，没有 GORE-TEX 也无妨。除「College Grey」外还设计了尚未发售的「Blue Graphite」版。该鞋已在 Nike 韩国官网上架，售价 22.9 万韩元。",
       "images": [
-        "assets/58dab7e88c360bb2.avif",
-        "assets/0bfb4aceacb3d89d.avif",
-        "assets/bd1871806f694959.avif"
+        "assets/58dab7e88c360bb2_compat.jpg",
+        "assets/0bfb4aceacb3d89d_compat.jpg",
+        "assets/bd1871806f694959_compat.jpg"
       ]
     },
     {
@@ -6048,8 +6048,8 @@
       "title": "adidas 将军旅风运动鞋改造成复古滑板鞋 BW 00s",
       "summary": "adidas 将 BW Army 改造成厚底复古滑板鞋 BW 00s，相当于给军旅训练鞋套上 Campus 00s 的处理：加厚鞋底、加宽鞋舌、蓬松鞋面，走 Y2K 滑板风。该款并非 ADV 滑板系列，只是造型上像滑板鞋。首发通用版保留 BW Army 鞋面，加入麂皮、帆布、翻毛皮与交叉三条纹。已在 adidas 官网发售，售价 120 美元。",
       "images": [
-        "assets/e4065e0e37b86e6b.avif",
-        "assets/0e5ddec5d707560a.avif",
+        "assets/e4065e0e37b86e6b_compat.jpg",
+        "assets/0e5ddec5d707560a_compat.jpg",
         "assets/0742022ebb53d4e2.jpg"
       ]
     },
@@ -6062,8 +6062,8 @@
       "title": "adidas 推出全黑 Formotion F50 乐福鞋",
       "summary": "adidas 为 Formotion F50 Loafer 推出全黑配色，被形容为迄今最干净的款式。鞋面延续麂皮与网眼乐福鞋造型，搭配 Formotion F50 鞋底，为偏正式的轮廓带来运动鞋级舒适感，外形近似 New Balance 1906L。该款已在 Billy's 网站发售，售价 19800 日元（约 123 美元）。",
       "images": [
-        "assets/8eb513bfdf6864ce.avif",
-        "assets/40a7ce497cea0d77.avif",
+        "assets/8eb513bfdf6864ce_compat.jpg",
+        "assets/40a7ce497cea0d77_compat.jpg",
         "assets/e60d960749310c8d.jpg"
       ]
     },
@@ -6107,7 +6107,7 @@
       "title": "Slam City 的 New Balance 联名鞋兼具滑板与越野造型",
       "summary": "伦敦老牌滑板店 Slam City Skates 为庆祝 40 周年推出与 New Balance Numeric 的联名 440v2。鞋款为干净的米白色，采用透气麂皮鞋面、蓝色皮革点缀与红色品牌细节，并配上常见于户外鞋的抽绳系带。随鞋附赠滑板场地图，鞋领内侧「Four Forty For Forty」字样呼应周年。12 月 14 日在 NB 官网发售，定价 100 美元。",
       "images": [
-        "assets/3f11ed94f29cd1b3.avif",
+        "assets/3f11ed94f29cd1b3_compat.jpg",
         "assets/25abec6caf2a1a1c.jpg"
       ]
     },
@@ -6121,7 +6121,7 @@
       "summary": "Nike 推出「Iron Grey」配色的 Jordan 1 Element Low A/T，灰色调与阴冷的冬日氛围相称。鞋款保留防水处理与 ACG 越野鞋同款的厚实防滑大底，同时采用经典 Air Jordan 1 鞋面，更易日常搭配。本周除铁灰外还推出「Dark Obsidian」配色，均适合寒冷季节轮换穿着。已在 Nike 日本官网发售，售价 29700 日元。",
       "images": [
         "assets/1d2176d4f164c9e2.jpg",
-        "assets/c7b70190b2c8732a.avif",
+        "assets/c7b70190b2c8732a_compat.jpg",
         "assets/09f0bfa98d82c34a.jpg"
       ]
     },
@@ -6165,11 +6165,11 @@
       "title": "New Balance 跑步连指手套为腕表爱好者设计",
       "summary": "New Balance 与 District Vision 合作推出 Windowed Running Mittens，在手腕处开小口，让佩戴者在运动中也能看时间，有亚麻灰与实验室灰两色。鞋款方面还推出低调版 SC Rebel 跑鞋与 Momoka Pacer NB 运动太阳镜。文章以幽默笔调调侃这类手套其实是给腕表爱好者「炫表」用的。已在 District Vision 发售。",
       "images": [
-        "assets/f7c694ce7862dad7.avif",
-        "assets/8539576d6879f21d.avif",
-        "assets/95bea4821066d016.avif",
-        "assets/dd4564d8b4109b41.avif",
-        "assets/808346fe0bb531c1.avif",
+        "assets/f7c694ce7862dad7_compat.jpg",
+        "assets/8539576d6879f21d_compat.jpg",
+        "assets/95bea4821066d016_compat.jpg",
+        "assets/dd4564d8b4109b41_compat.jpg",
+        "assets/808346fe0bb531c1_compat.jpg",
         "assets/6c82070a8136122a.jpg"
       ]
     },
@@ -7225,8 +7225,8 @@
       "title": "adidas 推出 BW Army Trainer 复古跑鞋",
       "summary": "adidas 推出 BW Army Trainer，保留标志性皮革与麂皮鞋面，换上 70 年代田径跑鞋式橡胶大底，堪称 BW Army 与 SL 72 等档案跑鞋的结合。鞋款提供全黑、米白与「Night Indigo」海军蓝配色，比今年早前发布的 BW Army Run 更具复古运动感。已在 adidas 日本官网发售，售价 18700 日元（约 116 美元）。",
       "images": [
-        "assets/4906eb6aa1541db9.avif",
-        "assets/0faa2e64dbcf3725.avif",
+        "assets/4906eb6aa1541db9_compat.jpg",
+        "assets/0faa2e64dbcf3725_compat.jpg",
         "assets/8b615c9d7c210c9a.jpg"
       ]
     },
@@ -7239,7 +7239,7 @@
       "title": "Joe Freshgoods 以校服为灵感打造 NB 990v3",
       "summary": "芝加哥设计师 Joe Freshgoods 再推 2026 年第三款 New Balance 990v3 联名，主题「Uniform Clothes」灵感来自公立学校校服。三款鞋中牛仔款最抢眼：浅蓝丹宁鞋面带轻微磨边，搭配棕褐皮革细节，营造「穿牛仔裤的球鞋」质感，JFG 称其会随时间优雅老化。另两款为棕色绒面「Chocolate Milk」与黄褐麂皮「Super Donut」。鞋款本周已预览，发售日期未定。",
       "images": [
-        "assets/989c2a09b166896f.avif"
+        "assets/989c2a09b166896f_compat.jpg"
       ]
     },
     {
@@ -7251,8 +7251,8 @@
       "title": "Nike Jordan 1 Element Low 推出深色「Dark Obsidian」",
       "summary": "Nike 为 Jordan 1 Element Low 推出 2026 秋冬新配色「Dark Obsidian」，以深海军蓝麂皮拼接黑色网眼鞋面。这款 2025 年问世的防水越野鞋延续 GORE-TEX 防护与 ACG Mountain Fly Low 高抓地厚底，配反光细节与抽拉环；深色不易显脏。预计寒冷季节上架 Nike 官网，售价维持 205 美元。",
       "images": [
-        "assets/87f8546236a76e93.avif",
-        "assets/22dc890198fc44bf.avif"
+        "assets/87f8546236a76e93_compat.jpg",
+        "assets/22dc890198fc44bf_compat.jpg"
       ]
     },
     {
@@ -7288,8 +7288,8 @@
       "title": "Nike 推出布洛克雕花款 Air Max 90",
       "summary": "Nike 为节日季推出正装风格 Air Max 90，采用奶油黑白皮革、布洛克雕花与流苏饰片，将跑鞋打扮成传统皮鞋，保留 AM90 经典鞋型与气垫缓震，仅覆盖标志性气垫「窗口」。此前品牌已推出 Air Max Phenomena Loafer 及多款布洛克运动鞋。该鞋现已在 ABC Mart 官网发售，售价 16500 日元（约 102 美元）。",
       "images": [
-        "assets/2584b826278be2c2.avif",
-        "assets/39a687d2ce75a982.avif"
+        "assets/2584b826278be2c2_compat.jpg",
+        "assets/39a687d2ce75a982_compat.jpg"
       ]
     },
     {
@@ -8679,8 +8679,8 @@
       "summary": "PUMA 为曼城推出第四球衣与生活系列，首次与意大利品牌 C.P. Company 正式合作，把球场性能科技与看台经典外套结合。哈兰德、多纳鲁马等球员现身伊蒂哈德球场旁的酒吧发布系列，系列以铁锈橙为主色，被 Highsnobiety 评为本季 PUMA 最聪明的一步。",
       "images": [
         "assets/26ff986a32a8faae.jpg",
-        "assets/5557dda234d6a9b3.avif",
-        "assets/bb777cafe9bb87f3.avif",
+        "assets/5557dda234d6a9b3_compat.jpg",
+        "assets/bb777cafe9bb87f3_compat.jpg",
         "assets/a19697b09d3418b7.jpg",
         "assets/3a44ea4d306bb0d7.jpg",
         "assets/ce326a900eab1d15.jpg",
@@ -8697,14 +8697,14 @@
       "title": "布鲁克林攀岩馆 MetroRock：欢迎所有人来攀岩",
       "summary": "藏身布鲁克林 Bushwick 的攀岩馆 MetroRock 自 2018 年起以「开放门」政策著称，不论水平、背景与经济状况都欢迎，是纽约最具包容性的攀岩社群据点。老练的抱石玩家 Ziane 说攀岩时人无暇修饰自己，墙上的表现会实时暴露真实性格；场馆总经理则视独立运营为优势，让这里成为形形色色的人的聚集地。",
       "images": [
-        "assets/e505e041215242a7.avif",
-        "assets/a6d580597e3a22bb.avif",
-        "assets/6051f3c41dc368a7.avif",
-        "assets/b317016f3ff0e88c.avif",
-        "assets/4ef228d736b1e070.avif",
-        "assets/11430774e18da783.avif",
-        "assets/310ba48f46cc0bd0.avif",
-        "assets/2789a866762150ee.avif"
+        "assets/e505e041215242a7_compat.jpg",
+        "assets/a6d580597e3a22bb_compat.jpg",
+        "assets/6051f3c41dc368a7_compat.jpg",
+        "assets/b317016f3ff0e88c_compat.jpg",
+        "assets/4ef228d736b1e070_compat.jpg",
+        "assets/11430774e18da783_compat.jpg",
+        "assets/310ba48f46cc0bd0_compat.jpg",
+        "assets/2789a866762150ee_compat.jpg"
       ]
     },
     {
@@ -8741,12 +8741,12 @@
       "summary": "刚获 LVMH Prize 的日本设计师 Soshi Otsuki 经东京买手店牵线，专程拜访马德里一人工坊 Camisas Manolo，与匠人 Manuel Molina 在语言不通中靠面料和打版交流，随后合作完成 SOSHIOTSUKI 2026 秋冬系列中的六件衬衫。Highsnobiety 称这组低调联名让衬衫重新成为值得炫耀的单品。",
       "images": [
         "assets/35188f28a7e7453f.jpg",
-        "assets/b4f3cf0600b4d1ab.avif",
-        "assets/cea2f37e119326da.avif",
-        "assets/99c218bbb5f3a670.avif",
-        "assets/00a20d178c5ef704.avif",
-        "assets/5b31c42504161d4c.avif",
-        "assets/f0d049b88eb6f189.avif"
+        "assets/b4f3cf0600b4d1ab_compat.jpg",
+        "assets/cea2f37e119326da_compat.jpg",
+        "assets/99c218bbb5f3a670_compat.jpg",
+        "assets/00a20d178c5ef704_compat.jpg",
+        "assets/5b31c42504161d4c_compat.jpg",
+        "assets/f0d049b88eb6f189_compat.jpg"
       ]
     },
     {
@@ -9856,7 +9856,7 @@
       "title": "奢侈品牌还在不断推出相似的平底鞋",
       "summary": "从 2010 年代末的厚底 Superga、Isabel Marant 坡跟鞋到 Balenciaga Triple S，鞋履潮流反复轮回；进入 2020 年代，奢侈品牌却把注意力转向越来越相似的平底鞋。文章梳理这一转向，追问当差异被抹平，设计语言为何趋于雷同。",
       "images": [
-        "assets/e45f05fbbb8f3528.avif"
+        "assets/e45f05fbbb8f3528_compat.jpg"
       ]
     },
     {
@@ -9868,12 +9868,12 @@
       "title": "New Balance 最怪的冬靴也是最百搭的",
       "summary": "New Balance 东京设计工作室推出 Niobium C1，外形介于靴子、运动鞋与拖鞋之间：既可作户外冬靴，也能当露营穆勒鞋或室内拖鞋。品牌以「一双鞋完成整套轮换」回应冬季穿搭的懒人需求，延续 TDS 一贯的实验精神。",
       "images": [
-        "assets/c942bf619af83d76.avif",
-        "assets/9dc68bd81cf276c3.avif",
-        "assets/4a57908ab38c4767.avif",
-        "assets/37b63b1474f2af97.avif",
-        "assets/74e379983f22b9be.avif",
-        "assets/cc529c29132bd29e.avif",
+        "assets/c942bf619af83d76_compat.jpg",
+        "assets/9dc68bd81cf276c3_compat.jpg",
+        "assets/4a57908ab38c4767_compat.jpg",
+        "assets/37b63b1474f2af97_compat.jpg",
+        "assets/74e379983f22b9be_compat.jpg",
+        "assets/cc529c29132bd29e_compat.jpg",
         "assets/e5b11d2e0b0b9c96.jpg"
       ]
     },
@@ -9948,10 +9948,10 @@
       "images": [
         "assets/b9d7cb38b199c844.jpg",
         "assets/5094305a1eb58d09.jpg",
-        "assets/853bc1dd8d57f1d4.avif",
+        "assets/853bc1dd8d57f1d4_compat.jpg",
         "assets/5a8c1f9cf8f1b6eb.jpg",
         "assets/2b595a3c95d53832.jpg",
-        "assets/2def78efa68cf2ca.avif"
+        "assets/2def78efa68cf2ca_compat.jpg"
       ]
     },
     {
@@ -9983,11 +9983,11 @@
       "summary": "Highsnobiety 记录 Ami Paris 把巴黎搬到迈阿密的一日企划：海浪、古巴三明治与椰林环抱的街头场景，被重新演绎成品牌式的都市 chic。文章跟随镜头在两种文化之间穿梭，看这个以巴黎松弛感著称的品牌如何把迈阿密的拉丁节奏、海岸光线与街头气质，转译成一场跨越数千公里的品牌叙事。",
       "images": [
         "assets/f5af2a741d35897e.jpg",
-        "assets/e41eb9e95d54e312.avif",
-        "assets/8b45c68019c94812.avif",
-        "assets/5f26da2409ba4979.avif",
-        "assets/b3ae0bbc8d9e46d5.avif",
-        "assets/3c41c70faafcb6f6.avif",
+        "assets/e41eb9e95d54e312_compat.jpg",
+        "assets/8b45c68019c94812_compat.jpg",
+        "assets/5f26da2409ba4979_compat.jpg",
+        "assets/b3ae0bbc8d9e46d5_compat.jpg",
+        "assets/3c41c70faafcb6f6_compat.jpg",
         "assets/f23e36645f2058bd.jpg"
       ]
     },
